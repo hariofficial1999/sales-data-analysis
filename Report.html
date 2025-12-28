@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Real Estate Sales Analysis Report</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; line-height: 1.6; max-width: 900px; margin: 40px auto; padding: 20px; background: #f4f7f6; }
+        .container { background: white; padding: 40px; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); }
+        h1 { color: #2c3e50; border-bottom: 2px solid #3498db; padding-bottom: 10px; }
+        h2 { color: #2980b9; margin-top: 30px; }
+        .viz-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-top: 20px; }
+        .viz-item { text-align: center; border: 1px solid #ddd; padding: 10px; border-radius: 4px; }
+        img { max-width: 100%; height: auto; border-radius: 4px; border: 1px solid #eee; }
+        .caption { font-size: 0.9em; color: #666; margin-top: 8px; font-style: italic; }
+        .footer { margin-top: 40px; text-align: center; color: #95a5a6; font-size: 0.8em; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Real Estate Sales Analysis Report</h1>
+        <p>This report summarizes the Real Estate sales trends, correlations, and price predictions.</p>
+
+        <h2>1. Market Overview</h2>
+        <div class="viz-grid">
+            <div class="viz-item">
+                <img src="price_distribution.png" alt="Price Distribution">
+                <div class="caption">Price Distribution (Cr)</div>
+            </div>
+            <div class="viz-item">
+                <img src="booking_status_count.png" alt="Booking Status">
+                <div class="caption">Booking Status Distribution</div>
+            </div>
+        </div>
+
+        <h2>2. Price vs Area Analysis</h2>
+        <div class="viz-item">
+            <img src="price_vs_area.png" alt="Price vs Area">
+            <div class="caption">Correlation between Area and Price</div>
+        </div>
+
+        <h2>3. Statistical Explorations</h2>
+        <div class="viz-grid">
+            <div class="viz-item">
+                <img src="correlation_heatmap.png" alt="Heatmap">
+                <div class="caption">Correlation Heatmap</div>
+            </div>
+            <div class="viz-item">
+                <img src="pair_plot.png" alt="Pair Plot">
+                <div class="caption">Multi-variable Pair Plot</div>
+            </div>
+        </div>
+
+        <h2>4. Model Prediction Results</h2>
+        <div class="viz-item" style="max-width: 600px; margin: 0 auto;">
+            <img src="actual_vs_predicted.png" alt="Predictions">
+            <div class="caption">Actual vs Predicted Price Accuracy</div>
+        </div>
+
+        <div class="footer">
+            Generated as part of the Data Analysis Project Portfolio.
+        </div>
+    </div>
+</body>
+</html>

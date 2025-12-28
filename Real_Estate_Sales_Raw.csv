@@ -1,0 +1,1501 @@
+Transaction_ID,Date_of_Sale,Project_Name,Builder,Micro_Market,Apartment_Type,Area_Sqft,Ticket_Price_Cr,Amenity_Score,Booking_Status,Payment_Mode,Sales_Agent,Buyer_Age,Buyer_Gender,Possession_Status
+TXN_1001,2022-07-04,Project_Beta,brigade,sarjapur,Villa,1031,0.6 Cr,,Pending,Cheque,Agent_C,58,Male,Under Construction
+TXN_1002,2023-06-20,Project_Delta,Prestige,North Bangalore,3BHK,2793,2.13 Cr,1,Pending,Self-Funded,Agent_D,38,Male,Under Construction
+TXN_1003,2023-10-20,Project_Delta,Sobha,Whitefield,3BHK,2714,2.29 Cr,9,Pending,Self-Funded,Agent_A,51,Male,Under Construction
+TXN_1004,2022-09-30,Project_Alpha,Sobha,whitefield,3BHK,2297,2.47 Cr,6,Cancelled,Loan,Agent_B,39,Male,Ready
+TXN_1005,2023-02-27,Project_Gamma,DLF,Sarjapur,4BHK,2416,2.56 Cr,1,,Loan,Agent_B,29,Male,Ready
+TXN_1006,2023-01-31,Project_Beta,Puravankara,HSR Layout,2BHK,1498,1.75 Cr,3,Booked,Cheque,Agent_C,60,Male,Ready
+TXN_1007,2022-04-02,Project_Gamma,prestige,Electronic City,4BHK,2683,3.2 Cr,7,Cancelled,Cheque,Agent_A,25,Male,Ready
+TXN_1008,2023-08-07,Project_Gamma,Prestige,Electronic City,3BHK,1637,0.96 Cr,6,Booked,Cheque,Agent_C,43,Male,Ready
+TXN_1009,2022-11-23,Project_Gamma,DLF,HSR Layout,2BHK,3023,2.47 Cr,2,,Loan,Agent_C,53,Female,Under Construction
+TXN_1010,2022-03-28,Project_Delta,Brigade,whitefield,3BHK,2447,1.54 Cr,10,Cancelled,Self-Funded,Agent_B,37,Female,Under Construction
+TXN_1011,2022-09-28,Project_Gamma,Brigade,HSR Layout,4BHK,2184,2.33 Cr,9,Booked,Self-Funded,Agent_D,37,Male,Ready
+TXN_1012,2023-05-25,Project_Gamma,prestige,Sarjapur,3BHK,1837,1.04 Cr,7,,Loan,Agent_A,54,Female,Under Construction
+TXN_1013,2022-12-11,Project_Beta,Brigade,Electronic City,2BHK,949,0.98 Cr,1,Cancelled,Self-Funded,Agent_C,30,Female,Ready
+TXN_1014,2022-04-17,Project_Delta,brigade,sarjapur,2BHK,2228,1.69 Cr,9,Cancelled,Self-Funded,Agent_A,32,Male,Ready
+TXN_1015,2022-06-13,Project_Delta,Sobha,Whitefield,3BHK,3133,2.53 Cr,8,Cancelled,Self-Funded,Agent_B,54,Male,Under Construction
+TXN_1016,2023-07-11,Project_Beta,prestige,sarjapur,4BHK,3332,3.99 Cr,9,Pending,Cheque,Agent_C,39,Female,Under Construction
+TXN_1017,2023-06-11,Project_Delta,Godrej,Electronic City,4BHK,2344,2.68 Cr,4,Booked,Self-Funded,Agent_C,49,Female,Under Construction
+TXN_1018,2023-09-23,Project_Delta,prestige,Electronic City,4BHK,2384,1.22 Cr,3,Cancelled,Self-Funded,Agent_C,46,Male,Under Construction
+TXN_1019,2023-02-17,Project_Alpha,Brigade,sarjapur,3BHK,2631,1.42 Cr,1,Cancelled,Loan,Agent_C,45,Female,Ready
+TXN_1020,2022-02-27,Project_Gamma,Sobha,whitefield,Villa,973,0.65 Cr,1,Cancelled,Cheque,Agent_B,50,Male,Ready
+TXN_1021,2023-04-01,Project_Beta,prestige,whitefield,4BHK,1229,1.46 Cr,10,Cancelled,Cheque,Agent_B,53,Male,Under Construction
+TXN_1022,2023-08-04,Project_Gamma,Sobha,whitefield,2BHK,2372,2.16 Cr,1,Booked,Cheque,Agent_B,38,Female,Under Construction
+TXN_1023,2022-11-15,Project_Beta,Puravankara,HSR Layout,2BHK,2944,2.66 Cr,1,Booked,Self-Funded,Agent_C,57,Male,Ready
+TXN_1024,2022-01-26,Project_Delta,Prestige,whitefield,2BHK,3154,2.24 Cr,4,Pending,Loan,Agent_C,57,Male,Ready
+TXN_1025,2023-01-10,Project_Delta,Godrej,North Bangalore,Villa,1185,1.13 Cr,9,,Self-Funded,Agent_C,50,Male,Ready
+TXN_1026,2022-03-12,Project_Beta,Prestige,HSR Layout,3BHK,2622,1.41 Cr,4,Booked,Cheque,Agent_C,58,Male,Under Construction
+TXN_1027,2022-01-01,Project_Beta,DLF,Electronic City,4BHK,3020,2.94 Cr,6,,Loan,Agent_B,49,Male,Under Construction
+TXN_1028,2022-07-16,Project_Delta,Brigade,North Bangalore,2BHK,1235,0.69 Cr,9,Pending,Cheque,Agent_C,58,Female,Under Construction
+TXN_1029,2023-04-08,Project_Alpha,DLF,whitefield,Villa,1251,1.44 Cr,7,Cancelled,Loan,Agent_D,38,Female,Ready
+TXN_1030,2022-11-09,Project_Beta,Prestige,HSR Layout,3BHK,2575,1.44 Cr,5,Pending,Cheque,Agent_D,34,Male,Under Construction
+TXN_1031,2023-10-28,Project_Gamma,SOBHA,whitefield,2BHK,2998,1.68 Cr,7,,Loan,Agent_D,48,Male,Under Construction
+TXN_1032,2023-04-13,Project_Beta,Prestige,Whitefield,Villa,1375,0.89 Cr,7,Pending,Cheque,Agent_B,38,Female,Ready
+TXN_1033,2022-06-16,Project_Beta,Godrej,whitefield,Villa,3425,3.52 Cr,9,Booked,Loan,Agent_D,57,Female,Under Construction
+TXN_1034,2023-04-11,Project_Gamma,DLF,Sarjapur,3BHK,1424,0.92 Cr,10,,Self-Funded,Agent_A,57,Male,Ready
+TXN_1035,2022-12-06,Project_Beta,SOBHA,Sarjapur,2BHK,1440,1.48 Cr,3,Booked,Loan,Agent_A,52,Female,Ready
+TXN_1036,2022-01-10,Project_Beta,prestige,North Bangalore,3BHK,1921,1.43 Cr,2,Cancelled,Cheque,Agent_B,48,Female,Ready
+TXN_1037,2023-10-08,Project_Gamma,Puravankara,sarjapur,3BHK,2438,2.88 Cr,9,Booked,Cheque,Agent_A,58,Female,Ready
+TXN_1038,2023-01-09,Project_Gamma,DLF,Sarjapur,4BHK,1259,1.31 Cr,4,Pending,Self-Funded,Agent_D,38,Male,Under Construction
+TXN_1039,2022-01-30,Project_Delta,Sobha,HSR Layout,4BHK,1064,0.73 Cr,3,Booked,Cheque,Agent_A,56,Female,Under Construction
+TXN_1040,2022-06-28,Project_Beta,DLF,Whitefield,4BHK,1625,1.06 Cr,2,Pending,Self-Funded,Agent_C,46,Female,Under Construction
+TXN_1041,2023-02-19,Project_Delta,DLF,Whitefield,4BHK,3422,3.81 Cr,,Pending,Self-Funded,Agent_C,47,Male,Under Construction
+TXN_1042,2022-09-17,Project_Beta,SOBHA,North Bangalore,4BHK,2466,1.65 Cr,2,,Loan,Agent_C,55,Female,Ready
+TXN_1043,2023-02-05,Project_Alpha,Sobha,sarjapur,Villa,3430,3.54 Cr,2,Cancelled,Loan,Agent_D,52,Male,Ready
+TXN_1044,2023-03-22,Project_Gamma,Brigade,HSR Layout,2BHK,3167,2.8 Cr,1,,Loan,Agent_D,45,Female,Under Construction
+TXN_1045,2022-02-08,Project_Delta,Puravankara,sarjapur,4BHK,1062,1.11 Cr,6,Booked,Self-Funded,Agent_D,37,Female,Ready
+TXN_1046,2022-06-09,Project_Beta,Brigade,HSR Layout,3BHK,2501,1.89 Cr,1,Pending,Self-Funded,Agent_A,59,Male,Under Construction
+TXN_1047,2022-01-26,Project_Gamma,Prestige,Whitefield,4BHK,1658,1.69 Cr,8,Cancelled,Loan,Agent_D,52,Male,Under Construction
+TXN_1048,2022-09-18,Project_Gamma,Puravankara,Sarjapur,3BHK,939,0.59 Cr,10,,Loan,Agent_A,31,Male,Ready
+TXN_1049,2022-11-18,Project_Alpha,prestige,Sarjapur,4BHK,3292,2.72 Cr,4,,Self-Funded,Agent_D,56,Female,Ready
+TXN_1050,2023-06-04,Project_Delta,DLF,Electronic City,4BHK,1198,0.8 Cr,1,Booked,Self-Funded,Agent_D,50,Female,Ready
+TXN_1051,2022-03-26,Project_Beta,prestige,Whitefield,4BHK,2389,1.34 Cr,4,Booked,Cheque,Agent_C,50,Female,Under Construction
+TXN_1052,2023-06-03,Project_Alpha,Sobha,Electronic City,3BHK,3499,1.92 Cr,8,Booked,Cheque,Agent_C,48,Female,Under Construction
+TXN_1053,2022-12-15,Project_Beta,Puravankara,North Bangalore,3BHK,2493,1.92 Cr,6,,Self-Funded,Agent_A,33,Female,Under Construction
+TXN_1054,2023-10-27,Project_Gamma,Sobha,whitefield,3BHK,2052,2.12 Cr,2,Cancelled,Cheque,Agent_B,32,Female,Ready
+TXN_1055,2023-04-27,Project_Beta,Sobha,Whitefield,Villa,1729,1.95 Cr,4,,Loan,Agent_A,26,Female,Under Construction
+TXN_1056,2023-10-23,Project_Delta,Prestige,North Bangalore,3BHK,3374,4.03 Cr,4,Pending,Self-Funded,Agent_D,36,Male,Under Construction
+TXN_1057,2022-04-11,Project_Gamma,Godrej,North Bangalore,4BHK,2293,1.32 Cr,8,,Loan,Agent_A,56,Female,Ready
+TXN_1058,2022-05-06,Project_Beta,Prestige,Electronic City,3BHK,1626,1.07 Cr,6,Pending,Self-Funded,Agent_A,44,Female,Under Construction
+TXN_1059,2022-12-24,Project_Delta,Godrej,Sarjapur,2BHK,2310,1.92 Cr,9,Pending,Cheque,Agent_D,52,Female,Ready
+TXN_1060,2023-11-04,Project_Beta,DLF,sarjapur,4BHK,1305,1.48 Cr,4,Booked,Cheque,Agent_A,44,Male,Under Construction
+TXN_1061,2022-01-22,Project_Delta,Godrej,North Bangalore,4BHK,1076,1.25 Cr,8,Cancelled,Loan,Agent_D,54,Female,Under Construction
+TXN_1062,2022-12-15,Project_Delta,DLF,Sarjapur,3BHK,3342,1.87 Cr,3,Booked,Self-Funded,Agent_B,40,Female,Ready
+TXN_1063,2022-04-11,Project_Alpha,Brigade,Sarjapur,4BHK,1778,2.13 Cr,6,Cancelled,Loan,Agent_A,45,Female,Under Construction
+TXN_1064,2023-04-10,Project_Delta,prestige,whitefield,3BHK,2536,2.88 Cr,4,,Loan,Agent_A,59,Female,Under Construction
+TXN_1065,2022-10-10,Project_Gamma,SOBHA,Electronic City,Villa,3130,3.6 Cr,6,Cancelled,Loan,Agent_B,33,Male,Under Construction
+TXN_1066,2023-03-11,Project_Beta,Godrej,Electronic City,2BHK,2370,1.96 Cr,,Cancelled,Loan,Agent_B,43,Female,Under Construction
+TXN_1067,2022-02-03,Project_Delta,Godrej,North Bangalore,Villa,1363,0.81 Cr,7,Booked,Cheque,Agent_C,30,Female,Ready
+TXN_1068,2023-08-10,Project_Beta,Sobha,Electronic City,4BHK,2147,1.09 Cr,3,Pending,Self-Funded,Agent_B,60,Male,Ready
+TXN_1069,2022-06-26,Project_Beta,Brigade,sarjapur,3BHK,3472,2.14 Cr,,Booked,Cheque,Agent_B,60,Male,Ready
+TXN_1070,2022-12-05,Project_Delta,Sobha,North Bangalore,2BHK,1400,1.46 Cr,4,,Loan,Agent_C,34,Female,Ready
+TXN_1071,2022-09-18,Project_Gamma,Godrej,North Bangalore,Villa,3492,3.0 Cr,9,,Loan,Agent_D,43,Female,Under Construction
+TXN_1072,2023-03-10,Project_Delta,Brigade,Sarjapur,Villa,1053,0.56 Cr,5,Pending,Self-Funded,Agent_D,29,Female,Under Construction
+TXN_1073,2023-05-12,Project_Alpha,Prestige,sarjapur,4BHK,3479,2.7 Cr,3,Cancelled,Cheque,Agent_B,59,Female,Under Construction
+TXN_1074,2022-12-19,Project_Alpha,SOBHA,North Bangalore,3BHK,3032,3.44 Cr,1,Cancelled,Cheque,Agent_C,56,Male,Ready
+TXN_1075,2022-04-23,Project_Alpha,Sobha,Whitefield,Villa,1699,1.58 Cr,2,,Loan,Agent_A,57,Male,Ready
+TXN_1076,2023-08-04,Project_Alpha,DLF,whitefield,Villa,2325,2.74 Cr,4,Pending,Loan,Agent_C,41,Male,Under Construction
+TXN_1077,2023-11-01,Project_Delta,Brigade,HSR Layout,4BHK,1955,1.95 Cr,6,,Loan,Agent_B,40,Female,Ready
+TXN_1078,2022-02-23,Project_Delta,Prestige,sarjapur,3BHK,2081,1.72 Cr,3,,Cheque,Agent_C,39,Male,Ready
+TXN_1079,2023-04-24,Project_Delta,Puravankara,North Bangalore,3BHK,988,1.01 Cr,,Cancelled,Loan,Agent_B,56,Male,Ready
+TXN_1080,2022-09-04,Project_Delta,SOBHA,Sarjapur,2BHK,2407,1.8 Cr,4,,Cheque,Agent_D,51,Male,Under Construction
+TXN_1081,2022-08-28,Project_Alpha,Brigade,whitefield,2BHK,2335,2.55 Cr,6,Pending,Cheque,Agent_B,52,Male,Under Construction
+TXN_1082,2022-08-04,Project_Beta,Prestige,whitefield,Villa,1263,1.04 Cr,1,Booked,Loan,Agent_D,49,Male,Under Construction
+TXN_1083,2023-05-13,Project_Alpha,Sobha,sarjapur,3BHK,2196,2.0 Cr,,,Loan,Agent_D,52,Female,Under Construction
+TXN_1084,2023-08-22,Project_Beta,Sobha,North Bangalore,4BHK,2059,2.39 Cr,2,Cancelled,Self-Funded,Agent_D,54,Female,Under Construction
+TXN_1085,2022-09-06,Project_Gamma,SOBHA,whitefield,Villa,2008,1.52 Cr,4,Booked,Self-Funded,Agent_D,52,Female,Under Construction
+TXN_1086,2023-07-18,Project_Gamma,Puravankara,whitefield,2BHK,3061,2.64 Cr,6,Booked,Cheque,Agent_A,42,Female,Ready
+TXN_1087,2023-05-03,Project_Gamma,Prestige,whitefield,2BHK,1217,0.94 Cr,1,,Cheque,Agent_A,60,Female,Ready
+TXN_1088,2022-05-06,Project_Delta,brigade,Sarjapur,Villa,1863,1.16 Cr,,,Cheque,Agent_A,58,Male,Ready
+TXN_1089,2023-06-30,Project_Alpha,Brigade,North Bangalore,3BHK,2517,1.33 Cr,4,,Self-Funded,Agent_C,46,Female,Under Construction
+TXN_1090,2023-10-16,Project_Gamma,Prestige,sarjapur,3BHK,3294,2.14 Cr,9,Booked,Cheque,Agent_A,46,Female,Under Construction
+TXN_1091,2022-09-13,Project_Alpha,Brigade,sarjapur,2BHK,2813,2.79 Cr,1,Cancelled,Loan,Agent_D,42,Male,Under Construction
+TXN_1092,2022-06-11,Project_Alpha,DLF,HSR Layout,2BHK,2021,1.31 Cr,4,,Cheque,Agent_B,38,Female,Under Construction
+TXN_1093,2022-12-16,Project_Alpha,DLF,whitefield,Villa,2651,2.03 Cr,10,Cancelled,Loan,Agent_C,58,Male,Under Construction
+TXN_1094,2023-11-17,Project_Alpha,SOBHA,North Bangalore,3BHK,1142,1.07 Cr,5,,Self-Funded,Agent_C,53,Female,Ready
+TXN_1095,2023-01-01,Project_Gamma,brigade,HSR Layout,2BHK,2587,2.16 Cr,,Pending,Loan,Agent_C,25,Female,Ready
+TXN_1096,2022-06-23,Project_Delta,brigade,Whitefield,2BHK,1727,1.87 Cr,4,,Cheque,Agent_D,29,Male,Ready
+TXN_1097,2023-09-12,Project_Delta,Brigade,Electronic City,Villa,1294,1.23 Cr,8,Booked,Loan,Agent_C,30,Male,Under Construction
+TXN_1098,2023-04-13,Project_Gamma,Prestige,North Bangalore,3BHK,2773,2.94 Cr,9,Booked,Loan,Agent_C,47,Male,Under Construction
+TXN_1099,2023-05-01,Project_Alpha,Godrej,sarjapur,4BHK,3311,2.89 Cr,1,,Loan,Agent_D,34,Female,Under Construction
+TXN_1100,2023-03-26,Project_Delta,Godrej,North Bangalore,2BHK,2938,3.29 Cr,7,Pending,Self-Funded,Agent_C,33,Female,Ready
+TXN_1101,2023-09-06,Project_Gamma,Puravankara,North Bangalore,2BHK,2299,1.22 Cr,4,Booked,Self-Funded,Agent_A,46,Female,Ready
+TXN_1102,2022-05-17,Project_Beta,prestige,HSR Layout,3BHK,1844,1.33 Cr,4,Pending,Self-Funded,Agent_D,36,Female,Ready
+TXN_1103,2022-06-02,Project_Beta,brigade,whitefield,Villa,1789,1.14 Cr,6,Cancelled,Self-Funded,Agent_C,57,Female,Under Construction
+TXN_1104,2022-10-30,Project_Beta,Puravankara,sarjapur,3BHK,2618,1.44 Cr,6,Booked,Loan,Agent_D,44,Female,Under Construction
+TXN_1105,2023-06-17,Project_Alpha,Godrej,North Bangalore,Villa,2653,2.81 Cr,9,Cancelled,Loan,Agent_C,44,Female,Under Construction
+TXN_1106,2022-09-26,Project_Gamma,DLF,North Bangalore,3BHK,1947,1.44 Cr,1,Cancelled,Self-Funded,Agent_B,57,Male,Under Construction
+TXN_1107,2023-07-14,Project_Alpha,brigade,whitefield,3BHK,1242,1.09 Cr,2,Cancelled,Self-Funded,Agent_D,41,Male,Ready
+TXN_1108,2023-10-07,Project_Delta,Prestige,HSR Layout,3BHK,1683,0.85 Cr,6,,Loan,Agent_C,53,Female,Ready
+TXN_1109,2022-10-31,Project_Beta,Prestige,Electronic City,3BHK,2855,2.98 Cr,5,,Loan,Agent_B,60,Female,Under Construction
+TXN_1110,2023-11-27,Project_Alpha,DLF,whitefield,Villa,2822,3.01 Cr,8,Pending,Loan,Agent_C,52,Female,Ready
+TXN_1111,2022-01-28,Project_Gamma,Brigade,North Bangalore,4BHK,3192,3.5 Cr,5,Pending,Self-Funded,Agent_A,34,Male,Ready
+TXN_1112,2023-10-16,Project_Delta,prestige,Sarjapur,3BHK,3304,1.72 Cr,1,Booked,Loan,Agent_C,37,Male,Ready
+TXN_1113,2022-05-30,Project_Delta,Puravankara,whitefield,2BHK,2589,2.14 Cr,9,Booked,Cheque,Agent_C,60,Female,Ready
+TXN_1114,2022-04-09,Project_Beta,brigade,sarjapur,4BHK,2791,2.46 Cr,3,,Loan,Agent_A,26,Female,Ready
+TXN_1115,2022-07-23,Project_Beta,DLF,Sarjapur,4BHK,2284,1.54 Cr,,,Self-Funded,Agent_A,44,Male,Under Construction
+TXN_1116,2022-03-08,Project_Delta,SOBHA,Electronic City,4BHK,1026,1.23 Cr,2,Pending,Loan,Agent_D,53,Male,Under Construction
+TXN_1117,2022-03-25,Project_Alpha,Prestige,Sarjapur,4BHK,1815,1.61 Cr,7,Cancelled,Loan,Agent_C,28,Male,Ready
+TXN_1118,2023-08-04,Project_Alpha,Brigade,Whitefield,Villa,3255,2.54 Cr,3,Cancelled,Self-Funded,Agent_C,41,Female,Under Construction
+TXN_1119,2022-02-02,Project_Alpha,SOBHA,whitefield,2BHK,3161,3.43 Cr,6,Cancelled,Self-Funded,Agent_A,25,Female,Under Construction
+TXN_1120,2022-01-28,Project_Alpha,Puravankara,Sarjapur,4BHK,1925,1.96 Cr,6,,Loan,Agent_D,30,Female,Ready
+TXN_1121,2022-10-26,Project_Gamma,Sobha,Sarjapur,2BHK,1540,1.76 Cr,1,Pending,Loan,Agent_C,49,Female,Under Construction
+TXN_1122,2023-01-12,Project_Delta,DLF,Electronic City,Villa,1292,0.66 Cr,9,Booked,Loan,Agent_D,37,Male,Under Construction
+TXN_1123,2023-08-30,Project_Beta,Brigade,whitefield,4BHK,3421,2.81 Cr,9,Booked,Self-Funded,Agent_D,51,Male,Ready
+TXN_1124,2022-01-01,Project_Delta,brigade,sarjapur,3BHK,2105,1.9 Cr,6,Pending,Cheque,Agent_D,48,Female,Under Construction
+TXN_1125,2022-11-21,Project_Delta,SOBHA,whitefield,4BHK,3125,3.46 Cr,6,Booked,Self-Funded,Agent_D,55,Male,Ready
+TXN_1126,2022-04-01,Project_Delta,prestige,whitefield,Villa,1182,0.71 Cr,3,Booked,Loan,Agent_D,38,Male,Ready
+TXN_1127,2023-04-17,Project_Gamma,DLF,North Bangalore,Villa,2172,2.0 Cr,1,Booked,Self-Funded,Agent_A,60,Male,Ready
+TXN_1128,2022-08-11,Project_Beta,Brigade,whitefield,2BHK,3077,1.73 Cr,1,,Self-Funded,Agent_B,46,Female,Under Construction
+TXN_1129,2023-08-12,Project_Gamma,Brigade,Sarjapur,4BHK,1994,2.09 Cr,7,,Loan,Agent_A,40,Female,Ready
+TXN_1130,2022-04-01,Project_Delta,Godrej,Whitefield,Villa,2653,2.24 Cr,9,,Loan,Agent_C,28,Male,Under Construction
+TXN_1131,2022-02-22,Project_Gamma,brigade,HSR Layout,3BHK,2813,2.93 Cr,10,,Cheque,Agent_B,54,Male,Ready
+TXN_1132,2022-01-08,Project_Delta,brigade,sarjapur,Villa,2576,2.82 Cr,6,Booked,Self-Funded,Agent_D,39,Male,Ready
+TXN_1133,2023-02-12,Project_Alpha,Brigade,HSR Layout,3BHK,1137,0.74 Cr,3,,Self-Funded,Agent_A,30,Male,Under Construction
+TXN_1134,2022-01-24,Project_Delta,Prestige,North Bangalore,Villa,3103,3.11 Cr,3,,Self-Funded,Agent_C,35,Male,Under Construction
+TXN_1135,2022-03-07,Project_Alpha,Puravankara,sarjapur,4BHK,2657,3.18 Cr,10,Pending,Cheque,Agent_A,38,Male,Under Construction
+TXN_1136,2023-10-11,Project_Gamma,DLF,Electronic City,Villa,2015,2.21 Cr,9,Booked,Self-Funded,Agent_B,49,Female,Ready
+TXN_1137,2023-03-29,Project_Alpha,Godrej,HSR Layout,Villa,1853,1.61 Cr,1,Cancelled,Self-Funded,Agent_A,31,Female,Under Construction
+TXN_1138,2022-09-25,Project_Delta,Brigade,whitefield,3BHK,2131,1.31 Cr,,Cancelled,Loan,Agent_D,36,Male,Ready
+TXN_1139,2023-07-01,Project_Beta,DLF,Whitefield,Villa,2180,1.57 Cr,8,Booked,Cheque,Agent_B,38,Female,Ready
+TXN_1140,2023-03-14,Project_Beta,Brigade,Sarjapur,4BHK,1039,1.03 Cr,2,Cancelled,Self-Funded,Agent_C,27,Female,Ready
+TXN_1141,2023-08-11,Project_Beta,brigade,HSR Layout,4BHK,3453,2.04 Cr,6,Cancelled,Cheque,Agent_D,38,Male,Under Construction
+TXN_1142,2023-04-17,Project_Beta,Godrej,Electronic City,Villa,2283,2.27 Cr,5,,Cheque,Agent_B,25,Female,Ready
+TXN_1143,2022-02-07,Project_Beta,brigade,Whitefield,4BHK,2297,1.82 Cr,1,,Loan,Agent_D,38,Male,Under Construction
+TXN_1144,2023-05-11,Project_Gamma,Prestige,whitefield,2BHK,1985,1.23 Cr,8,Booked,Loan,Agent_D,39,Female,Under Construction
+TXN_1145,2023-02-24,Project_Gamma,Prestige,Whitefield,4BHK,2238,2.4 Cr,4,Pending,Loan,Agent_B,57,Male,Ready
+TXN_1146,2023-09-25,Project_Beta,Sobha,Whitefield,2BHK,2846,2.11 Cr,2,Cancelled,Cheque,Agent_C,53,Female,Ready
+TXN_1147,2022-01-13,Project_Delta,SOBHA,Whitefield,2BHK,980,1.02 Cr,8,,Loan,Agent_A,58,Male,Under Construction
+TXN_1148,2022-03-25,Project_Alpha,Godrej,Electronic City,3BHK,3411,2.16 Cr,1,Cancelled,Cheque,Agent_D,51,Female,Under Construction
+TXN_1149,2023-04-19,Project_Gamma,Puravankara,sarjapur,2BHK,2142,2.43 Cr,5,Booked,Self-Funded,Agent_A,50,Male,Ready
+TXN_1150,2023-02-13,Project_Alpha,Brigade,sarjapur,3BHK,3453,3.12 Cr,1,Cancelled,Cheque,Agent_C,49,Male,Under Construction
+TXN_1151,2023-02-06,Project_Gamma,Prestige,Electronic City,Villa,2659,2.81 Cr,9,Booked,Cheque,Agent_B,41,Female,Under Construction
+TXN_1152,2022-04-18,Project_Gamma,brigade,Sarjapur,2BHK,1260,0.67 Cr,7,Booked,Self-Funded,Agent_A,46,Male,Ready
+TXN_1153,2022-08-23,Project_Beta,prestige,sarjapur,Villa,2968,2.68 Cr,7,Booked,Loan,Agent_B,25,Male,Under Construction
+TXN_1154,2022-10-31,Project_Alpha,prestige,Sarjapur,Villa,2252,2.22 Cr,10,Cancelled,Loan,Agent_B,52,Male,Ready
+TXN_1155,2022-06-06,Project_Alpha,DLF,Sarjapur,Villa,3133,2.95 Cr,4,Booked,Cheque,Agent_D,40,Male,Ready
+TXN_1156,2022-12-09,Project_Delta,Brigade,HSR Layout,4BHK,3195,3.71 Cr,,Cancelled,Self-Funded,Agent_D,36,Female,Under Construction
+TXN_1157,2022-02-02,Project_Gamma,prestige,sarjapur,Villa,2140,1.64 Cr,6,Pending,Cheque,Agent_D,57,Female,Under Construction
+TXN_1158,2023-01-06,Project_Gamma,Sobha,sarjapur,3BHK,3091,2.61 Cr,10,Booked,Cheque,Agent_B,39,Male,Under Construction
+TXN_1159,2023-06-10,Project_Alpha,Sobha,whitefield,2BHK,2341,2.1 Cr,3,,Self-Funded,Agent_A,43,Male,Ready
+TXN_1160,2022-12-19,Project_Gamma,brigade,Sarjapur,4BHK,1347,1.59 Cr,,Cancelled,Self-Funded,Agent_B,30,Male,Under Construction
+TXN_1161,2023-09-11,Project_Delta,prestige,Electronic City,Villa,2924,3.06 Cr,9,Cancelled,Loan,Agent_A,37,Female,Ready
+TXN_1162,2023-05-17,Project_Gamma,Brigade,whitefield,3BHK,3358,2.82 Cr,,,Self-Funded,Agent_A,38,Female,Under Construction
+TXN_1163,2022-04-04,Project_Beta,DLF,sarjapur,3BHK,3384,2.78 Cr,4,Pending,Cheque,Agent_D,27,Male,Under Construction
+TXN_1164,2022-12-30,Project_Delta,Sobha,whitefield,3BHK,3215,1.66 Cr,5,Cancelled,Loan,Agent_D,50,Female,Under Construction
+TXN_1165,2022-03-14,Project_Gamma,prestige,Sarjapur,Villa,3305,3.37 Cr,,Booked,Self-Funded,Agent_D,45,Female,Under Construction
+TXN_1166,2022-07-20,Project_Gamma,Brigade,sarjapur,2BHK,3446,1.92 Cr,10,Booked,Loan,Agent_B,53,Female,Under Construction
+TXN_1167,2023-07-15,Project_Gamma,SOBHA,Whitefield,2BHK,2904,3.41 Cr,7,Booked,Cheque,Agent_C,36,Female,Under Construction
+TXN_1168,2023-08-14,Project_Alpha,Prestige,Electronic City,Villa,2820,1.96 Cr,3,Cancelled,Self-Funded,Agent_C,57,Female,Ready
+TXN_1169,2022-09-15,Project_Alpha,SOBHA,Whitefield,2BHK,2008,1.69 Cr,8,Pending,Cheque,Agent_A,29,Male,Under Construction
+TXN_1170,2022-07-16,Project_Alpha,brigade,whitefield,3BHK,3175,2.94 Cr,5,Pending,Cheque,Agent_B,56,Female,Ready
+TXN_1171,2023-08-02,Project_Beta,brigade,North Bangalore,Villa,1301,0.91 Cr,6,Cancelled,Cheque,Agent_B,38,Female,Ready
+TXN_1172,2022-04-16,Project_Alpha,Godrej,North Bangalore,3BHK,1441,1.32 Cr,4,Booked,Cheque,Agent_C,32,Female,Ready
+TXN_1173,2022-01-24,Project_Beta,Brigade,whitefield,3BHK,3054,2.39 Cr,,,Cheque,Agent_B,42,Female,Ready
+TXN_1174,2022-07-06,Project_Delta,prestige,whitefield,4BHK,1420,1.48 Cr,9,,Self-Funded,Agent_B,30,Female,Ready
+TXN_1175,2023-04-17,Project_Gamma,Godrej,North Bangalore,2BHK,3419,3.89 Cr,2,,Loan,Agent_C,29,Female,Ready
+TXN_1176,2022-10-29,Project_Gamma,Sobha,North Bangalore,3BHK,1977,1.56 Cr,2,Pending,Loan,Agent_A,55,Female,Ready
+TXN_1177,2023-09-20,Project_Gamma,SOBHA,sarjapur,Villa,2577,1.48 Cr,8,Cancelled,Loan,Agent_C,43,Male,Ready
+TXN_1178,2023-03-05,Project_Gamma,Sobha,Electronic City,2BHK,2783,1.51 Cr,8,Booked,Self-Funded,Agent_D,58,Female,Ready
+TXN_1179,2023-09-21,Project_Beta,Sobha,Electronic City,2BHK,3115,2.73 Cr,6,Pending,Cheque,Agent_B,33,Female,Under Construction
+TXN_1180,2022-07-05,Project_Gamma,SOBHA,sarjapur,3BHK,1764,1.35 Cr,10,Booked,Self-Funded,Agent_B,51,Female,Ready
+TXN_1181,2022-03-06,Project_Beta,Godrej,HSR Layout,4BHK,1328,1.59 Cr,9,,Loan,Agent_A,29,Female,Under Construction
+TXN_1182,2022-10-02,Project_Alpha,Sobha,North Bangalore,4BHK,3162,2.79 Cr,3,Cancelled,Self-Funded,Agent_B,28,Male,Under Construction
+TXN_1183,2022-11-21,Project_Alpha,prestige,Sarjapur,2BHK,1506,0.91 Cr,6,Booked,Cheque,Agent_D,50,Female,Ready
+TXN_1184,2023-09-28,Project_Alpha,brigade,whitefield,Villa,1862,1.82 Cr,9,,Loan,Agent_B,47,Female,Ready
+TXN_1185,2022-01-02,Project_Alpha,Brigade,Sarjapur,2BHK,3315,2.8 Cr,9,Booked,Loan,Agent_D,60,Male,Ready
+TXN_1186,2023-02-16,Project_Gamma,brigade,sarjapur,4BHK,1259,1.3 Cr,6,Cancelled,Cheque,Agent_B,26,Male,Under Construction
+TXN_1187,2022-08-17,Project_Gamma,Puravankara,Sarjapur,4BHK,1358,0.89 Cr,6,,Cheque,Agent_A,37,Male,Under Construction
+TXN_1188,2023-05-08,Project_Gamma,Brigade,Sarjapur,2BHK,3219,3.21 Cr,8,Pending,Self-Funded,Agent_B,52,Female,Under Construction
+TXN_1189,2023-04-09,Project_Gamma,Prestige,Sarjapur,Villa,2870,3.06 Cr,2,Pending,Cheque,Agent_D,26,Female,Ready
+TXN_1190,2022-07-30,Project_Beta,Prestige,Electronic City,3BHK,2764,2.52 Cr,1,Pending,Cheque,Agent_D,53,Female,Under Construction
+TXN_1191,2023-05-07,Project_Gamma,DLF,North Bangalore,4BHK,2170,2.07 Cr,10,Booked,Self-Funded,Agent_D,35,Male,Under Construction
+TXN_1192,2023-11-06,Project_Beta,Puravankara,HSR Layout,3BHK,2160,2.06 Cr,2,Cancelled,Loan,Agent_C,59,Female,Ready
+TXN_1193,2023-10-12,Project_Gamma,Prestige,sarjapur,4BHK,3291,2.36 Cr,3,,Cheque,Agent_C,49,Male,Ready
+TXN_1194,2023-03-14,Project_Beta,DLF,Sarjapur,3BHK,2982,2.11 Cr,,,Self-Funded,Agent_A,30,Female,Under Construction
+TXN_1195,2023-09-30,Project_Delta,Puravankara,North Bangalore,Villa,2479,1.57 Cr,2,Cancelled,Cheque,Agent_C,46,Female,Ready
+TXN_1196,2023-10-03,Project_Beta,Brigade,North Bangalore,4BHK,3144,2.17 Cr,3,Pending,Cheque,Agent_D,34,Female,Under Construction
+TXN_1197,2023-07-21,Project_Beta,prestige,whitefield,4BHK,2048,1.83 Cr,5,Booked,Cheque,Agent_C,42,Male,Ready
+TXN_1198,2023-09-30,Project_Delta,brigade,Electronic City,3BHK,2380,2.11 Cr,3,Pending,Self-Funded,Agent_A,42,Male,Under Construction
+TXN_1199,2022-09-06,Project_Beta,prestige,North Bangalore,4BHK,2829,1.75 Cr,7,Booked,Self-Funded,Agent_D,40,Male,Ready
+TXN_1200,2022-01-14,Project_Beta,prestige,whitefield,4BHK,1888,1.82 Cr,2,Booked,Self-Funded,Agent_B,58,Female,Under Construction
+TXN_1201,2022-08-30,Project_Gamma,Godrej,sarjapur,4BHK,3297,1.83 Cr,7,Cancelled,Loan,Agent_C,51,Female,Under Construction
+TXN_1202,2022-04-29,Project_Delta,DLF,HSR Layout,4BHK,2601,1.53 Cr,9,Pending,Cheque,Agent_A,50,Female,Ready
+TXN_1203,2022-02-24,Project_Delta,Sobha,Whitefield,Villa,2067,2.46 Cr,8,Pending,Cheque,Agent_D,59,Male,Under Construction
+TXN_1204,2022-09-12,Project_Alpha,SOBHA,Electronic City,Villa,1859,1.97 Cr,6,Pending,Self-Funded,Agent_D,48,Female,Under Construction
+TXN_1205,2023-02-23,Project_Alpha,brigade,North Bangalore,3BHK,1562,1.15 Cr,8,Booked,Cheque,Agent_C,39,Female,Under Construction
+TXN_1206,2022-12-23,Project_Gamma,prestige,Whitefield,2BHK,2102,2.29 Cr,1,,Cheque,Agent_C,38,Male,Under Construction
+TXN_1207,2022-12-28,Project_Alpha,Brigade,Electronic City,Villa,906,0.46 Cr,5,,Loan,Agent_B,48,Female,Ready
+TXN_1208,2023-03-22,Project_Gamma,Puravankara,Sarjapur,2BHK,1674,1.21 Cr,5,,Loan,Agent_C,26,Female,Ready
+TXN_1209,2023-09-13,Project_Alpha,prestige,Whitefield,2BHK,2200,2.0 Cr,7,,Loan,Agent_B,31,Male,Under Construction
+TXN_1210,2022-04-16,Project_Delta,prestige,North Bangalore,3BHK,3020,2.42 Cr,3,,Loan,Agent_D,52,Male,Under Construction
+TXN_1211,2023-06-01,Project_Gamma,Brigade,Electronic City,3BHK,2759,2.31 Cr,2,Booked,Self-Funded,Agent_A,33,Male,Ready
+TXN_1212,2023-08-14,Project_Alpha,Sobha,North Bangalore,4BHK,2399,1.44 Cr,6,Booked,Self-Funded,Agent_C,30,Male,Under Construction
+TXN_1213,2022-08-05,Project_Beta,Puravankara,Electronic City,3BHK,1291,1.52 Cr,,Pending,Self-Funded,Agent_C,40,Female,Under Construction
+TXN_1214,2022-08-03,Project_Gamma,Prestige,Electronic City,3BHK,1618,1.48 Cr,3,Cancelled,Cheque,Agent_D,31,Male,Ready
+TXN_1215,2023-01-25,Project_Beta,SOBHA,Whitefield,Villa,1971,1.69 Cr,4,,Loan,Agent_A,31,Female,Ready
+TXN_1216,2023-01-18,Project_Alpha,prestige,HSR Layout,2BHK,1785,1.45 Cr,9,Cancelled,Loan,Agent_C,28,Female,Ready
+TXN_1217,2022-09-28,Project_Delta,prestige,North Bangalore,2BHK,3152,3.44 Cr,10,,Loan,Agent_C,59,Male,Ready
+TXN_1218,2023-07-05,Project_Beta,Puravankara,whitefield,2BHK,3142,1.77 Cr,5,,Cheque,Agent_A,28,Male,Ready
+TXN_1219,2023-03-07,Project_Beta,Puravankara,whitefield,4BHK,1022,0.97 Cr,,,Loan,Agent_A,32,Female,Ready
+TXN_1220,2022-04-09,Project_Beta,brigade,North Bangalore,2BHK,1810,2.02 Cr,3,Cancelled,Self-Funded,Agent_A,55,Male,Under Construction
+TXN_1221,2023-05-10,Project_Gamma,SOBHA,sarjapur,Villa,979,0.86 Cr,3,Booked,Loan,Agent_A,50,Male,Under Construction
+TXN_1222,2022-05-13,Project_Gamma,Sobha,HSR Layout,3BHK,1438,1.13 Cr,,Pending,Loan,Agent_B,52,Female,Ready
+TXN_1223,2022-10-19,Project_Gamma,Puravankara,Whitefield,2BHK,2536,1.48 Cr,10,Pending,Loan,Agent_A,44,Male,Under Construction
+TXN_1224,2022-02-08,Project_Gamma,SOBHA,whitefield,Villa,2140,1.37 Cr,7,,Cheque,Agent_B,43,Male,Ready
+TXN_1225,2022-04-21,Project_Alpha,Prestige,HSR Layout,4BHK,2175,2.25 Cr,4,Booked,Loan,Agent_C,30,Male,Under Construction
+TXN_1226,2022-10-24,Project_Delta,brigade,whitefield,4BHK,1069,0.64 Cr,,Booked,Self-Funded,Agent_D,34,Female,Ready
+TXN_1227,2022-03-26,Project_Gamma,Sobha,sarjapur,Villa,2541,2.26 Cr,2,Pending,Loan,Agent_C,37,Female,Ready
+TXN_1228,2022-08-12,Project_Delta,brigade,Electronic City,2BHK,3278,2.79 Cr,6,Booked,Self-Funded,Agent_C,47,Female,Ready
+TXN_1229,2022-01-23,Project_Beta,prestige,Electronic City,4BHK,1084,0.6 Cr,,,Self-Funded,Agent_A,34,Female,Under Construction
+TXN_1230,2022-05-08,Project_Gamma,DLF,sarjapur,3BHK,3482,2.33 Cr,4,Booked,Cheque,Agent_C,55,Female,Under Construction
+TXN_1231,2022-10-14,Project_Beta,brigade,HSR Layout,Villa,1688,1.53 Cr,6,Cancelled,Loan,Agent_D,55,Male,Under Construction
+TXN_1232,2023-05-11,Project_Gamma,Sobha,Whitefield,2BHK,1820,1.26 Cr,6,Cancelled,Self-Funded,Agent_B,26,Female,Under Construction
+TXN_1233,2023-03-23,Project_Beta,Puravankara,HSR Layout,2BHK,1828,1.48 Cr,6,Pending,Cheque,Agent_A,34,Male,Under Construction
+TXN_1234,2022-06-19,Project_Gamma,Brigade,sarjapur,2BHK,3080,2.61 Cr,5,,Self-Funded,Agent_B,60,Male,Under Construction
+TXN_1235,2023-04-17,Project_Delta,Godrej,Electronic City,3BHK,2947,2.13 Cr,5,Pending,Self-Funded,Agent_A,56,Female,Under Construction
+TXN_1236,2022-10-08,Project_Gamma,prestige,Whitefield,2BHK,1053,0.79 Cr,7,Pending,Cheque,Agent_C,31,Male,Under Construction
+TXN_1237,2022-02-26,Project_Delta,SOBHA,HSR Layout,2BHK,1651,1.62 Cr,6,Cancelled,Cheque,Agent_D,30,Female,Under Construction
+TXN_1238,2023-01-23,Project_Delta,Puravankara,Sarjapur,2BHK,1709,1.68 Cr,,Cancelled,Cheque,Agent_C,57,Female,Under Construction
+TXN_1239,2023-07-20,Project_Delta,Brigade,Electronic City,Villa,1648,1.0 Cr,9,Cancelled,Loan,Agent_B,28,Male,Ready
+TXN_1240,2023-03-10,Project_Beta,DLF,Sarjapur,4BHK,920,0.92 Cr,1,Booked,Loan,Agent_B,34,Male,Ready
+TXN_1241,2022-02-04,Project_Gamma,Godrej,Whitefield,4BHK,2627,1.83 Cr,,,Self-Funded,Agent_A,29,Female,Ready
+TXN_1242,2023-11-05,Project_Beta,Brigade,North Bangalore,3BHK,1079,0.92 Cr,10,Cancelled,Self-Funded,Agent_D,32,Male,Under Construction
+TXN_1243,2023-09-02,Project_Gamma,Godrej,Sarjapur,2BHK,1027,0.77 Cr,5,,Loan,Agent_B,27,Male,Ready
+TXN_1244,2023-01-31,Project_Beta,prestige,Electronic City,4BHK,3435,3.52 Cr,9,,Loan,Agent_B,37,Female,Ready
+TXN_1245,2023-07-22,Project_Gamma,Sobha,sarjapur,Villa,1671,1.73 Cr,3,Cancelled,Loan,Agent_C,44,Male,Ready
+TXN_1246,2023-05-25,Project_Beta,brigade,Sarjapur,2BHK,944,0.52 Cr,2,Pending,Self-Funded,Agent_A,40,Female,Ready
+TXN_1247,2022-04-23,Project_Alpha,Puravankara,Sarjapur,2BHK,2321,1.76 Cr,9,Booked,Self-Funded,Agent_A,51,Female,Under Construction
+TXN_1248,2022-01-08,Project_Beta,prestige,sarjapur,3BHK,2641,2.7 Cr,7,,Loan,Agent_B,33,Female,Ready
+TXN_1249,2023-07-05,Project_Delta,brigade,Whitefield,3BHK,2434,2.14 Cr,10,,Loan,Agent_D,52,Female,Under Construction
+TXN_1250,2022-02-15,Project_Gamma,Godrej,Electronic City,3BHK,1910,1.43 Cr,6,Cancelled,Self-Funded,Agent_D,42,Female,Ready
+TXN_1251,2023-11-17,Project_Beta,brigade,North Bangalore,4BHK,2857,3.13 Cr,1,Pending,Self-Funded,Agent_C,56,Male,Under Construction
+TXN_1252,2022-05-11,Project_Beta,Sobha,sarjapur,Villa,1052,0.64 Cr,6,Pending,Loan,Agent_C,54,Male,Ready
+TXN_1253,2023-01-26,Project_Gamma,Godrej,whitefield,Villa,2896,1.92 Cr,9,,Cheque,Agent_B,45,Female,Ready
+TXN_1254,2023-11-15,Project_Gamma,Sobha,Electronic City,Villa,1511,1.16 Cr,2,Cancelled,Self-Funded,Agent_B,46,Female,Ready
+TXN_1255,2023-08-15,Project_Delta,brigade,whitefield,4BHK,2992,1.74 Cr,7,Pending,Self-Funded,Agent_C,50,Female,Ready
+TXN_1256,2022-12-28,Project_Gamma,Sobha,Electronic City,2BHK,2651,2.46 Cr,7,,Loan,Agent_C,60,Male,Under Construction
+TXN_1257,2022-03-09,Project_Beta,Sobha,sarjapur,2BHK,3189,3.23 Cr,9,Booked,Self-Funded,Agent_B,31,Female,Under Construction
+TXN_1258,2022-01-11,Project_Beta,Brigade,whitefield,3BHK,2746,1.85 Cr,4,Cancelled,Cheque,Agent_B,32,Female,Ready
+TXN_1259,2022-05-04,Project_Gamma,Brigade,whitefield,2BHK,2915,2.96 Cr,9,,Loan,Agent_B,55,Female,Ready
+TXN_1260,2022-12-10,Project_Alpha,Prestige,sarjapur,Villa,1488,1.52 Cr,3,,Self-Funded,Agent_B,37,Female,Ready
+TXN_1261,2023-10-31,Project_Delta,brigade,HSR Layout,2BHK,3149,3.53 Cr,3,,Loan,Agent_D,27,Male,Under Construction
+TXN_1262,2023-09-20,Project_Alpha,Puravankara,HSR Layout,3BHK,1202,0.96 Cr,3,,Loan,Agent_C,55,Male,Under Construction
+TXN_1263,2022-10-12,Project_Alpha,Brigade,sarjapur,Villa,3020,2.25 Cr,10,Cancelled,Loan,Agent_B,39,Female,Ready
+TXN_1264,2022-04-04,Project_Delta,prestige,sarjapur,3BHK,1169,0.88 Cr,,Booked,Cheque,Agent_B,34,Male,Under Construction
+TXN_1265,2022-07-03,Project_Gamma,DLF,HSR Layout,4BHK,1812,1.4 Cr,8,Cancelled,Cheque,Agent_C,26,Female,Under Construction
+TXN_1266,2023-02-04,Project_Gamma,Godrej,Electronic City,Villa,1748,1.14 Cr,8,Pending,Self-Funded,Agent_D,50,Male,Ready
+TXN_1267,2022-05-06,Project_Gamma,Sobha,Sarjapur,2BHK,2871,3.12 Cr,3,Pending,Self-Funded,Agent_B,28,Male,Under Construction
+TXN_1268,2022-06-12,Project_Gamma,Sobha,Sarjapur,Villa,1432,1.47 Cr,9,Booked,Self-Funded,Agent_C,45,Male,Under Construction
+TXN_1269,2022-09-25,Project_Gamma,Brigade,Whitefield,Villa,2677,2.45 Cr,6,,Loan,Agent_D,25,Male,Under Construction
+TXN_1270,2023-02-21,Project_Delta,Prestige,sarjapur,Villa,2719,2.39 Cr,9,,Self-Funded,Agent_D,26,Male,Under Construction
+TXN_1271,2023-05-25,Project_Alpha,SOBHA,whitefield,3BHK,1713,0.87 Cr,6,,Self-Funded,Agent_C,57,Female,Under Construction
+TXN_1272,2022-03-10,Project_Beta,Sobha,Sarjapur,Villa,1520,0.98 Cr,1,Pending,Self-Funded,Agent_B,56,Female,Under Construction
+TXN_1273,2022-12-23,Project_Beta,brigade,whitefield,3BHK,1935,1.15 Cr,9,Pending,Loan,Agent_A,51,Male,Under Construction
+TXN_1274,2022-03-18,Project_Gamma,Prestige,Sarjapur,Villa,1156,1.2 Cr,10,Booked,Cheque,Agent_A,58,Male,Under Construction
+TXN_1275,2023-03-22,Project_Beta,Puravankara,Electronic City,2BHK,2494,1.69 Cr,9,Cancelled,Self-Funded,Agent_D,31,Female,Under Construction
+TXN_1276,2023-07-15,Project_Beta,Sobha,sarjapur,4BHK,3500,2.73 Cr,3,Cancelled,Self-Funded,Agent_C,33,Male,Under Construction
+TXN_1277,2023-09-29,Project_Alpha,Brigade,Electronic City,2BHK,2810,2.37 Cr,9,,Loan,Agent_B,38,Female,Under Construction
+TXN_1278,2022-04-17,Project_Beta,Puravankara,Whitefield,Villa,1838,2.17 Cr,5,Cancelled,Self-Funded,Agent_C,46,Male,Under Construction
+TXN_1279,2022-08-09,Project_Alpha,DLF,Electronic City,Villa,2488,1.96 Cr,5,Pending,Cheque,Agent_A,31,Male,Under Construction
+TXN_1280,2022-10-16,Project_Gamma,Prestige,Whitefield,Villa,2862,2.19 Cr,,,Cheque,Agent_B,31,Female,Ready
+TXN_1281,2023-08-03,Project_Gamma,Brigade,Electronic City,4BHK,2150,1.08 Cr,3,Pending,Loan,Agent_D,43,Male,Under Construction
+TXN_1282,2022-04-04,Project_Alpha,DLF,Electronic City,Villa,1471,1.71 Cr,9,Pending,Cheque,Agent_A,36,Male,Ready
+TXN_1283,2023-10-12,Project_Beta,brigade,HSR Layout,4BHK,1619,0.91 Cr,7,Pending,Self-Funded,Agent_B,44,Female,Under Construction
+TXN_1284,2022-07-31,Project_Alpha,Godrej,Electronic City,4BHK,1810,1.9 Cr,10,,Self-Funded,Agent_D,43,Female,Ready
+TXN_1285,2022-02-13,Project_Delta,Godrej,HSR Layout,4BHK,2310,2.55 Cr,,Booked,Cheque,Agent_D,56,Female,Ready
+TXN_1286,2023-02-09,Project_Gamma,prestige,Whitefield,3BHK,975,0.84 Cr,5,Cancelled,Cheque,Agent_C,27,Male,Ready
+TXN_1287,2023-11-08,Project_Beta,Sobha,Electronic City,4BHK,3321,2.99 Cr,10,Pending,Cheque,Agent_C,35,Female,Under Construction
+TXN_1288,2023-05-22,Project_Alpha,prestige,Sarjapur,4BHK,1548,1.0 Cr,5,Cancelled,Self-Funded,Agent_D,36,Female,Ready
+TXN_1289,2023-01-07,Project_Gamma,SOBHA,Whitefield,Villa,1144,1.09 Cr,4,,Self-Funded,Agent_D,59,Female,Ready
+TXN_1290,2022-10-14,Project_Alpha,Brigade,North Bangalore,2BHK,1057,1.05 Cr,4,Cancelled,Cheque,Agent_B,28,Male,Under Construction
+TXN_1291,2022-10-16,Project_Alpha,Godrej,Whitefield,2BHK,2523,1.69 Cr,8,Cancelled,Loan,Agent_C,48,Female,Ready
+TXN_1292,2023-08-11,Project_Gamma,prestige,Sarjapur,3BHK,1256,0.96 Cr,3,Booked,Self-Funded,Agent_C,30,Male,Under Construction
+TXN_1293,2023-05-07,Project_Gamma,Prestige,Sarjapur,4BHK,1266,1.26 Cr,5,Cancelled,Self-Funded,Agent_D,60,Female,Ready
+TXN_1294,2023-11-23,Project_Delta,SOBHA,HSR Layout,Villa,2318,1.69 Cr,6,Pending,Loan,Agent_B,25,Female,Ready
+TXN_1295,2023-10-20,Project_Gamma,brigade,North Bangalore,Villa,2745,2.95 Cr,4,Pending,Loan,Agent_C,42,Male,Under Construction
+TXN_1296,2022-07-10,Project_Gamma,Puravankara,Sarjapur,4BHK,1273,1.15 Cr,6,,Self-Funded,Agent_C,59,Male,Ready
+TXN_1297,2023-04-09,Project_Beta,Brigade,whitefield,4BHK,2257,2.11 Cr,5,Cancelled,Cheque,Agent_B,52,Male,Under Construction
+TXN_1298,2022-12-24,Project_Delta,DLF,HSR Layout,2BHK,2563,1.44 Cr,10,Cancelled,Loan,Agent_A,52,Male,Under Construction
+TXN_1299,2023-04-25,Project_Alpha,Sobha,North Bangalore,Villa,2773,2.08 Cr,1,Pending,Loan,Agent_D,31,Male,Under Construction
+TXN_1300,2022-09-29,Project_Beta,DLF,Sarjapur,Villa,1286,1.12 Cr,1,,Cheque,Agent_C,55,Female,Ready
+TXN_1301,2022-06-03,Project_Delta,Brigade,Electronic City,2BHK,983,0.92 Cr,5,Cancelled,Cheque,Agent_A,48,Female,Ready
+TXN_1302,2023-10-27,Project_Beta,prestige,Sarjapur,3BHK,3191,2.17 Cr,8,,Self-Funded,Agent_D,44,Male,Ready
+TXN_1303,2023-02-13,Project_Delta,DLF,Sarjapur,Villa,2372,1.73 Cr,10,Cancelled,Cheque,Agent_B,33,Female,Ready
+TXN_1304,2023-04-08,Project_Delta,DLF,HSR Layout,Villa,2197,2.39 Cr,1,,Self-Funded,Agent_C,55,Female,Ready
+TXN_1305,2022-05-31,Project_Delta,DLF,Sarjapur,3BHK,2994,3.22 Cr,6,Cancelled,Loan,Agent_D,30,Male,Under Construction
+TXN_1306,2022-10-24,Project_Gamma,brigade,HSR Layout,3BHK,1158,0.76 Cr,,,Loan,Agent_C,53,Female,Under Construction
+TXN_1307,2022-01-22,Project_Beta,Prestige,Whitefield,Villa,2321,2.46 Cr,6,Booked,Self-Funded,Agent_A,47,Male,Under Construction
+TXN_1308,2023-08-04,Project_Alpha,SOBHA,Whitefield,2BHK,1428,1.59 Cr,7,Cancelled,Loan,Agent_B,32,Male,Ready
+TXN_1309,2022-10-05,Project_Gamma,Sobha,North Bangalore,4BHK,1845,2.16 Cr,7,Booked,Cheque,Agent_B,41,Female,Ready
+TXN_1310,2022-05-06,Project_Gamma,SOBHA,whitefield,Villa,2724,2.95 Cr,,Pending,Loan,Agent_D,27,Male,Under Construction
+TXN_1311,2023-11-16,Project_Gamma,DLF,sarjapur,4BHK,1068,1.23 Cr,3,Cancelled,Cheque,Agent_D,34,Male,Under Construction
+TXN_1312,2023-11-09,Project_Delta,Prestige,whitefield,3BHK,2617,2.97 Cr,8,Booked,Self-Funded,Agent_D,55,Female,Under Construction
+TXN_1313,2023-10-22,Project_Gamma,brigade,Whitefield,4BHK,1549,1.0 Cr,9,,Loan,Agent_A,44,Female,Ready
+TXN_1314,2022-05-14,Project_Alpha,Sobha,sarjapur,Villa,2002,1.65 Cr,1,Pending,Loan,Agent_A,48,Female,Under Construction
+TXN_1315,2022-03-19,Project_Beta,Prestige,HSR Layout,2BHK,2044,1.71 Cr,5,Cancelled,Self-Funded,Agent_D,54,Female,Under Construction
+TXN_1316,2022-02-02,Project_Alpha,brigade,sarjapur,2BHK,3035,2.91 Cr,8,Booked,Self-Funded,Agent_C,49,Female,Under Construction
+TXN_1317,2023-01-04,Project_Beta,brigade,Whitefield,4BHK,2538,2.02 Cr,8,,Loan,Agent_C,51,Female,Ready
+TXN_1318,2022-10-08,Project_Delta,DLF,North Bangalore,Villa,1383,1.36 Cr,5,,Loan,Agent_B,26,Male,Under Construction
+TXN_1319,2023-08-10,Project_Gamma,Puravankara,HSR Layout,2BHK,1304,1.56 Cr,,Cancelled,Loan,Agent_B,30,Female,Under Construction
+TXN_1320,2023-09-06,Project_Delta,SOBHA,sarjapur,2BHK,1480,1.57 Cr,5,Pending,Cheque,Agent_C,45,Female,Under Construction
+TXN_1321,2022-03-10,Project_Beta,Prestige,whitefield,2BHK,2203,1.55 Cr,9,Booked,Self-Funded,Agent_C,47,Female,Ready
+TXN_1322,2022-02-03,Project_Gamma,brigade,sarjapur,Villa,2189,2.49 Cr,8,,Loan,Agent_C,31,Male,Ready
+TXN_1323,2023-06-30,Project_Gamma,Prestige,North Bangalore,Villa,2059,1.93 Cr,5,Pending,Cheque,Agent_B,37,Male,Ready
+TXN_1324,2022-03-19,Project_Alpha,Puravankara,HSR Layout,Villa,1951,2.33 Cr,5,,Self-Funded,Agent_C,53,Female,Ready
+TXN_1325,2023-06-28,Project_Delta,brigade,Whitefield,3BHK,1683,1.81 Cr,5,Cancelled,Loan,Agent_C,54,Male,Under Construction
+TXN_1326,2022-02-22,Project_Beta,Puravankara,sarjapur,Villa,3421,3.55 Cr,1,Cancelled,Cheque,Agent_C,50,Male,Under Construction
+TXN_1327,2023-09-10,Project_Delta,prestige,Whitefield,3BHK,3034,3.24 Cr,4,Pending,Self-Funded,Agent_C,32,Male,Ready
+TXN_1328,2023-11-14,Project_Delta,Prestige,Whitefield,2BHK,969,0.65 Cr,,Pending,Self-Funded,Agent_C,55,Male,Ready
+TXN_1329,2023-03-22,Project_Alpha,Sobha,Whitefield,2BHK,1430,1.62 Cr,2,Pending,Self-Funded,Agent_C,33,Male,Ready
+TXN_1330,2022-01-08,Project_Gamma,Puravankara,Electronic City,Villa,1438,0.86 Cr,4,Pending,Self-Funded,Agent_C,44,Female,Ready
+TXN_1331,2022-04-28,Project_Beta,SOBHA,HSR Layout,Villa,976,0.69 Cr,5,Cancelled,Self-Funded,Agent_D,35,Female,Under Construction
+TXN_1332,2023-10-25,Project_Gamma,Godrej,HSR Layout,3BHK,2602,2.09 Cr,3,Cancelled,Loan,Agent_B,39,Female,Under Construction
+TXN_1333,2022-11-23,Project_Gamma,Sobha,whitefield,2BHK,1482,1.05 Cr,1,Booked,Loan,Agent_D,55,Male,Ready
+TXN_1334,2023-04-13,Project_Beta,SOBHA,sarjapur,Villa,2989,2.04 Cr,7,,Loan,Agent_A,49,Male,Ready
+TXN_1335,2023-02-17,Project_Delta,SOBHA,sarjapur,4BHK,3408,3.17 Cr,8,Booked,Self-Funded,Agent_B,52,Male,Ready
+TXN_1336,2022-02-17,Project_Gamma,Brigade,Sarjapur,4BHK,1593,1.47 Cr,10,Cancelled,Self-Funded,Agent_D,44,Male,Under Construction
+TXN_1337,2023-07-10,Project_Alpha,SOBHA,sarjapur,Villa,1996,1.57 Cr,6,Pending,Loan,Agent_D,50,Female,Under Construction
+TXN_1338,2022-01-21,Project_Beta,Brigade,sarjapur,2BHK,3069,2.03 Cr,8,Booked,Cheque,Agent_A,53,Male,Under Construction
+TXN_1339,2022-07-10,Project_Delta,Brigade,whitefield,Villa,2451,1.26 Cr,6,,Cheque,Agent_C,52,Female,Under Construction
+TXN_1340,2022-05-12,Project_Delta,DLF,HSR Layout,4BHK,1694,1.11 Cr,6,Cancelled,Loan,Agent_D,41,Male,Ready
+TXN_1341,2023-02-20,Project_Beta,Sobha,Whitefield,3BHK,2156,1.87 Cr,9,Pending,Loan,Agent_B,59,Female,Ready
+TXN_1342,2022-07-09,Project_Delta,Sobha,North Bangalore,4BHK,1265,1.16 Cr,,Cancelled,Loan,Agent_C,30,Female,Under Construction
+TXN_1343,2022-01-17,Project_Beta,prestige,HSR Layout,2BHK,2108,1.63 Cr,1,Pending,Loan,Agent_C,36,Male,Ready
+TXN_1344,2022-11-02,Project_Delta,Godrej,Whitefield,2BHK,2935,1.84 Cr,7,,Loan,Agent_D,59,Male,Ready
+TXN_1345,2023-05-29,Project_Beta,prestige,Whitefield,Villa,1868,1.25 Cr,8,Pending,Self-Funded,Agent_C,25,Male,Under Construction
+TXN_1346,2023-03-27,Project_Delta,brigade,North Bangalore,3BHK,3350,3.28 Cr,7,Cancelled,Self-Funded,Agent_C,59,Female,Ready
+TXN_1347,2022-04-15,Project_Alpha,Godrej,sarjapur,2BHK,2486,2.59 Cr,10,Booked,Self-Funded,Agent_B,60,Male,Ready
+TXN_1348,2023-08-11,Project_Beta,Puravankara,sarjapur,Villa,2844,2.28 Cr,10,,Cheque,Agent_A,55,Female,Under Construction
+TXN_1349,2023-05-11,Project_Gamma,DLF,Sarjapur,Villa,3404,1.73 Cr,9,Booked,Self-Funded,Agent_D,41,Male,Under Construction
+TXN_1350,2023-04-21,Project_Gamma,prestige,sarjapur,Villa,2707,1.8 Cr,8,Pending,Loan,Agent_D,49,Female,Ready
+TXN_1351,2022-08-30,Project_Delta,Godrej,Sarjapur,3BHK,984,1.1 Cr,6,,Self-Funded,Agent_A,54,Male,Under Construction
+TXN_1352,2023-06-21,Project_Beta,SOBHA,sarjapur,2BHK,1283,1.44 Cr,2,Pending,Self-Funded,Agent_B,54,Female,Under Construction
+TXN_1353,2022-02-19,Project_Delta,prestige,Sarjapur,2BHK,1873,1.24 Cr,4,Cancelled,Loan,Agent_A,27,Female,Ready
+TXN_1354,2023-09-20,Project_Delta,Puravankara,Sarjapur,3BHK,2143,1.77 Cr,8,,Self-Funded,Agent_D,36,Male,Ready
+TXN_1355,2023-06-05,Project_Alpha,brigade,Electronic City,2BHK,995,0.6 Cr,7,Pending,Self-Funded,Agent_D,32,Male,Ready
+TXN_1356,2022-08-05,Project_Beta,Brigade,Whitefield,2BHK,2060,2.07 Cr,10,Cancelled,Loan,Agent_B,31,Female,Ready
+TXN_1357,2022-10-18,Project_Gamma,Godrej,North Bangalore,4BHK,1981,1.19 Cr,7,,Self-Funded,Agent_B,36,Female,Ready
+TXN_1358,2023-10-29,Project_Alpha,SOBHA,sarjapur,2BHK,1556,1.8 Cr,9,Cancelled,Cheque,Agent_D,57,Female,Under Construction
+TXN_1359,2022-12-07,Project_Gamma,Puravankara,North Bangalore,3BHK,907,0.48 Cr,10,,Cheque,Agent_C,25,Male,Ready
+TXN_1360,2023-06-25,Project_Delta,SOBHA,whitefield,4BHK,1656,1.6 Cr,10,,Self-Funded,Agent_A,46,Male,Ready
+TXN_1361,2022-10-17,Project_Alpha,Sobha,Whitefield,3BHK,1829,1.23 Cr,4,Pending,Loan,Agent_A,58,Male,Ready
+TXN_1362,2023-05-15,Project_Alpha,DLF,sarjapur,4BHK,2695,3.2 Cr,4,Pending,Self-Funded,Agent_A,28,Male,Under Construction
+TXN_1363,2022-06-30,Project_Delta,Brigade,Sarjapur,Villa,1058,0.7 Cr,9,,Self-Funded,Agent_B,28,Female,Under Construction
+TXN_1364,2023-08-06,Project_Delta,Prestige,Whitefield,4BHK,1698,1.41 Cr,9,Booked,Cheque,Agent_C,57,Male,Ready
+TXN_1365,2023-08-16,Project_Beta,prestige,Whitefield,4BHK,3010,2.49 Cr,1,Cancelled,Loan,Agent_C,33,Male,Under Construction
+TXN_1366,2023-07-09,Project_Alpha,DLF,North Bangalore,3BHK,1309,1.17 Cr,7,,Self-Funded,Agent_A,31,Female,Under Construction
+TXN_1367,2023-11-06,Project_Alpha,Puravankara,Electronic City,2BHK,2988,1.66 Cr,10,Booked,Self-Funded,Agent_A,35,Female,Under Construction
+TXN_1368,2022-03-21,Project_Delta,Prestige,North Bangalore,2BHK,1698,0.86 Cr,,Booked,Loan,Agent_A,58,Female,Under Construction
+TXN_1369,2023-01-31,Project_Delta,Sobha,whitefield,4BHK,2596,3.02 Cr,2,Booked,Self-Funded,Agent_C,35,Female,Under Construction
+TXN_1370,2022-11-02,Project_Gamma,Godrej,North Bangalore,Villa,2420,1.79 Cr,5,Cancelled,Loan,Agent_C,47,Male,Under Construction
+TXN_1371,2022-11-07,Project_Beta,Sobha,Sarjapur,3BHK,2362,2.35 Cr,2,Cancelled,Loan,Agent_B,28,Female,Under Construction
+TXN_1372,2022-11-03,Project_Gamma,Prestige,North Bangalore,2BHK,2530,3.03 Cr,10,Booked,Loan,Agent_A,36,Female,Ready
+TXN_1373,2022-11-11,Project_Gamma,Godrej,Sarjapur,2BHK,1997,1.7 Cr,6,Pending,Self-Funded,Agent_B,40,Female,Ready
+TXN_1374,2022-06-07,Project_Alpha,prestige,Whitefield,Villa,1368,1.12 Cr,7,,Self-Funded,Agent_B,45,Female,Ready
+TXN_1375,2023-06-30,Project_Gamma,Puravankara,North Bangalore,2BHK,2201,2.63 Cr,9,Booked,Cheque,Agent_D,59,Male,Under Construction
+TXN_1376,2023-06-06,Project_Beta,Brigade,Whitefield,2BHK,1682,1.26 Cr,8,Pending,Loan,Agent_D,51,Female,Under Construction
+TXN_1377,2022-04-30,Project_Alpha,brigade,Sarjapur,Villa,1173,1.2 Cr,,Booked,Loan,Agent_C,50,Female,Ready
+TXN_1378,2023-11-04,Project_Beta,Prestige,sarjapur,2BHK,3164,2.78 Cr,,Pending,Loan,Agent_C,31,Male,Ready
+TXN_1379,2022-01-14,Project_Beta,Prestige,whitefield,3BHK,2774,2.12 Cr,10,Pending,Cheque,Agent_A,41,Female,Under Construction
+TXN_1380,2023-10-12,Project_Gamma,brigade,Whitefield,2BHK,1147,0.99 Cr,10,Cancelled,Cheque,Agent_C,33,Male,Ready
+TXN_1381,2023-11-15,Project_Delta,Puravankara,Whitefield,4BHK,1044,0.63 Cr,9,Cancelled,Loan,Agent_A,57,Female,Ready
+TXN_1382,2023-06-06,Project_Delta,Brigade,whitefield,Villa,2204,2.19 Cr,8,Pending,Loan,Agent_A,39,Female,Under Construction
+TXN_1383,2022-10-08,Project_Gamma,brigade,Sarjapur,4BHK,3203,3.29 Cr,8,,Self-Funded,Agent_D,29,Female,Under Construction
+TXN_1384,2023-06-30,Project_Alpha,Brigade,sarjapur,4BHK,2995,2.47 Cr,2,Booked,Self-Funded,Agent_D,25,Female,Ready
+TXN_1385,2022-04-02,Project_Delta,Sobha,whitefield,2BHK,2205,1.87 Cr,10,Booked,Cheque,Agent_C,36,Female,Ready
+TXN_1386,2022-03-30,Project_Gamma,Brigade,North Bangalore,4BHK,3000,2.61 Cr,,Cancelled,Cheque,Agent_A,26,Male,Under Construction
+TXN_1387,2022-01-04,Project_Delta,DLF,whitefield,2BHK,2663,1.56 Cr,5,Cancelled,Cheque,Agent_B,49,Female,Under Construction
+TXN_1388,2022-08-01,Project_Beta,Brigade,HSR Layout,3BHK,2664,2.06 Cr,5,Booked,Loan,Agent_B,57,Male,Under Construction
+TXN_1389,2022-09-06,Project_Delta,Sobha,HSR Layout,2BHK,2832,2.41 Cr,5,Cancelled,Cheque,Agent_D,34,Male,Ready
+TXN_1390,2023-05-05,Project_Gamma,brigade,Sarjapur,4BHK,1803,1.21 Cr,7,,Loan,Agent_B,49,Female,Ready
+TXN_1391,2023-01-05,Project_Delta,prestige,Electronic City,2BHK,3082,1.73 Cr,,,Cheque,Agent_C,27,Female,Under Construction
+TXN_1392,2023-02-07,Project_Beta,brigade,HSR Layout,4BHK,1489,1.0 Cr,6,,Loan,Agent_D,37,Female,Ready
+TXN_1393,2022-08-27,Project_Alpha,Sobha,Sarjapur,3BHK,2761,2.23 Cr,1,Cancelled,Cheque,Agent_D,25,Female,Ready
+TXN_1394,2023-02-27,Project_Delta,SOBHA,Whitefield,4BHK,2640,2.49 Cr,,Pending,Loan,Agent_B,37,Male,Under Construction
+TXN_1395,2022-09-12,Project_Alpha,brigade,Sarjapur,3BHK,1061,1.06 Cr,5,,Cheque,Agent_B,56,Male,Ready
+TXN_1396,2023-01-03,Project_Delta,Brigade,Whitefield,3BHK,2817,2.4 Cr,9,Pending,Cheque,Agent_D,36,Male,Ready
+TXN_1397,2022-08-16,Project_Delta,Godrej,sarjapur,Villa,2100,1.98 Cr,1,Pending,Self-Funded,Agent_B,44,Male,Under Construction
+TXN_1398,2023-11-20,Project_Delta,Sobha,whitefield,4BHK,2044,1.59 Cr,8,Pending,Self-Funded,Agent_C,30,Female,Under Construction
+TXN_1399,2023-01-07,Project_Gamma,Prestige,Electronic City,4BHK,1546,1.52 Cr,5,Pending,Cheque,Agent_D,34,Female,Ready
+TXN_1400,2023-08-18,Project_Delta,Godrej,whitefield,2BHK,1661,1.76 Cr,3,Pending,Self-Funded,Agent_A,55,Female,Ready
+TXN_1401,2023-10-01,Project_Alpha,Brigade,HSR Layout,Villa,2355,1.81 Cr,,Booked,Self-Funded,Agent_A,47,Female,Ready
+TXN_1402,2023-07-26,Project_Alpha,Brigade,North Bangalore,Villa,1476,1.69 Cr,6,Booked,Loan,Agent_D,47,Female,Under Construction
+TXN_1403,2023-09-24,Project_Gamma,Puravankara,Whitefield,4BHK,2673,3.02 Cr,6,Cancelled,Loan,Agent_A,54,Female,Under Construction
+TXN_1404,2023-03-20,Project_Gamma,Prestige,Electronic City,2BHK,967,1.16 Cr,4,Pending,Self-Funded,Agent_C,44,Male,Ready
+TXN_1405,2022-08-20,Project_Beta,Godrej,Electronic City,2BHK,1946,2.03 Cr,7,Booked,Cheque,Agent_C,57,Female,Under Construction
+TXN_1406,2022-05-30,Project_Delta,Puravankara,HSR Layout,2BHK,1364,0.75 Cr,9,Cancelled,Cheque,Agent_D,58,Male,Under Construction
+TXN_1407,2023-09-08,Project_Delta,Prestige,whitefield,4BHK,2209,2.42 Cr,10,Pending,Self-Funded,Agent_D,31,Male,Ready
+TXN_1408,2023-08-09,Project_Delta,SOBHA,Electronic City,3BHK,1318,0.7 Cr,1,Pending,Loan,Agent_C,57,Female,Ready
+TXN_1409,2022-05-06,Project_Gamma,brigade,Sarjapur,2BHK,2264,2.35 Cr,2,Booked,Loan,Agent_D,27,Female,Ready
+TXN_1410,2022-08-31,Project_Delta,Puravankara,Electronic City,3BHK,2026,1.19 Cr,6,,Loan,Agent_C,35,Male,Under Construction
+TXN_1411,2022-09-18,Project_Beta,DLF,whitefield,4BHK,2839,3.31 Cr,7,Pending,Self-Funded,Agent_D,30,Female,Under Construction
+TXN_1412,2023-04-16,Project_Gamma,Puravankara,Electronic City,2BHK,1534,1.35 Cr,4,Pending,Self-Funded,Agent_D,51,Male,Under Construction
+TXN_1413,2023-10-13,Project_Beta,prestige,Whitefield,4BHK,1507,1.21 Cr,5,Pending,Self-Funded,Agent_A,33,Female,Under Construction
+TXN_1414,2023-02-21,Project_Alpha,brigade,North Bangalore,4BHK,1027,1.2 Cr,2,Booked,Cheque,Agent_A,38,Male,Under Construction
+TXN_1415,2023-07-02,Project_Beta,SOBHA,North Bangalore,4BHK,1150,0.91 Cr,1,Cancelled,Self-Funded,Agent_D,48,Male,Ready
+TXN_1416,2023-04-16,Project_Delta,Godrej,Sarjapur,4BHK,3337,3.46 Cr,4,,Cheque,Agent_B,49,Male,Under Construction
+TXN_1417,2022-12-11,Project_Gamma,prestige,North Bangalore,2BHK,1047,0.59 Cr,8,,Loan,Agent_C,43,Male,Ready
+TXN_1418,2023-08-12,Project_Delta,Sobha,Sarjapur,3BHK,2206,1.98 Cr,8,Booked,Cheque,Agent_A,29,Male,Under Construction
+TXN_1419,2023-01-13,Project_Beta,Sobha,sarjapur,3BHK,2831,1.67 Cr,1,Pending,Self-Funded,Agent_D,60,Female,Ready
+TXN_1420,2022-04-20,Project_Beta,Puravankara,Sarjapur,Villa,1268,0.86 Cr,,Cancelled,Self-Funded,Agent_B,40,Female,Under Construction
+TXN_1421,2023-03-22,Project_Beta,Puravankara,North Bangalore,Villa,1866,1.85 Cr,2,,Cheque,Agent_D,50,Male,Ready
+TXN_1422,2022-08-27,Project_Gamma,brigade,whitefield,3BHK,1714,0.86 Cr,10,,Self-Funded,Agent_B,37,Male,Under Construction
+TXN_1423,2022-08-25,Project_Delta,DLF,whitefield,2BHK,2505,2.42 Cr,9,Pending,Cheque,Agent_A,46,Female,Ready
+TXN_1424,2023-01-17,Project_Beta,brigade,North Bangalore,4BHK,2043,2.34 Cr,5,Pending,Cheque,Agent_C,30,Female,Under Construction
+TXN_1425,2022-04-09,Project_Beta,Brigade,HSR Layout,2BHK,2170,2.6 Cr,8,Pending,Self-Funded,Agent_C,43,Female,Under Construction
+TXN_1426,2022-01-05,Project_Delta,Prestige,North Bangalore,Villa,2538,1.99 Cr,1,Cancelled,Cheque,Agent_C,48,Male,Ready
+TXN_1427,2022-10-03,Project_Delta,brigade,HSR Layout,4BHK,3438,2.55 Cr,9,,Loan,Agent_C,27,Male,Under Construction
+TXN_1428,2023-04-11,Project_Beta,prestige,whitefield,2BHK,1383,1.6 Cr,9,Cancelled,Loan,Agent_C,50,Male,Under Construction
+TXN_1429,2022-08-16,Project_Beta,Godrej,whitefield,4BHK,1201,1.42 Cr,9,Booked,Self-Funded,Agent_C,38,Female,Under Construction
+TXN_1430,2023-04-02,Project_Delta,SOBHA,Sarjapur,3BHK,1960,2.08 Cr,5,,Loan,Agent_A,59,Male,Under Construction
+TXN_1431,2022-10-15,Project_Gamma,SOBHA,Electronic City,3BHK,2370,1.93 Cr,3,Cancelled,Cheque,Agent_D,33,Female,Ready
+TXN_1432,2022-08-19,Project_Alpha,brigade,Sarjapur,3BHK,2791,1.98 Cr,6,Cancelled,Self-Funded,Agent_C,46,Male,Ready
+TXN_1433,2023-10-22,Project_Alpha,Puravankara,sarjapur,2BHK,1475,1.49 Cr,3,Pending,Self-Funded,Agent_A,47,Female,Under Construction
+TXN_1434,2023-02-06,Project_Alpha,SOBHA,North Bangalore,3BHK,2403,2.31 Cr,5,Booked,Cheque,Agent_C,29,Male,Ready
+TXN_1435,2022-07-10,Project_Delta,prestige,Whitefield,4BHK,3377,2.58 Cr,,Cancelled,Cheque,Agent_B,39,Male,Ready
+TXN_1436,2023-02-20,Project_Beta,Sobha,Electronic City,2BHK,3347,2.73 Cr,4,Pending,Self-Funded,Agent_A,58,Male,Ready
+TXN_1437,2023-09-15,Project_Beta,Puravankara,North Bangalore,4BHK,2634,1.51 Cr,7,Cancelled,Cheque,Agent_A,44,Male,Ready
+TXN_1438,2022-02-07,Project_Gamma,Brigade,whitefield,Villa,2469,2.27 Cr,10,,Self-Funded,Agent_C,36,Female,Under Construction
+TXN_1439,2023-02-12,Project_Gamma,Godrej,HSR Layout,3BHK,1833,1.67 Cr,9,Cancelled,Loan,Agent_D,34,Male,Under Construction
+TXN_1440,2023-02-27,Project_Alpha,Brigade,whitefield,2BHK,1145,0.78 Cr,2,Booked,Cheque,Agent_B,52,Female,Ready
+TXN_1441,2023-03-25,Project_Gamma,Brigade,sarjapur,2BHK,2904,2.62 Cr,2,Pending,Loan,Agent_D,55,Female,Under Construction
+TXN_1442,2022-11-23,Project_Delta,Prestige,whitefield,3BHK,1966,2.32 Cr,,Cancelled,Cheque,Agent_C,31,Female,Ready
+TXN_1443,2023-02-04,Project_Alpha,SOBHA,Electronic City,Villa,1472,1.56 Cr,8,Cancelled,Cheque,Agent_B,60,Female,Under Construction
+TXN_1444,2023-01-15,Project_Delta,Brigade,Sarjapur,3BHK,1918,1.24 Cr,4,Pending,Loan,Agent_A,37,Female,Ready
+TXN_1445,2022-12-10,Project_Beta,Brigade,HSR Layout,Villa,1058,0.8 Cr,5,Pending,Cheque,Agent_A,45,Female,Ready
+TXN_1446,2023-10-22,Project_Gamma,brigade,Electronic City,Villa,1909,1.7 Cr,,,Self-Funded,Agent_B,45,Male,Ready
+TXN_1447,2022-09-11,Project_Alpha,Prestige,Electronic City,2BHK,3480,3.68 Cr,5,Booked,Self-Funded,Agent_C,47,Female,Ready
+TXN_1448,2023-10-12,Project_Beta,Godrej,Sarjapur,Villa,2761,2.6 Cr,6,Booked,Cheque,Agent_D,30,Male,Under Construction
+TXN_1449,2023-09-19,Project_Alpha,Prestige,Whitefield,Villa,2848,2.84 Cr,9,Booked,Loan,Agent_C,34,Female,Under Construction
+TXN_1450,2022-06-19,Project_Beta,prestige,North Bangalore,2BHK,1312,1.47 Cr,7,,Self-Funded,Agent_B,46,Female,Ready
+TXN_1451,2022-03-25,Project_Delta,Sobha,HSR Layout,3BHK,3005,3.26 Cr,7,Pending,Loan,Agent_C,28,Male,Ready
+TXN_1452,2023-09-01,Project_Alpha,brigade,whitefield,Villa,3388,3.14 Cr,7,Pending,Self-Funded,Agent_B,37,Male,Ready
+TXN_1453,2022-11-22,Project_Gamma,DLF,Sarjapur,Villa,1526,1.52 Cr,1,Booked,Cheque,Agent_B,41,Female,Under Construction
+TXN_1454,2022-07-24,Project_Beta,Sobha,Electronic City,3BHK,2541,2.46 Cr,4,Booked,Loan,Agent_A,47,Female,Under Construction
+TXN_1455,2023-06-09,Project_Beta,Brigade,Electronic City,4BHK,2213,1.68 Cr,4,Booked,Self-Funded,Agent_A,60,Male,Ready
+TXN_1456,2022-05-10,Project_Delta,prestige,North Bangalore,2BHK,3091,2.27 Cr,10,Booked,Self-Funded,Agent_B,55,Female,Ready
+TXN_1457,2022-03-25,Project_Beta,brigade,sarjapur,2BHK,2179,2.21 Cr,5,Booked,Self-Funded,Agent_B,57,Male,Ready
+TXN_1458,2022-03-07,Project_Gamma,SOBHA,Whitefield,Villa,2453,2.62 Cr,10,Pending,Cheque,Agent_D,33,Female,Ready
+TXN_1459,2023-01-16,Project_Alpha,SOBHA,Sarjapur,2BHK,3377,3.05 Cr,6,Booked,Self-Funded,Agent_A,45,Female,Ready
+TXN_1460,2022-02-02,Project_Beta,Prestige,Whitefield,3BHK,2793,1.44 Cr,2,Pending,Cheque,Agent_C,35,Female,Ready
+TXN_1461,2023-08-03,Project_Delta,Puravankara,Electronic City,4BHK,1720,0.96 Cr,10,Pending,Loan,Agent_D,32,Male,Under Construction
+TXN_1462,2022-10-20,Project_Alpha,Godrej,HSR Layout,Villa,2401,1.88 Cr,7,,Self-Funded,Agent_D,57,Male,Under Construction
+TXN_1463,2023-07-24,Project_Gamma,brigade,Electronic City,4BHK,3162,2.76 Cr,,Pending,Loan,Agent_D,40,Female,Ready
+TXN_1464,2022-03-02,Project_Delta,Godrej,North Bangalore,4BHK,2200,2.11 Cr,2,Pending,Self-Funded,Agent_C,53,Female,Ready
+TXN_1465,2022-10-02,Project_Beta,DLF,HSR Layout,2BHK,1571,1.46 Cr,2,Cancelled,Loan,Agent_B,34,Female,Ready
+TXN_1466,2023-07-21,Project_Alpha,DLF,sarjapur,Villa,2837,3.28 Cr,9,Cancelled,Cheque,Agent_B,45,Male,Under Construction
+TXN_1467,2023-03-17,Project_Alpha,Puravankara,Whitefield,2BHK,2209,1.8 Cr,9,Cancelled,Self-Funded,Agent_B,59,Female,Under Construction
+TXN_1468,2022-01-07,Project_Delta,DLF,sarjapur,4BHK,2695,3.13 Cr,10,,Loan,Agent_B,48,Male,Ready
+TXN_1469,2023-11-23,Project_Beta,Sobha,sarjapur,4BHK,1820,1.61 Cr,8,Booked,Self-Funded,Agent_A,58,Female,Ready
+TXN_1470,2023-04-05,Project_Alpha,SOBHA,North Bangalore,3BHK,2212,2.39 Cr,3,Cancelled,Loan,Agent_C,41,Male,Under Construction
+TXN_1471,2022-09-13,Project_Alpha,Brigade,North Bangalore,2BHK,1206,1.11 Cr,2,Booked,Cheque,Agent_D,40,Female,Under Construction
+TXN_1472,2023-03-18,Project_Beta,prestige,North Bangalore,Villa,1778,2.07 Cr,7,Booked,Loan,Agent_B,55,Female,Under Construction
+TXN_1473,2022-03-18,Project_Gamma,Sobha,HSR Layout,Villa,1140,1.36 Cr,5,,Loan,Agent_D,31,Female,Ready
+TXN_1474,2023-03-30,Project_Delta,Prestige,North Bangalore,3BHK,3269,2.26 Cr,7,Cancelled,Cheque,Agent_B,54,Female,Under Construction
+TXN_1475,2022-11-04,Project_Alpha,Godrej,North Bangalore,2BHK,3352,3.49 Cr,7,,Self-Funded,Agent_B,31,Female,Under Construction
+TXN_1476,2022-07-31,Project_Alpha,brigade,Sarjapur,Villa,2448,1.82 Cr,10,Cancelled,Loan,Agent_D,41,Male,Under Construction
+TXN_1477,2022-11-06,Project_Gamma,Puravankara,Sarjapur,Villa,915,0.83 Cr,3,Cancelled,Self-Funded,Agent_A,36,Male,Under Construction
+TXN_1478,2023-05-14,Project_Delta,Brigade,HSR Layout,3BHK,2608,1.37 Cr,6,Pending,Loan,Agent_C,59,Female,Ready
+TXN_1479,2023-04-06,Project_Beta,Prestige,whitefield,4BHK,1368,0.93 Cr,6,,Cheque,Agent_A,43,Male,Ready
+TXN_1480,2022-08-13,Project_Delta,DLF,Whitefield,4BHK,2635,1.47 Cr,5,Pending,Cheque,Agent_A,34,Female,Under Construction
+TXN_1481,2022-03-08,Project_Alpha,Prestige,North Bangalore,Villa,2264,2.47 Cr,1,,Cheque,Agent_B,52,Female,Ready
+TXN_1482,2023-07-25,Project_Alpha,Puravankara,sarjapur,Villa,2976,2.37 Cr,7,,Cheque,Agent_B,52,Female,Under Construction
+TXN_1483,2022-04-19,Project_Delta,Prestige,Whitefield,3BHK,3447,4.12 Cr,8,Pending,Cheque,Agent_A,39,Female,Under Construction
+TXN_1484,2022-06-27,Project_Beta,Godrej,North Bangalore,2BHK,1413,1.06 Cr,1,Pending,Self-Funded,Agent_A,42,Female,Ready
+TXN_1485,2023-06-14,Project_Beta,brigade,sarjapur,Villa,1624,1.53 Cr,8,Cancelled,Loan,Agent_D,40,Male,Under Construction
+TXN_1486,2023-07-19,Project_Alpha,Sobha,Electronic City,Villa,2828,2.42 Cr,4,Cancelled,Loan,Agent_A,44,Female,Ready
+TXN_1487,2022-11-14,Project_Delta,Puravankara,North Bangalore,3BHK,3342,2.12 Cr,1,,Loan,Agent_C,26,Female,Ready
+TXN_1488,2023-03-04,Project_Gamma,SOBHA,HSR Layout,3BHK,3286,2.01 Cr,,,Cheque,Agent_D,53,Female,Ready
+TXN_1489,2022-07-27,Project_Alpha,prestige,North Bangalore,Villa,2277,2.71 Cr,8,Cancelled,Loan,Agent_D,51,Male,Under Construction
+TXN_1490,2023-09-09,Project_Delta,Godrej,Electronic City,4BHK,3362,3.68 Cr,2,Pending,Loan,Agent_B,48,Male,Ready
+TXN_1491,2023-07-13,Project_Delta,Sobha,sarjapur,2BHK,1511,1.61 Cr,1,Pending,Self-Funded,Agent_C,52,Female,Ready
+TXN_1492,2023-03-20,Project_Beta,SOBHA,Sarjapur,Villa,1709,1.26 Cr,7,Booked,Cheque,Agent_A,26,Female,Under Construction
+TXN_1493,2023-04-12,Project_Alpha,prestige,whitefield,Villa,2193,2.33 Cr,,Booked,Cheque,Agent_B,36,Female,Ready
+TXN_1494,2022-02-14,Project_Gamma,Puravankara,sarjapur,4BHK,2779,2.78 Cr,10,,Self-Funded,Agent_D,29,Female,Ready
+TXN_1495,2022-05-23,Project_Beta,brigade,sarjapur,2BHK,1701,1.45 Cr,2,,Cheque,Agent_D,54,Female,Ready
+TXN_1496,2022-08-16,Project_Alpha,Brigade,Electronic City,2BHK,3359,2.35 Cr,9,Pending,Loan,Agent_C,60,Male,Under Construction
+TXN_1497,2023-07-30,Project_Beta,Puravankara,Electronic City,Villa,2913,1.69 Cr,7,,Loan,Agent_B,54,Female,Ready
+TXN_1498,2022-10-30,Project_Delta,Puravankara,Sarjapur,3BHK,1962,2.28 Cr,9,Booked,Cheque,Agent_A,53,Male,Under Construction
+TXN_1499,2022-01-04,Project_Beta,Sobha,sarjapur,Villa,2822,2.03 Cr,6,,Self-Funded,Agent_C,56,Female,Ready
+TXN_1500,2022-10-06,Project_Delta,Puravankara,Electronic City,4BHK,2108,2.21 Cr,2,Pending,Loan,Agent_A,26,Male,Under Construction
+TXN_1501,2023-07-09,Project_Delta,Puravankara,North Bangalore,2BHK,1980,2.14 Cr,4,Booked,Self-Funded,Agent_C,37,Male,Ready
+TXN_1502,2022-10-05,Project_Alpha,Brigade,Electronic City,Villa,3481,4.07 Cr,2,Pending,Cheque,Agent_C,40,Male,Under Construction
+TXN_1503,2023-05-13,Project_Delta,prestige,Whitefield,2BHK,2681,2.59 Cr,7,,Loan,Agent_D,42,Female,Ready
+TXN_1504,2022-01-02,Project_Gamma,brigade,North Bangalore,3BHK,1620,0.91 Cr,10,Pending,Self-Funded,Agent_C,53,Male,Under Construction
+TXN_1505,2023-01-11,Project_Beta,prestige,sarjapur,2BHK,3292,3.92 Cr,6,Pending,Cheque,Agent_C,49,Female,Ready
+TXN_1506,2022-06-15,Project_Beta,SOBHA,North Bangalore,4BHK,2668,1.83 Cr,8,,Self-Funded,Agent_C,37,Male,Under Construction
+TXN_1507,2023-02-12,Project_Alpha,Prestige,Sarjapur,Villa,1148,0.89 Cr,,Pending,Self-Funded,Agent_B,28,Male,Ready
+TXN_1508,2022-03-30,Project_Beta,Prestige,whitefield,Villa,3409,3.77 Cr,4,Booked,Self-Funded,Agent_B,58,Male,Ready
+TXN_1509,2023-08-22,Project_Alpha,Godrej,whitefield,3BHK,3216,2.18 Cr,3,Cancelled,Loan,Agent_C,52,Female,Ready
+TXN_1510,2023-10-11,Project_Beta,Prestige,HSR Layout,Villa,2767,1.83 Cr,9,Booked,Self-Funded,Agent_A,56,Female,Under Construction
+TXN_1511,2023-09-22,Project_Alpha,brigade,HSR Layout,Villa,1837,1.03 Cr,,,Self-Funded,Agent_D,25,Female,Under Construction
+TXN_1512,2023-05-22,Project_Gamma,prestige,whitefield,2BHK,1660,1.23 Cr,5,Booked,Self-Funded,Agent_A,52,Male,Ready
+TXN_1513,2022-03-14,Project_Delta,brigade,Electronic City,Villa,2065,1.79 Cr,4,Cancelled,Cheque,Agent_C,28,Female,Ready
+TXN_1514,2023-07-23,Project_Delta,DLF,HSR Layout,4BHK,1809,2.02 Cr,6,,Cheque,Agent_D,40,Female,Under Construction
+TXN_1515,2023-01-10,Project_Beta,DLF,Sarjapur,3BHK,1247,1.19 Cr,,,Cheque,Agent_D,26,Male,Ready
+TXN_1516,2022-12-03,Project_Gamma,Brigade,Electronic City,2BHK,2407,2.46 Cr,10,Pending,Cheque,Agent_C,33,Female,Ready
+TXN_1517,2022-05-31,Project_Delta,Prestige,Sarjapur,4BHK,2836,2.48 Cr,3,,Cheque,Agent_C,51,Female,Under Construction
+TXN_1518,2023-02-09,Project_Delta,brigade,sarjapur,4BHK,2459,2.68 Cr,10,,Loan,Agent_D,42,Female,Under Construction
+TXN_1519,2022-01-29,Project_Alpha,Brigade,North Bangalore,3BHK,1174,1.03 Cr,4,Booked,Self-Funded,Agent_C,38,Male,Under Construction
+TXN_1520,2023-01-05,Project_Delta,SOBHA,whitefield,Villa,2721,2.66 Cr,5,Booked,Cheque,Agent_B,34,Male,Ready
+TXN_1521,2023-11-18,Project_Gamma,SOBHA,Sarjapur,3BHK,2130,1.57 Cr,6,,Cheque,Agent_B,58,Female,Under Construction
+TXN_1522,2023-03-13,Project_Delta,Sobha,sarjapur,3BHK,1694,1.24 Cr,9,Pending,Cheque,Agent_A,26,Female,Under Construction
+TXN_1523,2023-11-02,Project_Alpha,brigade,Electronic City,4BHK,2333,2.07 Cr,8,Pending,Self-Funded,Agent_D,59,Male,Under Construction
+TXN_1524,2022-11-08,Project_Delta,DLF,Electronic City,2BHK,2855,2.43 Cr,9,Booked,Loan,Agent_A,59,Female,Under Construction
+TXN_1525,2023-09-04,Project_Beta,brigade,sarjapur,4BHK,1431,0.79 Cr,8,Pending,Loan,Agent_A,46,Male,Ready
+TXN_1526,2023-11-15,Project_Delta,SOBHA,sarjapur,4BHK,1754,1.92 Cr,5,Pending,Loan,Agent_B,27,Male,Ready
+TXN_1527,2022-07-24,Project_Gamma,Brigade,Electronic City,4BHK,3039,1.73 Cr,8,Pending,Loan,Agent_A,41,Male,Under Construction
+TXN_1528,2022-10-10,Project_Gamma,Prestige,Electronic City,2BHK,977,1.14 Cr,3,Cancelled,Self-Funded,Agent_A,28,Male,Ready
+TXN_1529,2022-10-04,Project_Beta,Sobha,HSR Layout,2BHK,2129,1.37 Cr,9,Booked,Cheque,Agent_D,37,Male,Ready
+TXN_1530,2022-05-24,Project_Alpha,Puravankara,HSR Layout,4BHK,1330,1.15 Cr,,Pending,Self-Funded,Agent_A,33,Male,Ready
+TXN_1531,2022-02-20,Project_Delta,Sobha,North Bangalore,4BHK,1861,1.48 Cr,6,Cancelled,Loan,Agent_D,55,Male,Under Construction
+TXN_1532,2023-08-28,Project_Gamma,Puravankara,whitefield,Villa,1011,0.82 Cr,5,Cancelled,Loan,Agent_A,44,Male,Ready
+TXN_1533,2022-01-30,Project_Gamma,Puravankara,Sarjapur,3BHK,1397,0.88 Cr,9,Cancelled,Loan,Agent_A,57,Male,Under Construction
+TXN_1534,2023-06-28,Project_Beta,brigade,sarjapur,4BHK,2141,2.04 Cr,,Cancelled,Cheque,Agent_B,55,Male,Ready
+TXN_1535,2022-08-11,Project_Delta,SOBHA,North Bangalore,2BHK,2893,2.56 Cr,5,Cancelled,Cheque,Agent_C,56,Female,Under Construction
+TXN_1536,2023-08-19,Project_Alpha,Prestige,Electronic City,4BHK,1825,0.99 Cr,8,Booked,Loan,Agent_A,40,Male,Under Construction
+TXN_1537,2022-05-24,Project_Gamma,Puravankara,North Bangalore,3BHK,3090,2.99 Cr,10,Cancelled,Self-Funded,Agent_A,52,Male,Under Construction
+TXN_1538,2023-08-09,Project_Alpha,Sobha,whitefield,2BHK,2600,2.25 Cr,7,,Self-Funded,Agent_C,46,Female,Ready
+TXN_1539,2022-12-15,Project_Alpha,prestige,Whitefield,3BHK,1542,1.07 Cr,10,Cancelled,Self-Funded,Agent_B,44,Male,Under Construction
+TXN_1540,2022-05-27,Project_Delta,Prestige,whitefield,4BHK,2960,1.81 Cr,10,,Self-Funded,Agent_B,52,Male,Under Construction
+TXN_1541,2022-11-03,Project_Delta,DLF,Sarjapur,Villa,1188,0.76 Cr,8,Pending,Loan,Agent_B,57,Male,Under Construction
+TXN_1542,2023-10-20,Project_Gamma,prestige,HSR Layout,3BHK,1732,1.02 Cr,,,Loan,Agent_D,33,Female,Ready
+TXN_1543,2023-05-31,Project_Delta,SOBHA,North Bangalore,3BHK,2436,1.37 Cr,5,Cancelled,Loan,Agent_D,43,Female,Ready
+TXN_1544,2023-08-03,Project_Alpha,brigade,HSR Layout,4BHK,1904,1.92 Cr,9,Pending,Loan,Agent_A,37,Female,Ready
+TXN_1545,2023-01-30,Project_Gamma,Godrej,North Bangalore,3BHK,1045,0.65 Cr,10,Pending,Self-Funded,Agent_A,56,Female,Under Construction
+TXN_1546,2022-12-30,Project_Alpha,brigade,Whitefield,4BHK,3125,1.6 Cr,,Pending,Loan,Agent_A,38,Male,Under Construction
+TXN_1547,2023-02-09,Project_Delta,Sobha,sarjapur,Villa,1156,1.23 Cr,2,,Cheque,Agent_B,60,Male,Ready
+TXN_1548,2022-10-02,Project_Delta,Brigade,whitefield,3BHK,2155,2.54 Cr,4,Cancelled,Self-Funded,Agent_D,36,Female,Ready
+TXN_1549,2023-07-16,Project_Alpha,Puravankara,Whitefield,3BHK,3384,2.95 Cr,8,Booked,Self-Funded,Agent_B,26,Female,Under Construction
+TXN_1550,2022-10-15,Project_Alpha,Prestige,sarjapur,2BHK,1741,1.1 Cr,6,Pending,Cheque,Agent_D,25,Female,Ready
+TXN_1551,2023-11-02,Project_Gamma,prestige,Whitefield,3BHK,1684,1.19 Cr,1,Booked,Loan,Agent_D,37,Female,Ready
+TXN_1552,2022-04-22,Project_Delta,Prestige,Electronic City,3BHK,1140,1.04 Cr,2,Booked,Loan,Agent_D,50,Female,Ready
+TXN_1553,2023-06-27,Project_Alpha,Sobha,Electronic City,Villa,2681,3.16 Cr,3,Pending,Self-Funded,Agent_A,43,Male,Under Construction
+TXN_1554,2023-01-27,Project_Beta,brigade,Electronic City,Villa,1073,0.68 Cr,7,,Self-Funded,Agent_A,57,Female,Under Construction
+TXN_1555,2022-06-21,Project_Alpha,Puravankara,sarjapur,2BHK,2498,1.77 Cr,,Booked,Loan,Agent_B,54,Female,Ready
+TXN_1556,2023-09-30,Project_Gamma,Prestige,HSR Layout,2BHK,1101,1.19 Cr,9,Cancelled,Self-Funded,Agent_A,33,Female,Ready
+TXN_1557,2022-08-23,Project_Gamma,Puravankara,HSR Layout,Villa,1335,1.42 Cr,7,Pending,Loan,Agent_A,37,Female,Ready
+TXN_1558,2023-01-06,Project_Beta,Prestige,Electronic City,3BHK,3060,2.03 Cr,4,Pending,Loan,Agent_C,42,Male,Under Construction
+TXN_1559,2023-08-12,Project_Delta,Sobha,Sarjapur,4BHK,2189,1.2 Cr,2,,Self-Funded,Agent_C,50,Female,Ready
+TXN_1560,2023-11-27,Project_Delta,prestige,whitefield,4BHK,2656,2.8 Cr,2,,Self-Funded,Agent_B,55,Female,Ready
+TXN_1561,2023-07-07,Project_Gamma,DLF,Whitefield,Villa,2446,2.67 Cr,4,Booked,Loan,Agent_A,40,Male,Under Construction
+TXN_1562,2022-09-14,Project_Delta,Prestige,Whitefield,Villa,2229,1.29 Cr,8,Booked,Self-Funded,Agent_D,49,Female,Ready
+TXN_1563,2022-01-21,Project_Beta,SOBHA,Whitefield,4BHK,3429,3.32 Cr,10,Pending,Loan,Agent_A,39,Male,Under Construction
+TXN_1564,2023-05-03,Project_Delta,Godrej,Sarjapur,3BHK,2518,2.0 Cr,2,Cancelled,Cheque,Agent_B,46,Male,Under Construction
+TXN_1565,2023-08-21,Project_Alpha,Sobha,HSR Layout,Villa,1581,1.43 Cr,1,Cancelled,Cheque,Agent_B,60,Male,Under Construction
+TXN_1566,2022-10-18,Project_Delta,DLF,North Bangalore,2BHK,1252,0.7 Cr,9,Booked,Cheque,Agent_D,45,Male,Ready
+TXN_1567,2022-07-16,Project_Delta,brigade,Electronic City,4BHK,3216,2.24 Cr,2,Booked,Cheque,Agent_C,27,Female,Under Construction
+TXN_1568,2023-09-13,Project_Beta,Godrej,HSR Layout,4BHK,3315,1.69 Cr,1,Pending,Cheque,Agent_A,60,Female,Under Construction
+TXN_1569,2023-06-07,Project_Beta,DLF,Electronic City,4BHK,1642,1.62 Cr,5,,Self-Funded,Agent_B,53,Female,Under Construction
+TXN_1570,2023-11-20,Project_Delta,Puravankara,HSR Layout,3BHK,1859,0.95 Cr,,,Self-Funded,Agent_B,26,Female,Under Construction
+TXN_1571,2022-02-05,Project_Alpha,Godrej,North Bangalore,Villa,3379,1.98 Cr,5,,Self-Funded,Agent_A,46,Male,Under Construction
+TXN_1572,2022-09-20,Project_Delta,Prestige,Sarjapur,4BHK,2389,2.54 Cr,4,Booked,Self-Funded,Agent_B,53,Male,Under Construction
+TXN_1573,2023-11-14,Project_Beta,Prestige,sarjapur,2BHK,2398,1.59 Cr,1,,Cheque,Agent_C,47,Female,Under Construction
+TXN_1574,2023-11-27,Project_Delta,Godrej,whitefield,3BHK,1242,0.79 Cr,10,Cancelled,Self-Funded,Agent_D,42,Male,Under Construction
+TXN_1575,2023-06-09,Project_Beta,Brigade,HSR Layout,2BHK,2130,2.49 Cr,7,Booked,Cheque,Agent_C,45,Female,Ready
+TXN_1576,2023-01-16,Project_Gamma,prestige,Whitefield,Villa,3441,2.66 Cr,9,,Self-Funded,Agent_C,48,Male,Ready
+TXN_1577,2022-07-04,Project_Delta,DLF,Sarjapur,2BHK,2605,2.25 Cr,8,,Cheque,Agent_C,47,Female,Under Construction
+TXN_1578,2022-07-29,Project_Delta,Puravankara,North Bangalore,2BHK,1832,1.58 Cr,9,Pending,Self-Funded,Agent_A,41,Male,Under Construction
+TXN_1579,2022-02-15,Project_Alpha,prestige,HSR Layout,Villa,3064,1.92 Cr,9,Booked,Self-Funded,Agent_C,40,Female,Under Construction
+TXN_1580,2022-03-18,Project_Gamma,DLF,Electronic City,4BHK,3056,3.13 Cr,1,Booked,Cheque,Agent_A,50,Male,Ready
+TXN_1581,2023-04-28,Project_Alpha,SOBHA,Electronic City,2BHK,1323,1.11 Cr,10,Cancelled,Self-Funded,Agent_B,32,Male,Under Construction
+TXN_1582,2023-09-15,Project_Delta,brigade,Electronic City,3BHK,2988,1.85 Cr,4,,Self-Funded,Agent_C,50,Female,Under Construction
+TXN_1583,2022-09-12,Project_Delta,prestige,Electronic City,4BHK,1468,1.42 Cr,5,Cancelled,Self-Funded,Agent_D,35,Male,Under Construction
+TXN_1584,2022-04-11,Project_Gamma,SOBHA,sarjapur,Villa,2430,2.4 Cr,8,Booked,Loan,Agent_A,48,Male,Ready
+TXN_1585,2022-09-13,Project_Alpha,Sobha,Sarjapur,3BHK,1903,1.24 Cr,10,Pending,Loan,Agent_B,30,Male,Under Construction
+TXN_1586,2022-08-06,Project_Alpha,Godrej,Electronic City,Villa,1923,1.04 Cr,8,,Self-Funded,Agent_B,53,Male,Ready
+TXN_1587,2022-07-02,Project_Alpha,Prestige,Electronic City,2BHK,2396,1.57 Cr,2,Cancelled,Cheque,Agent_B,35,Female,Under Construction
+TXN_1588,2022-07-03,Project_Beta,Godrej,North Bangalore,3BHK,3266,1.83 Cr,10,Cancelled,Self-Funded,Agent_B,56,Female,Under Construction
+TXN_1589,2022-02-17,Project_Delta,Puravankara,HSR Layout,4BHK,2913,1.86 Cr,7,,Loan,Agent_C,29,Female,Under Construction
+TXN_1590,2023-09-23,Project_Beta,SOBHA,Electronic City,Villa,2959,1.66 Cr,9,Pending,Self-Funded,Agent_A,56,Male,Under Construction
+TXN_1591,2023-01-14,Project_Delta,Sobha,whitefield,Villa,1066,1.14 Cr,,Cancelled,Cheque,Agent_C,52,Male,Under Construction
+TXN_1592,2023-05-11,Project_Alpha,Sobha,whitefield,3BHK,2584,1.5 Cr,1,Booked,Self-Funded,Agent_B,55,Female,Under Construction
+TXN_1593,2023-07-03,Project_Delta,Godrej,whitefield,2BHK,3191,2.4 Cr,3,Booked,Self-Funded,Agent_D,43,Male,Ready
+TXN_1594,2022-07-27,Project_Beta,SOBHA,Whitefield,Villa,1475,1.17 Cr,7,,Cheque,Agent_D,47,Female,Under Construction
+TXN_1595,2022-09-13,Project_Beta,Prestige,Electronic City,4BHK,1221,0.8 Cr,4,,Self-Funded,Agent_C,25,Female,Under Construction
+TXN_1596,2023-11-12,Project_Delta,prestige,sarjapur,4BHK,3241,3.38 Cr,3,Pending,Loan,Agent_C,36,Male,Under Construction
+TXN_1597,2022-01-27,Project_Delta,Sobha,Electronic City,2BHK,1964,2.09 Cr,5,Pending,Cheque,Agent_D,50,Female,Under Construction
+TXN_1598,2023-07-14,Project_Gamma,DLF,HSR Layout,3BHK,1099,1.16 Cr,3,Booked,Cheque,Agent_A,40,Female,Ready
+TXN_1599,2022-02-09,Project_Delta,brigade,North Bangalore,Villa,1853,1.16 Cr,6,Booked,Self-Funded,Agent_C,50,Male,Under Construction
+TXN_1600,2023-09-12,Project_Delta,Godrej,North Bangalore,4BHK,1234,1.44 Cr,3,,Self-Funded,Agent_C,26,Female,Ready
+TXN_1601,2022-01-01,Project_Gamma,Puravankara,whitefield,3BHK,2640,2.25 Cr,3,,Loan,Agent_D,38,Male,Under Construction
+TXN_1602,2023-01-03,Project_Gamma,Godrej,North Bangalore,Villa,2459,1.48 Cr,6,Cancelled,Self-Funded,Agent_B,45,Female,Under Construction
+TXN_1603,2023-11-28,Project_Gamma,SOBHA,HSR Layout,Villa,3261,3.43 Cr,8,Booked,Loan,Agent_A,29,Female,Under Construction
+TXN_1604,2022-04-13,Project_Gamma,DLF,sarjapur,Villa,1583,1.63 Cr,,,Cheque,Agent_C,41,Female,Under Construction
+TXN_1605,2023-10-25,Project_Alpha,Godrej,whitefield,3BHK,2677,2.82 Cr,7,Booked,Self-Funded,Agent_A,26,Female,Under Construction
+TXN_1606,2023-01-10,Project_Delta,Puravankara,HSR Layout,Villa,2750,3.28 Cr,1,Pending,Loan,Agent_B,33,Male,Ready
+TXN_1607,2023-03-30,Project_Gamma,prestige,Whitefield,3BHK,2374,2.53 Cr,6,Booked,Loan,Agent_C,56,Male,Under Construction
+TXN_1608,2023-07-06,Project_Beta,Prestige,Electronic City,4BHK,3446,2.24 Cr,5,,Loan,Agent_C,57,Female,Ready
+TXN_1609,2023-09-09,Project_Gamma,brigade,Electronic City,2BHK,3199,3.04 Cr,5,Cancelled,Loan,Agent_A,27,Male,Under Construction
+TXN_1610,2022-05-25,Project_Gamma,prestige,Electronic City,3BHK,3069,2.79 Cr,8,Cancelled,Loan,Agent_C,51,Male,Ready
+TXN_1611,2023-03-19,Project_Beta,Prestige,HSR Layout,Villa,1197,0.92 Cr,6,Pending,Self-Funded,Agent_B,40,Male,Under Construction
+TXN_1612,2023-04-15,Project_Beta,Godrej,sarjapur,Villa,1280,0.98 Cr,,Cancelled,Cheque,Agent_C,49,Male,Under Construction
+TXN_1613,2022-10-06,Project_Delta,DLF,North Bangalore,3BHK,1280,1.22 Cr,6,Cancelled,Self-Funded,Agent_D,44,Male,Under Construction
+TXN_1614,2022-04-21,Project_Delta,Godrej,North Bangalore,3BHK,2675,1.97 Cr,2,Booked,Self-Funded,Agent_D,48,Male,Ready
+TXN_1615,2022-02-27,Project_Gamma,Godrej,Sarjapur,2BHK,2104,2.24 Cr,7,Pending,Self-Funded,Agent_A,52,Female,Under Construction
+TXN_1616,2022-09-04,Project_Gamma,Sobha,HSR Layout,3BHK,3235,3.06 Cr,1,,Loan,Agent_B,46,Male,Under Construction
+TXN_1617,2023-06-05,Project_Gamma,prestige,Electronic City,3BHK,1160,0.95 Cr,4,,Loan,Agent_A,55,Male,Under Construction
+TXN_1618,2022-12-24,Project_Alpha,SOBHA,HSR Layout,3BHK,2617,2.27 Cr,9,Pending,Loan,Agent_D,39,Female,Under Construction
+TXN_1619,2023-10-30,Project_Delta,Sobha,HSR Layout,Villa,3420,3.54 Cr,5,Pending,Loan,Agent_C,40,Male,Under Construction
+TXN_1620,2022-04-18,Project_Delta,SOBHA,Electronic City,4BHK,1266,0.82 Cr,4,Booked,Cheque,Agent_A,50,Female,Ready
+TXN_1621,2022-06-29,Project_Gamma,Sobha,Whitefield,2BHK,3410,2.79 Cr,2,,Loan,Agent_C,46,Male,Ready
+TXN_1622,2022-06-16,Project_Alpha,DLF,sarjapur,Villa,3366,3.37 Cr,6,Pending,Self-Funded,Agent_A,43,Male,Under Construction
+TXN_1623,2023-04-19,Project_Delta,Sobha,sarjapur,4BHK,1921,2.15 Cr,2,,Cheque,Agent_C,30,Female,Under Construction
+TXN_1624,2022-04-05,Project_Delta,Brigade,whitefield,2BHK,3255,2.05 Cr,8,,Cheque,Agent_C,49,Male,Under Construction
+TXN_1625,2023-06-28,Project_Alpha,prestige,Whitefield,3BHK,1439,0.74 Cr,1,Cancelled,Self-Funded,Agent_D,46,Male,Under Construction
+TXN_1626,2023-04-02,Project_Alpha,Prestige,Whitefield,3BHK,3322,2.09 Cr,4,Booked,Cheque,Agent_B,32,Female,Under Construction
+TXN_1627,2023-07-25,Project_Alpha,Godrej,Electronic City,Villa,2902,1.53 Cr,2,Pending,Loan,Agent_C,40,Male,Ready
+TXN_1628,2023-03-06,Project_Beta,SOBHA,HSR Layout,Villa,1072,0.94 Cr,8,Pending,Cheque,Agent_A,47,Female,Ready
+TXN_1629,2022-11-02,Project_Gamma,DLF,Electronic City,Villa,3007,2.61 Cr,4,Pending,Loan,Agent_A,57,Female,Under Construction
+TXN_1630,2023-04-25,Project_Beta,Prestige,sarjapur,2BHK,1975,1.54 Cr,10,Booked,Loan,Agent_D,55,Male,Ready
+TXN_1631,2022-09-21,Project_Gamma,prestige,Sarjapur,4BHK,1366,1.62 Cr,5,Booked,Cheque,Agent_B,53,Male,Under Construction
+TXN_1632,2023-07-18,Project_Gamma,Prestige,sarjapur,4BHK,3003,1.61 Cr,4,Cancelled,Self-Funded,Agent_D,56,Female,Ready
+TXN_1633,2023-01-03,Project_Beta,prestige,Electronic City,Villa,3376,2.67 Cr,3,Cancelled,Self-Funded,Agent_A,41,Female,Ready
+TXN_1634,2022-04-07,Project_Alpha,prestige,HSR Layout,2BHK,2185,1.47 Cr,9,Pending,Self-Funded,Agent_B,57,Female,Under Construction
+TXN_1635,2023-02-23,Project_Beta,Sobha,Whitefield,2BHK,2523,2.32 Cr,8,Pending,Cheque,Agent_A,57,Female,Under Construction
+TXN_1636,2023-05-03,Project_Alpha,Godrej,Whitefield,4BHK,1112,0.93 Cr,6,,Cheque,Agent_C,49,Male,Under Construction
+TXN_1637,2022-03-07,Project_Delta,Brigade,Sarjapur,2BHK,2412,2.87 Cr,10,Pending,Cheque,Agent_B,41,Female,Under Construction
+TXN_1638,2023-05-06,Project_Gamma,Sobha,Sarjapur,4BHK,1678,1.06 Cr,,Cancelled,Cheque,Agent_C,30,Male,Under Construction
+TXN_1639,2022-04-16,Project_Alpha,Godrej,sarjapur,3BHK,2487,1.89 Cr,4,Cancelled,Self-Funded,Agent_B,45,Female,Under Construction
+TXN_1640,2022-06-18,Project_Gamma,DLF,Whitefield,4BHK,2085,2.0 Cr,3,,Cheque,Agent_B,55,Male,Under Construction
+TXN_1641,2023-08-08,Project_Gamma,prestige,Whitefield,Villa,1034,1.08 Cr,6,Booked,Loan,Agent_B,51,Female,Ready
+TXN_1642,2023-02-28,Project_Gamma,SOBHA,North Bangalore,Villa,2169,2.42 Cr,4,Pending,Loan,Agent_C,46,Female,Under Construction
+TXN_1643,2023-06-05,Project_Alpha,prestige,HSR Layout,3BHK,1046,0.79 Cr,3,Booked,Self-Funded,Agent_A,50,Male,Ready
+TXN_1644,2022-06-24,Project_Gamma,SOBHA,Sarjapur,Villa,1716,1.94 Cr,8,,Cheque,Agent_C,42,Male,Ready
+TXN_1645,2023-04-07,Project_Alpha,Brigade,Sarjapur,4BHK,1946,1.64 Cr,,Booked,Self-Funded,Agent_D,29,Female,Under Construction
+TXN_1646,2022-04-02,Project_Beta,Puravankara,Sarjapur,3BHK,1700,0.93 Cr,5,Pending,Cheque,Agent_D,57,Female,Ready
+TXN_1647,2022-04-01,Project_Alpha,prestige,Electronic City,4BHK,2324,2.46 Cr,3,Pending,Cheque,Agent_B,57,Male,Under Construction
+TXN_1648,2023-11-15,Project_Gamma,DLF,sarjapur,2BHK,1969,1.09 Cr,9,Cancelled,Cheque,Agent_A,35,Male,Under Construction
+TXN_1649,2023-08-26,Project_Beta,Puravankara,sarjapur,Villa,1039,0.97 Cr,1,Booked,Cheque,Agent_B,59,Male,Under Construction
+TXN_1650,2022-03-05,Project_Delta,Prestige,Sarjapur,2BHK,2586,1.7 Cr,10,,Self-Funded,Agent_A,35,Male,Under Construction
+TXN_1651,2022-09-18,Project_Beta,SOBHA,whitefield,Villa,2302,2.0 Cr,9,Booked,Loan,Agent_C,25,Male,Ready
+TXN_1652,2023-06-05,Project_Gamma,Godrej,Electronic City,Villa,1152,1.08 Cr,,Booked,Self-Funded,Agent_D,43,Female,Ready
+TXN_1653,2022-08-26,Project_Beta,Puravankara,HSR Layout,Villa,2762,1.44 Cr,5,Booked,Self-Funded,Agent_A,54,Male,Under Construction
+TXN_1654,2022-04-21,Project_Alpha,Prestige,Sarjapur,3BHK,3142,3.1 Cr,5,,Cheque,Agent_C,45,Male,Ready
+TXN_1655,2023-02-08,Project_Delta,prestige,Electronic City,Villa,911,0.98 Cr,9,Booked,Self-Funded,Agent_C,57,Female,Under Construction
+TXN_1656,2022-08-04,Project_Gamma,Brigade,North Bangalore,4BHK,965,0.56 Cr,3,Pending,Self-Funded,Agent_B,27,Male,Under Construction
+TXN_1657,2023-11-13,Project_Delta,Sobha,HSR Layout,4BHK,2822,1.55 Cr,4,Cancelled,Cheque,Agent_C,25,Male,Under Construction
+TXN_1658,2023-11-28,Project_Beta,Prestige,HSR Layout,3BHK,1362,1.35 Cr,3,Booked,Self-Funded,Agent_A,25,Female,Ready
+TXN_1659,2022-09-27,Project_Delta,SOBHA,HSR Layout,Villa,2146,2.35 Cr,3,Pending,Self-Funded,Agent_B,45,Male,Ready
+TXN_1660,2022-06-09,Project_Delta,prestige,Electronic City,2BHK,3125,2.71 Cr,7,Pending,Cheque,Agent_D,38,Female,Ready
+TXN_1661,2023-10-19,Project_Alpha,prestige,North Bangalore,4BHK,1897,1.68 Cr,3,Cancelled,Cheque,Agent_B,45,Male,Under Construction
+TXN_1662,2022-01-04,Project_Beta,prestige,Sarjapur,Villa,1579,1.04 Cr,3,Cancelled,Self-Funded,Agent_A,37,Female,Under Construction
+TXN_1663,2023-02-16,Project_Gamma,Sobha,whitefield,2BHK,3342,2.27 Cr,6,Booked,Loan,Agent_D,48,Male,Under Construction
+TXN_1664,2022-08-27,Project_Alpha,DLF,sarjapur,2BHK,2423,2.06 Cr,,Booked,Loan,Agent_A,45,Female,Ready
+TXN_1665,2023-10-18,Project_Beta,brigade,North Bangalore,Villa,2954,3.52 Cr,10,,Cheque,Agent_A,60,Male,Ready
+TXN_1666,2023-09-10,Project_Delta,SOBHA,Electronic City,2BHK,1390,0.85 Cr,2,Cancelled,Cheque,Agent_C,59,Female,Under Construction
+TXN_1667,2022-01-07,Project_Alpha,Prestige,Sarjapur,4BHK,2593,2.33 Cr,8,Pending,Cheque,Agent_D,54,Female,Ready
+TXN_1668,2023-04-24,Project_Gamma,Prestige,Electronic City,2BHK,2054,1.53 Cr,9,,Loan,Agent_D,39,Male,Under Construction
+TXN_1669,2023-08-17,Project_Delta,Puravankara,Whitefield,4BHK,3023,2.42 Cr,2,Pending,Cheque,Agent_A,28,Male,Under Construction
+TXN_1670,2023-05-09,Project_Beta,brigade,sarjapur,4BHK,2937,2.01 Cr,6,Booked,Cheque,Agent_A,29,Female,Under Construction
+TXN_1671,2022-10-29,Project_Beta,prestige,Electronic City,2BHK,3242,1.8 Cr,9,Cancelled,Loan,Agent_C,51,Male,Ready
+TXN_1672,2023-11-15,Project_Delta,prestige,North Bangalore,3BHK,3055,1.96 Cr,5,,Loan,Agent_A,48,Female,Under Construction
+TXN_1673,2022-10-10,Project_Delta,prestige,North Bangalore,4BHK,2859,2.98 Cr,5,,Cheque,Agent_A,52,Male,Ready
+TXN_1674,2023-04-06,Project_Beta,SOBHA,HSR Layout,3BHK,2484,2.44 Cr,6,,Loan,Agent_A,27,Female,Under Construction
+TXN_1675,2022-11-28,Project_Gamma,SOBHA,whitefield,3BHK,1933,2.22 Cr,8,,Loan,Agent_A,53,Male,Ready
+TXN_1676,2022-05-27,Project_Gamma,prestige,sarjapur,2BHK,2954,2.46 Cr,10,Pending,Loan,Agent_D,42,Female,Under Construction
+TXN_1677,2022-07-18,Project_Beta,Godrej,sarjapur,4BHK,1864,1.48 Cr,3,,Cheque,Agent_C,53,Male,Under Construction
+TXN_1678,2023-03-19,Project_Delta,SOBHA,HSR Layout,2BHK,3382,2.74 Cr,2,Booked,Loan,Agent_C,36,Female,Under Construction
+TXN_1679,2022-02-08,Project_Gamma,Prestige,HSR Layout,Villa,930,1.1 Cr,6,,Self-Funded,Agent_A,51,Female,Ready
+TXN_1680,2023-07-03,Project_Gamma,Puravankara,HSR Layout,4BHK,1989,2.22 Cr,3,Booked,Loan,Agent_D,46,Male,Ready
+TXN_1681,2022-11-19,Project_Beta,Prestige,sarjapur,Villa,2803,1.84 Cr,1,Booked,Self-Funded,Agent_B,45,Female,Under Construction
+TXN_1682,2022-09-26,Project_Alpha,Sobha,Electronic City,4BHK,2521,1.77 Cr,6,Booked,Loan,Agent_C,37,Female,Under Construction
+TXN_1683,2022-06-19,Project_Beta,prestige,Sarjapur,2BHK,1528,1.18 Cr,4,Cancelled,Cheque,Agent_A,34,Female,Under Construction
+TXN_1684,2023-11-21,Project_Gamma,SOBHA,North Bangalore,4BHK,3282,2.68 Cr,5,Pending,Cheque,Agent_D,25,Female,Ready
+TXN_1685,2023-07-20,Project_Alpha,Puravankara,North Bangalore,Villa,1276,1.36 Cr,4,Pending,Self-Funded,Agent_C,30,Male,Under Construction
+TXN_1686,2023-01-06,Project_Delta,Puravankara,Whitefield,Villa,2340,2.31 Cr,8,Booked,Loan,Agent_D,34,Male,Under Construction
+TXN_1687,2022-08-09,Project_Gamma,Prestige,Whitefield,2BHK,2086,1.32 Cr,4,Booked,Self-Funded,Agent_C,50,Female,Under Construction
+TXN_1688,2023-10-30,Project_Gamma,prestige,Whitefield,Villa,2710,1.58 Cr,7,Pending,Self-Funded,Agent_C,44,Male,Ready
+TXN_1689,2022-11-20,Project_Gamma,Brigade,Sarjapur,3BHK,2232,1.37 Cr,6,,Cheque,Agent_B,57,Female,Under Construction
+TXN_1690,2022-01-19,Project_Beta,Puravankara,whitefield,4BHK,2273,2.31 Cr,7,Cancelled,Cheque,Agent_B,51,Female,Ready
+TXN_1691,2023-06-08,Project_Alpha,prestige,Whitefield,3BHK,2647,1.45 Cr,6,Pending,Self-Funded,Agent_D,51,Male,Ready
+TXN_1692,2022-04-13,Project_Delta,Brigade,Whitefield,Villa,1518,1.57 Cr,8,Cancelled,Self-Funded,Agent_C,49,Male,Ready
+TXN_1693,2022-03-29,Project_Alpha,Sobha,Sarjapur,3BHK,2852,1.88 Cr,,Pending,Self-Funded,Agent_C,30,Female,Ready
+TXN_1694,2023-11-02,Project_Beta,Puravankara,sarjapur,Villa,2865,2.33 Cr,9,,Loan,Agent_B,33,Female,Under Construction
+TXN_1695,2023-01-23,Project_Delta,Sobha,sarjapur,Villa,2494,1.6 Cr,9,Pending,Loan,Agent_A,45,Male,Ready
+TXN_1696,2023-10-18,Project_Delta,brigade,HSR Layout,2BHK,2404,2.23 Cr,6,,Cheque,Agent_A,56,Female,Ready
+TXN_1697,2023-08-06,Project_Alpha,DLF,Sarjapur,4BHK,1186,0.9 Cr,2,,Cheque,Agent_A,38,Male,Ready
+TXN_1698,2022-03-30,Project_Beta,Godrej,sarjapur,2BHK,2701,2.71 Cr,5,,Cheque,Agent_A,50,Female,Under Construction
+TXN_1699,2022-07-31,Project_Alpha,SOBHA,Sarjapur,3BHK,1449,1.49 Cr,9,Pending,Loan,Agent_D,39,Female,Ready
+TXN_1700,2023-04-06,Project_Gamma,Godrej,Whitefield,Villa,2450,2.02 Cr,10,Booked,Self-Funded,Agent_C,40,Male,Under Construction
+TXN_1701,2022-04-29,Project_Beta,Puravankara,Sarjapur,4BHK,1523,1.57 Cr,,Cancelled,Cheque,Agent_C,54,Male,Ready
+TXN_1702,2023-03-09,Project_Alpha,prestige,North Bangalore,Villa,3496,4.1 Cr,3,,Loan,Agent_B,36,Male,Ready
+TXN_1703,2023-09-02,Project_Beta,brigade,sarjapur,2BHK,993,1.12 Cr,,Pending,Cheque,Agent_B,41,Female,Under Construction
+TXN_1704,2023-09-14,Project_Delta,Sobha,HSR Layout,3BHK,3271,3.4 Cr,5,,Self-Funded,Agent_C,58,Female,Ready
+TXN_1705,2023-07-01,Project_Alpha,Godrej,sarjapur,4BHK,2691,1.9 Cr,7,,Cheque,Agent_D,29,Female,Ready
+TXN_1706,2023-10-16,Project_Gamma,brigade,North Bangalore,2BHK,2381,2.46 Cr,10,Pending,Loan,Agent_C,30,Female,Under Construction
+TXN_1707,2023-07-02,Project_Beta,Prestige,Sarjapur,2BHK,1639,1.01 Cr,3,Booked,Loan,Agent_A,42,Female,Under Construction
+TXN_1708,2022-08-24,Project_Delta,Sobha,Sarjapur,Villa,1731,1.31 Cr,4,Booked,Cheque,Agent_B,43,Male,Under Construction
+TXN_1709,2023-05-08,Project_Gamma,DLF,Electronic City,Villa,3224,3.09 Cr,2,,Self-Funded,Agent_B,46,Male,Ready
+TXN_1710,2023-11-05,Project_Beta,Puravankara,Electronic City,2BHK,1014,1.13 Cr,4,Booked,Loan,Agent_A,48,Female,Under Construction
+TXN_1711,2022-11-19,Project_Beta,Sobha,Whitefield,4BHK,2229,2.54 Cr,4,Cancelled,Loan,Agent_A,35,Male,Ready
+TXN_1712,2023-03-07,Project_Alpha,prestige,Sarjapur,2BHK,2947,2.61 Cr,10,,Self-Funded,Agent_C,33,Female,Ready
+TXN_1713,2023-01-17,Project_Alpha,Godrej,Electronic City,Villa,3169,2.0 Cr,10,Cancelled,Self-Funded,Agent_A,44,Male,Under Construction
+TXN_1714,2022-02-17,Project_Alpha,DLF,HSR Layout,Villa,1246,0.86 Cr,,,Self-Funded,Agent_A,50,Female,Ready
+TXN_1715,2022-01-19,Project_Alpha,Brigade,sarjapur,Villa,1028,0.95 Cr,,Pending,Self-Funded,Agent_C,35,Male,Under Construction
+TXN_1716,2022-04-16,Project_Gamma,brigade,sarjapur,2BHK,2462,1.9 Cr,8,,Self-Funded,Agent_C,59,Female,Ready
+TXN_1717,2023-10-18,Project_Delta,brigade,whitefield,3BHK,2466,1.4 Cr,8,,Loan,Agent_C,25,Male,Under Construction
+TXN_1718,2022-07-08,Project_Alpha,Godrej,Whitefield,Villa,1726,1.19 Cr,5,Booked,Cheque,Agent_D,40,Female,Ready
+TXN_1719,2022-06-25,Project_Beta,Brigade,Electronic City,Villa,3344,3.91 Cr,7,,Self-Funded,Agent_A,51,Male,Under Construction
+TXN_1720,2022-10-27,Project_Alpha,Sobha,Whitefield,3BHK,2822,3.22 Cr,1,,Cheque,Agent_D,57,Female,Under Construction
+TXN_1721,2022-09-25,Project_Beta,Godrej,Sarjapur,3BHK,3235,2.65 Cr,5,Pending,Self-Funded,Agent_A,47,Female,Under Construction
+TXN_1722,2023-11-17,Project_Alpha,Godrej,North Bangalore,2BHK,2079,2.23 Cr,3,Cancelled,Cheque,Agent_C,30,Female,Under Construction
+TXN_1723,2022-01-30,Project_Delta,brigade,sarjapur,4BHK,1538,1.39 Cr,2,Booked,Loan,Agent_B,55,Female,Ready
+TXN_1724,2023-01-13,Project_Delta,prestige,Whitefield,Villa,3058,2.04 Cr,5,Pending,Loan,Agent_C,54,Male,Ready
+TXN_1725,2022-09-07,Project_Delta,prestige,Electronic City,Villa,2955,1.85 Cr,6,Pending,Self-Funded,Agent_C,46,Male,Under Construction
+TXN_1726,2022-07-24,Project_Alpha,brigade,sarjapur,2BHK,3207,1.7 Cr,10,Booked,Loan,Agent_D,34,Male,Under Construction
+TXN_1727,2023-01-31,Project_Beta,Prestige,Electronic City,2BHK,1628,1.38 Cr,7,Cancelled,Cheque,Agent_A,44,Male,Ready
+TXN_1728,2023-10-30,Project_Beta,SOBHA,whitefield,Villa,1090,1.27 Cr,6,,Self-Funded,Agent_C,33,Male,Under Construction
+TXN_1729,2022-11-15,Project_Gamma,DLF,Whitefield,4BHK,2673,1.49 Cr,10,,Loan,Agent_D,59,Female,Ready
+TXN_1730,2023-10-23,Project_Beta,brigade,Sarjapur,3BHK,2891,2.56 Cr,6,Booked,Loan,Agent_C,58,Male,Under Construction
+TXN_1731,2023-08-13,Project_Beta,Prestige,HSR Layout,4BHK,2854,3.11 Cr,2,,Cheque,Agent_B,46,Female,Under Construction
+TXN_1732,2023-01-26,Project_Delta,Prestige,North Bangalore,3BHK,1599,1.0 Cr,2,Pending,Loan,Agent_D,37,Male,Ready
+TXN_1733,2022-05-07,Project_Alpha,Sobha,Sarjapur,3BHK,1381,1.25 Cr,3,,Self-Funded,Agent_A,42,Female,Under Construction
+TXN_1734,2022-04-06,Project_Gamma,prestige,Electronic City,Villa,1155,0.98 Cr,9,Booked,Self-Funded,Agent_C,52,Male,Ready
+TXN_1735,2022-06-02,Project_Delta,Puravankara,HSR Layout,4BHK,1462,0.83 Cr,3,,Self-Funded,Agent_C,26,Female,Ready
+TXN_1736,2023-05-29,Project_Delta,Brigade,Sarjapur,Villa,2944,1.59 Cr,6,Pending,Cheque,Agent_C,47,Male,Under Construction
+TXN_1737,2022-03-25,Project_Beta,SOBHA,North Bangalore,4BHK,1032,0.55 Cr,9,Booked,Cheque,Agent_C,32,Female,Under Construction
+TXN_1738,2022-03-19,Project_Beta,prestige,whitefield,Villa,1977,2.27 Cr,8,Booked,Cheque,Agent_B,39,Male,Ready
+TXN_1739,2022-05-17,Project_Delta,SOBHA,whitefield,4BHK,3028,1.85 Cr,7,Pending,Self-Funded,Agent_B,45,Male,Under Construction
+TXN_1740,2023-06-30,Project_Alpha,Prestige,sarjapur,2BHK,939,0.91 Cr,10,,Self-Funded,Agent_B,58,Male,Ready
+TXN_1741,2022-12-15,Project_Delta,Prestige,HSR Layout,3BHK,2228,1.19 Cr,9,Cancelled,Cheque,Agent_A,25,Male,Ready
+TXN_1742,2023-11-30,Project_Gamma,DLF,whitefield,3BHK,964,1.13 Cr,2,,Self-Funded,Agent_A,57,Female,Ready
+TXN_1743,2023-03-31,Project_Alpha,Godrej,North Bangalore,Villa,2996,3.26 Cr,3,Pending,Cheque,Agent_B,37,Male,Ready
+TXN_1744,2022-12-14,Project_Alpha,Prestige,Whitefield,4BHK,3433,2.82 Cr,4,,Cheque,Agent_B,41,Male,Ready
+TXN_1745,2022-01-17,Project_Gamma,Brigade,Sarjapur,2BHK,2092,1.09 Cr,3,Cancelled,Loan,Agent_D,26,Female,Ready
+TXN_1746,2022-04-27,Project_Beta,Godrej,whitefield,4BHK,1171,0.95 Cr,10,Booked,Loan,Agent_B,35,Male,Ready
+TXN_1747,2023-03-27,Project_Beta,Prestige,Whitefield,3BHK,1267,1.33 Cr,,,Cheque,Agent_C,42,Male,Ready
+TXN_1748,2022-05-09,Project_Delta,DLF,Whitefield,2BHK,1693,0.95 Cr,8,Pending,Self-Funded,Agent_D,55,Male,Under Construction
+TXN_1749,2023-02-13,Project_Alpha,Prestige,whitefield,Villa,3381,3.5 Cr,4,Pending,Loan,Agent_D,59,Male,Ready
+TXN_1750,2023-03-01,Project_Beta,Godrej,North Bangalore,Villa,3158,1.9 Cr,7,Booked,Loan,Agent_D,54,Female,Under Construction
+TXN_1751,2022-05-12,Project_Beta,Sobha,sarjapur,Villa,2827,2.51 Cr,1,Booked,Cheque,Agent_D,35,Female,Under Construction
+TXN_1752,2023-07-28,Project_Beta,DLF,Electronic City,4BHK,3456,3.56 Cr,1,Booked,Loan,Agent_A,54,Female,Ready
+TXN_1753,2023-01-14,Project_Delta,SOBHA,North Bangalore,4BHK,1265,1.36 Cr,7,Pending,Cheque,Agent_C,58,Male,Under Construction
+TXN_1754,2022-12-13,Project_Alpha,Brigade,sarjapur,3BHK,1941,1.62 Cr,8,Cancelled,Self-Funded,Agent_C,59,Male,Ready
+TXN_1755,2022-10-28,Project_Gamma,SOBHA,sarjapur,4BHK,2182,2.32 Cr,6,Pending,Cheque,Agent_C,41,Female,Under Construction
+TXN_1756,2023-02-23,Project_Delta,Prestige,North Bangalore,4BHK,3041,2.32 Cr,7,Pending,Loan,Agent_A,58,Male,Under Construction
+TXN_1757,2023-03-20,Project_Delta,brigade,sarjapur,Villa,2326,2.52 Cr,3,Booked,Self-Funded,Agent_A,41,Male,Under Construction
+TXN_1758,2023-02-07,Project_Delta,SOBHA,whitefield,4BHK,918,0.76 Cr,8,Pending,Cheque,Agent_C,52,Male,Ready
+TXN_1759,2023-02-17,Project_Beta,SOBHA,sarjapur,2BHK,1083,0.99 Cr,10,Booked,Loan,Agent_D,45,Male,Ready
+TXN_1760,2023-03-26,Project_Delta,Brigade,North Bangalore,3BHK,2759,3.06 Cr,8,,Self-Funded,Agent_D,57,Female,Ready
+TXN_1761,2023-03-04,Project_Gamma,prestige,Electronic City,4BHK,1727,1.71 Cr,2,Pending,Cheque,Agent_C,55,Female,Ready
+TXN_1762,2022-02-09,Project_Beta,DLF,Electronic City,2BHK,2564,2.48 Cr,5,Booked,Self-Funded,Agent_D,38,Female,Under Construction
+TXN_1763,2022-03-13,Project_Alpha,Godrej,Whitefield,4BHK,2751,1.89 Cr,4,Cancelled,Loan,Agent_B,32,Female,Under Construction
+TXN_1764,2023-09-04,Project_Alpha,Godrej,Sarjapur,Villa,1007,1.2 Cr,8,,Loan,Agent_A,25,Female,Under Construction
+TXN_1765,2022-12-08,Project_Delta,Prestige,sarjapur,2BHK,2848,2.15 Cr,5,Booked,Cheque,Agent_C,50,Female,Under Construction
+TXN_1766,2023-05-25,Project_Beta,brigade,sarjapur,3BHK,2923,3.16 Cr,4,Pending,Loan,Agent_B,33,Female,Under Construction
+TXN_1767,2023-11-30,Project_Gamma,Sobha,Sarjapur,Villa,1629,1.55 Cr,10,,Cheque,Agent_D,56,Male,Ready
+TXN_1768,2022-03-10,Project_Alpha,SOBHA,Electronic City,3BHK,2173,1.4 Cr,10,,Loan,Agent_C,26,Female,Under Construction
+TXN_1769,2023-10-06,Project_Alpha,Brigade,Sarjapur,3BHK,1809,1.63 Cr,10,Pending,Cheque,Agent_B,39,Male,Under Construction
+TXN_1770,2023-01-15,Project_Delta,Brigade,Electronic City,4BHK,2366,1.41 Cr,7,Booked,Loan,Agent_A,28,Male,Under Construction
+TXN_1771,2023-06-06,Project_Gamma,Brigade,Whitefield,4BHK,1959,1.46 Cr,1,Pending,Self-Funded,Agent_A,32,Female,Ready
+TXN_1772,2022-01-15,Project_Beta,Godrej,HSR Layout,4BHK,2830,3.0 Cr,9,,Self-Funded,Agent_D,28,Male,Ready
+TXN_1773,2022-05-03,Project_Delta,Prestige,whitefield,4BHK,1414,0.95 Cr,10,Cancelled,Loan,Agent_B,36,Female,Ready
+TXN_1774,2023-05-29,Project_Beta,Sobha,whitefield,3BHK,3367,3.02 Cr,,,Cheque,Agent_D,41,Female,Ready
+TXN_1775,2022-03-10,Project_Alpha,brigade,Whitefield,Villa,1395,0.94 Cr,7,Cancelled,Self-Funded,Agent_D,25,Male,Ready
+TXN_1776,2023-06-05,Project_Gamma,Sobha,sarjapur,2BHK,996,0.74 Cr,2,Cancelled,Cheque,Agent_A,47,Male,Ready
+TXN_1777,2022-06-15,Project_Delta,DLF,North Bangalore,3BHK,1597,1.64 Cr,1,,Loan,Agent_A,50,Male,Ready
+TXN_1778,2023-06-11,Project_Alpha,Brigade,Electronic City,Villa,1094,1.12 Cr,10,,Self-Funded,Agent_B,26,Male,Ready
+TXN_1779,2023-09-03,Project_Gamma,brigade,North Bangalore,4BHK,2855,1.44 Cr,7,Cancelled,Cheque,Agent_A,47,Female,Ready
+TXN_1780,2022-12-30,Project_Beta,DLF,North Bangalore,Villa,1586,1.24 Cr,10,Cancelled,Self-Funded,Agent_C,30,Female,Ready
+TXN_1781,2023-03-04,Project_Beta,Sobha,sarjapur,Villa,2219,1.56 Cr,6,Pending,Loan,Agent_A,33,Female,Ready
+TXN_1782,2022-02-21,Project_Beta,prestige,sarjapur,3BHK,2343,2.81 Cr,4,,Loan,Agent_C,40,Female,Ready
+TXN_1783,2023-05-06,Project_Delta,SOBHA,Electronic City,Villa,2223,2.04 Cr,6,,Loan,Agent_A,30,Male,Under Construction
+TXN_1784,2023-09-21,Project_Gamma,Prestige,sarjapur,2BHK,2002,1.27 Cr,4,Pending,Loan,Agent_D,42,Female,Ready
+TXN_1785,2023-04-01,Project_Alpha,Prestige,whitefield,3BHK,1423,0.87 Cr,3,Pending,Self-Funded,Agent_A,28,Female,Under Construction
+TXN_1786,2023-03-06,Project_Alpha,Puravankara,sarjapur,2BHK,1790,2.14 Cr,6,Pending,Cheque,Agent_A,56,Female,Under Construction
+TXN_1787,2023-01-23,Project_Gamma,Brigade,sarjapur,3BHK,1799,1.92 Cr,8,Pending,Self-Funded,Agent_A,36,Female,Ready
+TXN_1788,2023-06-11,Project_Delta,Godrej,HSR Layout,4BHK,1068,0.57 Cr,8,Cancelled,Self-Funded,Agent_A,36,Male,Under Construction
+TXN_1789,2023-05-15,Project_Delta,brigade,North Bangalore,3BHK,2047,2.09 Cr,6,Booked,Cheque,Agent_D,37,Male,Ready
+TXN_1790,2022-01-28,Project_Delta,Brigade,HSR Layout,2BHK,1237,1.23 Cr,9,Booked,Self-Funded,Agent_B,60,Female,Under Construction
+TXN_1791,2022-06-05,Project_Alpha,Prestige,HSR Layout,4BHK,3119,2.2 Cr,2,,Self-Funded,Agent_B,44,Male,Ready
+TXN_1792,2023-09-18,Project_Delta,SOBHA,Whitefield,Villa,1450,1.72 Cr,,Booked,Self-Funded,Agent_A,54,Female,Under Construction
+TXN_1793,2023-06-24,Project_Alpha,DLF,Sarjapur,3BHK,3495,4.03 Cr,3,Booked,Self-Funded,Agent_A,48,Female,Under Construction
+TXN_1794,2022-12-07,Project_Delta,Brigade,Sarjapur,3BHK,910,0.61 Cr,1,,Cheque,Agent_C,50,Female,Under Construction
+TXN_1795,2022-05-16,Project_Gamma,DLF,Whitefield,Villa,994,0.57 Cr,7,Cancelled,Cheque,Agent_D,38,Female,Under Construction
+TXN_1796,2023-03-06,Project_Beta,brigade,HSR Layout,3BHK,2308,1.19 Cr,6,,Loan,Agent_D,42,Female,Under Construction
+TXN_1797,2022-02-24,Project_Beta,brigade,North Bangalore,3BHK,3043,2.94 Cr,4,Cancelled,Cheque,Agent_C,56,Male,Ready
+TXN_1798,2023-07-05,Project_Alpha,brigade,HSR Layout,Villa,1894,1.04 Cr,8,Pending,Cheque,Agent_B,55,Male,Under Construction
+TXN_1799,2022-12-11,Project_Beta,Godrej,whitefield,2BHK,3094,3.1 Cr,6,Cancelled,Cheque,Agent_D,37,Female,Ready
+TXN_1800,2022-05-06,Project_Alpha,Puravankara,North Bangalore,Villa,1434,0.99 Cr,3,Booked,Self-Funded,Agent_A,34,Female,Ready
+TXN_1801,2022-10-22,Project_Delta,Brigade,sarjapur,Villa,1317,1.5 Cr,4,Cancelled,Loan,Agent_A,37,Male,Ready
+TXN_1802,2022-05-18,Project_Beta,Godrej,Whitefield,3BHK,2236,2.38 Cr,10,Cancelled,Self-Funded,Agent_C,27,Male,Under Construction
+TXN_1803,2023-03-28,Project_Gamma,Sobha,sarjapur,4BHK,2636,2.54 Cr,9,Booked,Cheque,Agent_B,53,Male,Under Construction
+TXN_1804,2022-04-25,Project_Gamma,brigade,North Bangalore,Villa,3485,2.38 Cr,,Cancelled,Loan,Agent_D,26,Female,Under Construction
+TXN_1805,2023-02-06,Project_Beta,DLF,Electronic City,Villa,1441,1.02 Cr,,Cancelled,Self-Funded,Agent_C,33,Female,Under Construction
+TXN_1806,2022-10-12,Project_Beta,Godrej,North Bangalore,4BHK,2481,2.32 Cr,10,Booked,Cheque,Agent_A,44,Male,Ready
+TXN_1807,2022-12-04,Project_Gamma,Puravankara,whitefield,3BHK,2118,2.37 Cr,2,Cancelled,Self-Funded,Agent_A,42,Male,Under Construction
+TXN_1808,2023-03-01,Project_Delta,Puravankara,North Bangalore,Villa,1636,1.9 Cr,4,Pending,Self-Funded,Agent_B,29,Female,Under Construction
+TXN_1809,2023-07-26,Project_Gamma,SOBHA,whitefield,2BHK,2266,2.61 Cr,2,Pending,Loan,Agent_C,46,Female,Ready
+TXN_1810,2023-08-15,Project_Alpha,prestige,Electronic City,3BHK,2309,2.63 Cr,7,Cancelled,Loan,Agent_D,40,Female,Under Construction
+TXN_1811,2022-04-09,Project_Beta,Puravankara,Electronic City,2BHK,3148,1.68 Cr,3,,Self-Funded,Agent_B,39,Female,Ready
+TXN_1812,2023-02-20,Project_Alpha,brigade,Whitefield,2BHK,2093,1.69 Cr,2,Booked,Cheque,Agent_D,48,Male,Under Construction
+TXN_1813,2023-10-01,Project_Alpha,Godrej,Whitefield,2BHK,3371,3.42 Cr,,Booked,Loan,Agent_C,51,Female,Under Construction
+TXN_1814,2023-06-24,Project_Beta,Puravankara,whitefield,2BHK,1743,1.18 Cr,10,Booked,Self-Funded,Agent_B,33,Male,Ready
+TXN_1815,2022-12-08,Project_Delta,DLF,North Bangalore,Villa,1858,1.36 Cr,5,Booked,Self-Funded,Agent_C,38,Male,Ready
+TXN_1816,2022-05-30,Project_Alpha,Prestige,Electronic City,2BHK,1794,2.13 Cr,9,Cancelled,Self-Funded,Agent_C,53,Female,Ready
+TXN_1817,2022-09-23,Project_Beta,SOBHA,sarjapur,3BHK,1567,1.32 Cr,7,Booked,Loan,Agent_A,46,Male,Ready
+TXN_1818,2022-07-31,Project_Gamma,Prestige,HSR Layout,Villa,2349,2.07 Cr,5,Booked,Loan,Agent_B,25,Male,Ready
+TXN_1819,2022-11-23,Project_Alpha,Puravankara,Whitefield,2BHK,2382,1.7 Cr,5,Cancelled,Loan,Agent_C,55,Female,Under Construction
+TXN_1820,2023-04-14,Project_Alpha,prestige,Electronic City,Villa,3445,2.6 Cr,10,Pending,Loan,Agent_A,31,Female,Ready
+TXN_1821,2023-02-11,Project_Alpha,prestige,North Bangalore,3BHK,1569,1.32 Cr,9,Cancelled,Loan,Agent_A,25,Male,Ready
+TXN_1822,2023-09-11,Project_Alpha,brigade,North Bangalore,2BHK,1509,1.24 Cr,6,Pending,Self-Funded,Agent_B,32,Male,Under Construction
+TXN_1823,2022-06-25,Project_Alpha,Puravankara,Whitefield,4BHK,2776,2.14 Cr,8,,Cheque,Agent_C,41,Female,Under Construction
+TXN_1824,2023-09-06,Project_Alpha,DLF,sarjapur,2BHK,2836,2.01 Cr,8,,Cheque,Agent_D,59,Female,Ready
+TXN_1825,2022-10-07,Project_Delta,brigade,North Bangalore,Villa,2437,1.3 Cr,9,Pending,Cheque,Agent_B,33,Female,Ready
+TXN_1826,2023-04-19,Project_Alpha,Godrej,HSR Layout,3BHK,2621,2.84 Cr,5,,Cheque,Agent_B,57,Male,Ready
+TXN_1827,2023-06-09,Project_Alpha,Sobha,Electronic City,3BHK,1797,1.57 Cr,7,,Self-Funded,Agent_B,60,Female,Ready
+TXN_1828,2022-07-31,Project_Delta,brigade,HSR Layout,4BHK,1275,1.23 Cr,5,Booked,Loan,Agent_D,38,Female,Ready
+TXN_1829,2023-05-31,Project_Delta,Godrej,HSR Layout,Villa,2866,3.32 Cr,,Booked,Loan,Agent_A,47,Male,Under Construction
+TXN_1830,2023-06-18,Project_Delta,prestige,Sarjapur,2BHK,3006,3.55 Cr,5,Pending,Loan,Agent_D,25,Female,Ready
+TXN_1831,2023-09-14,Project_Alpha,prestige,Electronic City,4BHK,1364,1.13 Cr,2,,Cheque,Agent_A,45,Female,Ready
+TXN_1832,2023-07-02,Project_Beta,Godrej,North Bangalore,3BHK,3233,3.37 Cr,7,Pending,Cheque,Agent_C,40,Female,Under Construction
+TXN_1833,2022-05-16,Project_Gamma,Brigade,HSR Layout,2BHK,1197,0.65 Cr,10,,Cheque,Agent_B,35,Male,Under Construction
+TXN_1834,2022-01-26,Project_Gamma,DLF,sarjapur,4BHK,1904,2.06 Cr,7,Booked,Self-Funded,Agent_C,54,Male,Ready
+TXN_1835,2022-03-01,Project_Alpha,Prestige,whitefield,4BHK,1541,1.8 Cr,6,Cancelled,Cheque,Agent_C,39,Female,Under Construction
+TXN_1836,2022-09-15,Project_Beta,Godrej,sarjapur,3BHK,991,0.55 Cr,9,Pending,Self-Funded,Agent_D,34,Male,Ready
+TXN_1837,2023-03-03,Project_Gamma,Sobha,sarjapur,Villa,1880,1.0 Cr,3,Pending,Cheque,Agent_B,40,Male,Ready
+TXN_1838,2023-04-14,Project_Gamma,SOBHA,sarjapur,3BHK,2634,2.31 Cr,7,,Self-Funded,Agent_B,55,Female,Ready
+TXN_1839,2023-08-30,Project_Gamma,DLF,whitefield,2BHK,1846,1.55 Cr,9,,Cheque,Agent_D,59,Male,Under Construction
+TXN_1840,2023-06-06,Project_Gamma,Prestige,North Bangalore,Villa,2702,1.67 Cr,4,Booked,Self-Funded,Agent_A,59,Male,Under Construction
+TXN_1841,2022-04-28,Project_Gamma,Puravankara,Sarjapur,2BHK,1754,1.08 Cr,7,Pending,Self-Funded,Agent_B,47,Female,Ready
+TXN_1842,2022-06-18,Project_Alpha,Sobha,Sarjapur,4BHK,1125,0.61 Cr,1,Pending,Cheque,Agent_A,60,Male,Ready
+TXN_1843,2023-02-03,Project_Beta,DLF,sarjapur,4BHK,2233,1.3 Cr,2,Cancelled,Loan,Agent_D,27,Male,Under Construction
+TXN_1844,2023-09-08,Project_Beta,Brigade,whitefield,Villa,1203,0.73 Cr,5,Cancelled,Cheque,Agent_C,52,Female,Under Construction
+TXN_1845,2023-01-07,Project_Delta,brigade,Sarjapur,3BHK,1949,1.58 Cr,1,Pending,Self-Funded,Agent_A,29,Female,Ready
+TXN_1846,2023-11-19,Project_Gamma,Brigade,whitefield,2BHK,2141,2.05 Cr,10,Cancelled,Cheque,Agent_D,44,Female,Under Construction
+TXN_1847,2023-08-14,Project_Delta,DLF,Electronic City,3BHK,1189,1.38 Cr,1,Booked,Cheque,Agent_C,36,Male,Ready
+TXN_1848,2022-09-01,Project_Delta,Godrej,sarjapur,2BHK,1154,0.82 Cr,8,Cancelled,Self-Funded,Agent_A,37,Male,Under Construction
+TXN_1849,2022-11-11,Project_Beta,DLF,HSR Layout,Villa,1021,0.65 Cr,3,Booked,Cheque,Agent_C,31,Female,Under Construction
+TXN_1850,2022-02-03,Project_Alpha,DLF,Whitefield,2BHK,2101,1.56 Cr,4,Pending,Loan,Agent_A,54,Female,Under Construction
+TXN_1851,2022-09-19,Project_Alpha,SOBHA,HSR Layout,4BHK,1193,0.9 Cr,4,,Self-Funded,Agent_C,45,Female,Under Construction
+TXN_1852,2022-05-01,Project_Gamma,brigade,Sarjapur,3BHK,3252,2.98 Cr,,Pending,Cheque,Agent_A,58,Female,Ready
+TXN_1853,2023-05-12,Project_Beta,prestige,Sarjapur,Villa,3079,3.0 Cr,,Booked,Self-Funded,Agent_B,30,Male,Under Construction
+TXN_1854,2022-10-23,Project_Gamma,Godrej,Electronic City,4BHK,1410,1.23 Cr,1,Booked,Loan,Agent_A,46,Female,Under Construction
+TXN_1855,2022-11-22,Project_Delta,DLF,HSR Layout,Villa,1028,1.09 Cr,8,,Loan,Agent_C,50,Female,Ready
+TXN_1856,2023-08-10,Project_Gamma,brigade,HSR Layout,3BHK,2691,2.22 Cr,1,,Self-Funded,Agent_A,30,Male,Ready
+TXN_1857,2022-12-23,Project_Beta,brigade,sarjapur,4BHK,2291,1.65 Cr,9,,Loan,Agent_A,49,Male,Under Construction
+TXN_1858,2023-08-29,Project_Beta,DLF,whitefield,2BHK,1170,1.02 Cr,2,Pending,Cheque,Agent_D,48,Male,Ready
+TXN_1859,2023-03-12,Project_Beta,SOBHA,whitefield,Villa,3321,2.35 Cr,9,,Cheque,Agent_B,49,Male,Ready
+TXN_1860,2023-02-03,Project_Gamma,prestige,North Bangalore,Villa,1859,1.05 Cr,3,,Cheque,Agent_B,38,Male,Under Construction
+TXN_1861,2023-11-15,Project_Beta,Brigade,Whitefield,3BHK,2561,2.72 Cr,6,,Cheque,Agent_A,59,Female,Ready
+TXN_1862,2023-04-24,Project_Alpha,SOBHA,whitefield,2BHK,1843,1.3 Cr,3,Booked,Cheque,Agent_A,35,Female,Under Construction
+TXN_1863,2022-10-11,Project_Delta,Puravankara,HSR Layout,Villa,2684,1.39 Cr,9,Cancelled,Loan,Agent_A,50,Female,Under Construction
+TXN_1864,2022-02-20,Project_Gamma,DLF,Whitefield,3BHK,2027,1.32 Cr,6,Booked,Self-Funded,Agent_C,46,Female,Ready
+TXN_1865,2023-07-31,Project_Delta,prestige,HSR Layout,3BHK,1049,1.11 Cr,7,Booked,Cheque,Agent_A,51,Female,Under Construction
+TXN_1866,2022-03-23,Project_Alpha,Sobha,Electronic City,4BHK,1100,0.96 Cr,8,Pending,Loan,Agent_B,27,Male,Ready
+TXN_1867,2022-07-27,Project_Delta,DLF,whitefield,3BHK,3100,2.82 Cr,,Cancelled,Self-Funded,Agent_C,59,Male,Ready
+TXN_1868,2022-12-25,Project_Delta,Prestige,Sarjapur,Villa,1839,1.08 Cr,4,Cancelled,Cheque,Agent_C,37,Female,Ready
+TXN_1869,2023-03-18,Project_Delta,brigade,Whitefield,Villa,971,0.53 Cr,9,,Cheque,Agent_A,26,Female,Under Construction
+TXN_1870,2023-09-27,Project_Alpha,prestige,HSR Layout,4BHK,2886,3.44 Cr,2,Cancelled,Loan,Agent_D,38,Male,Under Construction
+TXN_1871,2022-12-09,Project_Beta,Sobha,Whitefield,3BHK,3286,2.88 Cr,4,,Self-Funded,Agent_D,59,Female,Ready
+TXN_1872,2023-06-09,Project_Delta,Brigade,North Bangalore,4BHK,2978,2.34 Cr,8,,Self-Funded,Agent_D,48,Female,Under Construction
+TXN_1873,2022-07-16,Project_Beta,Sobha,Whitefield,Villa,3221,3.19 Cr,2,Pending,Self-Funded,Agent_A,52,Male,Ready
+TXN_1874,2022-12-21,Project_Beta,SOBHA,HSR Layout,3BHK,2298,2.14 Cr,5,,Self-Funded,Agent_A,36,Male,Under Construction
+TXN_1875,2022-11-05,Project_Delta,Puravankara,North Bangalore,Villa,1612,1.86 Cr,8,Pending,Self-Funded,Agent_C,33,Female,Under Construction
+TXN_1876,2023-10-09,Project_Delta,Godrej,Electronic City,3BHK,2073,1.06 Cr,9,,Loan,Agent_A,32,Male,Under Construction
+TXN_1877,2023-06-26,Project_Gamma,Puravankara,sarjapur,4BHK,1060,0.99 Cr,6,Pending,Cheque,Agent_C,44,Female,Under Construction
+TXN_1878,2023-01-29,Project_Delta,Prestige,Electronic City,Villa,2426,1.5 Cr,9,Cancelled,Self-Funded,Agent_A,33,Female,Under Construction
+TXN_1879,2023-08-04,Project_Gamma,SOBHA,North Bangalore,3BHK,2920,2.31 Cr,,,Self-Funded,Agent_C,35,Female,Ready
+TXN_1880,2023-06-04,Project_Gamma,prestige,HSR Layout,2BHK,2899,1.87 Cr,8,Cancelled,Cheque,Agent_A,43,Male,Ready
+TXN_1881,2022-11-23,Project_Gamma,Sobha,North Bangalore,4BHK,1697,1.81 Cr,6,Pending,Self-Funded,Agent_A,47,Female,Ready
+TXN_1882,2023-08-13,Project_Beta,SOBHA,whitefield,4BHK,3062,2.83 Cr,2,Booked,Loan,Agent_A,58,Female,Under Construction
+TXN_1883,2023-11-25,Project_Alpha,SOBHA,HSR Layout,3BHK,1785,1.47 Cr,8,Cancelled,Loan,Agent_A,25,Male,Under Construction
+TXN_1884,2022-11-03,Project_Alpha,Godrej,whitefield,4BHK,1647,1.05 Cr,10,,Self-Funded,Agent_C,44,Female,Under Construction
+TXN_1885,2022-09-30,Project_Beta,DLF,HSR Layout,2BHK,2237,1.36 Cr,10,Pending,Loan,Agent_B,31,Female,Under Construction
+TXN_1886,2022-04-30,Project_Delta,Prestige,Sarjapur,4BHK,998,0.81 Cr,6,Pending,Cheque,Agent_D,54,Male,Ready
+TXN_1887,2023-08-13,Project_Delta,prestige,HSR Layout,Villa,2818,3.26 Cr,1,,Loan,Agent_C,60,Female,Ready
+TXN_1888,2022-07-03,Project_Beta,prestige,whitefield,Villa,2757,2.4 Cr,9,Booked,Loan,Agent_C,40,Male,Under Construction
+TXN_1889,2022-10-11,Project_Gamma,prestige,sarjapur,3BHK,3252,2.5 Cr,6,Cancelled,Self-Funded,Agent_C,60,Male,Ready
+TXN_1890,2022-12-10,Project_Gamma,Brigade,sarjapur,Villa,2975,3.13 Cr,8,Cancelled,Cheque,Agent_B,26,Female,Under Construction
+TXN_1891,2022-09-19,Project_Beta,Brigade,sarjapur,4BHK,2421,1.48 Cr,1,Pending,Loan,Agent_B,38,Male,Under Construction
+TXN_1892,2022-06-13,Project_Gamma,prestige,whitefield,3BHK,1807,1.52 Cr,4,Pending,Cheque,Agent_D,27,Male,Ready
+TXN_1893,2022-08-22,Project_Delta,Brigade,HSR Layout,3BHK,3190,2.43 Cr,2,,Self-Funded,Agent_B,58,Female,Under Construction
+TXN_1894,2022-02-05,Project_Gamma,prestige,North Bangalore,2BHK,1535,1.74 Cr,2,Booked,Loan,Agent_D,53,Female,Ready
+TXN_1895,2023-07-29,Project_Alpha,Sobha,HSR Layout,4BHK,1487,1.24 Cr,9,Cancelled,Loan,Agent_B,58,Male,Under Construction
+TXN_1896,2023-02-20,Project_Delta,Brigade,Whitefield,4BHK,2065,2.33 Cr,10,Booked,Self-Funded,Agent_B,26,Female,Under Construction
+TXN_1897,2022-08-18,Project_Gamma,DLF,Electronic City,Villa,1974,2.35 Cr,9,Booked,Loan,Agent_B,37,Female,Under Construction
+TXN_1898,2022-11-09,Project_Alpha,SOBHA,HSR Layout,2BHK,1758,1.45 Cr,3,,Cheque,Agent_C,57,Male,Under Construction
+TXN_1899,2023-08-09,Project_Gamma,Prestige,North Bangalore,2BHK,2991,1.82 Cr,3,Pending,Loan,Agent_B,32,Male,Ready
+TXN_1900,2022-05-25,Project_Delta,SOBHA,Electronic City,3BHK,2184,1.77 Cr,1,Pending,Cheque,Agent_B,53,Male,Ready
+TXN_1901,2022-12-12,Project_Delta,Brigade,sarjapur,2BHK,2176,1.85 Cr,8,Booked,Loan,Agent_D,51,Male,Under Construction
+TXN_1902,2023-07-25,Project_Delta,Godrej,Electronic City,2BHK,2834,2.41 Cr,2,Cancelled,Self-Funded,Agent_C,57,Male,Ready
+TXN_1903,2022-07-16,Project_Beta,brigade,whitefield,2BHK,2217,1.69 Cr,9,Pending,Loan,Agent_C,30,Male,Under Construction
+TXN_1904,2023-08-05,Project_Beta,Brigade,Whitefield,Villa,1471,1.3 Cr,8,Pending,Cheque,Agent_A,43,Female,Under Construction
+TXN_1905,2022-04-02,Project_Gamma,Puravankara,North Bangalore,4BHK,2062,2.29 Cr,3,,Self-Funded,Agent_C,49,Male,Ready
+TXN_1906,2022-12-13,Project_Alpha,Prestige,sarjapur,3BHK,1322,1.3 Cr,,,Self-Funded,Agent_C,35,Female,Under Construction
+TXN_1907,2022-12-12,Project_Beta,Godrej,North Bangalore,Villa,1416,1.53 Cr,6,Pending,Cheque,Agent_D,33,Female,Ready
+TXN_1908,2023-09-03,Project_Beta,prestige,HSR Layout,3BHK,1972,1.18 Cr,7,Cancelled,Loan,Agent_C,57,Female,Under Construction
+TXN_1909,2022-04-30,Project_Beta,SOBHA,Electronic City,2BHK,1079,1.13 Cr,2,Booked,Self-Funded,Agent_D,48,Male,Ready
+TXN_1910,2022-02-01,Project_Gamma,Sobha,HSR Layout,4BHK,1212,0.81 Cr,1,Pending,Cheque,Agent_C,34,Female,Ready
+TXN_1911,2022-11-11,Project_Beta,brigade,Whitefield,4BHK,980,1.14 Cr,,Pending,Cheque,Agent_D,58,Male,Ready
+TXN_1912,2023-07-19,Project_Alpha,DLF,whitefield,3BHK,2794,2.38 Cr,7,,Self-Funded,Agent_C,25,Female,Under Construction
+TXN_1913,2023-05-02,Project_Beta,Brigade,Electronic City,3BHK,2043,1.71 Cr,4,,Cheque,Agent_A,55,Female,Ready
+TXN_1914,2022-07-04,Project_Alpha,Prestige,Sarjapur,3BHK,1805,1.84 Cr,9,,Cheque,Agent_B,37,Male,Ready
+TXN_1915,2022-05-06,Project_Alpha,Puravankara,HSR Layout,Villa,1089,0.99 Cr,,Booked,Loan,Agent_B,46,Female,Ready
+TXN_1916,2023-11-28,Project_Delta,Brigade,Whitefield,Villa,2824,2.13 Cr,4,Booked,Self-Funded,Agent_D,42,Female,Under Construction
+TXN_1917,2023-08-03,Project_Beta,prestige,North Bangalore,4BHK,3354,2.88 Cr,,Cancelled,Loan,Agent_B,26,Female,Ready
+TXN_1918,2022-07-27,Project_Gamma,Puravankara,North Bangalore,Villa,3026,2.05 Cr,8,Pending,Cheque,Agent_A,33,Male,Ready
+TXN_1919,2023-08-29,Project_Delta,DLF,North Bangalore,3BHK,3340,2.97 Cr,2,Cancelled,Loan,Agent_D,28,Male,Under Construction
+TXN_1920,2023-09-30,Project_Delta,brigade,Sarjapur,Villa,2278,1.68 Cr,5,Booked,Loan,Agent_B,34,Male,Ready
+TXN_1921,2023-01-09,Project_Beta,SOBHA,North Bangalore,Villa,1668,0.99 Cr,6,Pending,Self-Funded,Agent_C,42,Male,Ready
+TXN_1922,2022-02-09,Project_Delta,DLF,North Bangalore,2BHK,3489,2.33 Cr,10,Booked,Cheque,Agent_B,38,Male,Under Construction
+TXN_1923,2023-04-25,Project_Gamma,DLF,whitefield,3BHK,2150,1.68 Cr,3,Pending,Self-Funded,Agent_C,38,Female,Ready
+TXN_1924,2022-01-24,Project_Beta,prestige,HSR Layout,Villa,2772,2.98 Cr,4,Booked,Loan,Agent_D,36,Male,Ready
+TXN_1925,2023-10-23,Project_Gamma,Prestige,sarjapur,4BHK,1245,1.41 Cr,2,,Loan,Agent_A,41,Female,Under Construction
+TXN_1926,2023-10-30,Project_Beta,Sobha,sarjapur,4BHK,1166,1.35 Cr,8,,Cheque,Agent_C,48,Male,Under Construction
+TXN_1927,2023-03-14,Project_Beta,Godrej,North Bangalore,4BHK,1411,1.48 Cr,3,,Loan,Agent_A,42,Female,Ready
+TXN_1928,2022-03-07,Project_Alpha,DLF,North Bangalore,2BHK,1307,0.74 Cr,5,,Cheque,Agent_A,41,Male,Under Construction
+TXN_1929,2023-03-15,Project_Gamma,Prestige,Electronic City,Villa,1854,1.57 Cr,6,,Self-Funded,Agent_A,52,Male,Under Construction
+TXN_1930,2022-06-25,Project_Gamma,prestige,Sarjapur,2BHK,2458,1.25 Cr,6,Booked,Loan,Agent_D,40,Male,Ready
+TXN_1931,2022-04-03,Project_Gamma,brigade,sarjapur,Villa,1865,1.09 Cr,4,Booked,Self-Funded,Agent_B,55,Male,Ready
+TXN_1932,2023-09-26,Project_Delta,Prestige,Whitefield,Villa,3288,3.64 Cr,10,Pending,Cheque,Agent_A,34,Male,Under Construction
+TXN_1933,2023-01-04,Project_Delta,Sobha,Sarjapur,4BHK,2765,1.74 Cr,2,,Cheque,Agent_C,57,Male,Ready
+TXN_1934,2023-02-24,Project_Beta,DLF,sarjapur,2BHK,3353,2.21 Cr,7,Pending,Loan,Agent_A,26,Female,Under Construction
+TXN_1935,2023-06-28,Project_Alpha,prestige,Electronic City,2BHK,1848,1.34 Cr,3,,Self-Funded,Agent_C,32,Male,Ready
+TXN_1936,2022-08-14,Project_Delta,prestige,Whitefield,2BHK,2068,1.62 Cr,7,Cancelled,Self-Funded,Agent_B,60,Male,Under Construction
+TXN_1937,2022-12-29,Project_Beta,Sobha,Sarjapur,4BHK,2805,2.94 Cr,7,Pending,Self-Funded,Agent_D,26,Female,Under Construction
+TXN_1938,2022-02-21,Project_Delta,Sobha,sarjapur,4BHK,3126,2.01 Cr,6,Cancelled,Loan,Agent_A,40,Male,Ready
+TXN_1939,2023-03-04,Project_Beta,prestige,North Bangalore,4BHK,1922,2.09 Cr,4,Pending,Loan,Agent_D,47,Male,Under Construction
+TXN_1940,2023-01-22,Project_Alpha,Brigade,Electronic City,3BHK,1015,0.95 Cr,5,,Self-Funded,Agent_B,57,Female,Ready
+TXN_1941,2023-01-13,Project_Alpha,Brigade,HSR Layout,3BHK,3208,2.9 Cr,6,Booked,Loan,Agent_B,54,Male,Ready
+TXN_1942,2022-07-25,Project_Beta,Sobha,HSR Layout,3BHK,2394,2.0 Cr,4,Cancelled,Self-Funded,Agent_A,36,Female,Under Construction
+TXN_1943,2022-12-14,Project_Delta,Puravankara,sarjapur,4BHK,990,0.63 Cr,7,Pending,Loan,Agent_D,38,Male,Under Construction
+TXN_1944,2023-02-21,Project_Alpha,brigade,North Bangalore,2BHK,1163,1.1 Cr,7,Cancelled,Loan,Agent_A,55,Male,Ready
+TXN_1945,2022-12-27,Project_Delta,Prestige,whitefield,3BHK,1967,1.34 Cr,8,Booked,Self-Funded,Agent_B,53,Female,Ready
+TXN_1946,2023-10-04,Project_Delta,brigade,sarjapur,Villa,1641,1.5 Cr,4,Pending,Loan,Agent_B,57,Male,Ready
+TXN_1947,2023-02-15,Project_Delta,prestige,HSR Layout,2BHK,2133,1.41 Cr,9,,Cheque,Agent_B,42,Female,Under Construction
+TXN_1948,2022-12-05,Project_Beta,prestige,whitefield,2BHK,3232,3.18 Cr,3,Cancelled,Self-Funded,Agent_D,37,Female,Under Construction
+TXN_1949,2022-07-14,Project_Delta,brigade,North Bangalore,Villa,2449,2.84 Cr,6,Pending,Self-Funded,Agent_C,54,Female,Ready
+TXN_1950,2023-11-03,Project_Gamma,Sobha,HSR Layout,4BHK,2119,1.44 Cr,8,Booked,Self-Funded,Agent_D,48,Female,Ready
+TXN_1951,2023-10-13,Project_Delta,brigade,Sarjapur,3BHK,2574,2.14 Cr,4,Booked,Self-Funded,Agent_D,56,Male,Under Construction
+TXN_1952,2022-03-28,Project_Gamma,brigade,Sarjapur,2BHK,1749,1.97 Cr,9,Booked,Self-Funded,Agent_A,39,Male,Under Construction
+TXN_1953,2022-08-06,Project_Gamma,brigade,HSR Layout,2BHK,1263,1.28 Cr,4,,Loan,Agent_A,54,Female,Under Construction
+TXN_1954,2023-07-06,Project_Beta,Sobha,HSR Layout,Villa,2251,1.19 Cr,5,,Cheque,Agent_D,49,Female,Ready
+TXN_1955,2023-06-10,Project_Delta,prestige,Whitefield,3BHK,1981,2.11 Cr,5,,Self-Funded,Agent_B,30,Male,Ready
+TXN_1956,2022-02-14,Project_Alpha,Puravankara,Electronic City,4BHK,3401,2.0 Cr,7,Pending,Loan,Agent_A,56,Male,Under Construction
+TXN_1957,2022-11-13,Project_Delta,Godrej,whitefield,3BHK,2896,2.15 Cr,8,Booked,Loan,Agent_D,59,Male,Under Construction
+TXN_1958,2023-06-09,Project_Alpha,Sobha,Whitefield,Villa,3036,1.87 Cr,3,Pending,Self-Funded,Agent_B,45,Female,Under Construction
+TXN_1959,2022-04-12,Project_Alpha,brigade,whitefield,Villa,1607,0.87 Cr,5,Pending,Loan,Agent_A,42,Male,Ready
+TXN_1960,2023-08-01,Project_Gamma,brigade,Electronic City,4BHK,1368,1.23 Cr,9,Booked,Cheque,Agent_D,27,Female,Under Construction
+TXN_1961,2022-07-08,Project_Delta,SOBHA,Whitefield,4BHK,2457,1.78 Cr,6,,Cheque,Agent_C,31,Male,Ready
+TXN_1962,2023-08-19,Project_Delta,Godrej,Sarjapur,2BHK,1182,0.85 Cr,4,Booked,Self-Funded,Agent_C,52,Female,Ready
+TXN_1963,2023-02-24,Project_Delta,SOBHA,Electronic City,Villa,2332,1.29 Cr,10,Booked,Loan,Agent_C,46,Female,Ready
+TXN_1964,2022-01-23,Project_Alpha,Sobha,sarjapur,Villa,990,1.03 Cr,6,Booked,Self-Funded,Agent_A,59,Female,Ready
+TXN_1965,2022-09-29,Project_Delta,Prestige,sarjapur,2BHK,1608,1.58 Cr,2,,Loan,Agent_A,37,Female,Under Construction
+TXN_1966,2022-08-29,Project_Delta,brigade,North Bangalore,2BHK,1247,1.29 Cr,8,Pending,Loan,Agent_A,27,Female,Ready
+TXN_1967,2022-12-13,Project_Alpha,Sobha,Sarjapur,Villa,3451,2.68 Cr,6,Pending,Cheque,Agent_C,32,Female,Ready
+TXN_1968,2023-06-08,Project_Alpha,Brigade,sarjapur,4BHK,2144,2.16 Cr,,Pending,Loan,Agent_D,30,Female,Ready
+TXN_1969,2023-09-22,Project_Alpha,Sobha,whitefield,Villa,2912,2.34 Cr,10,Pending,Loan,Agent_D,51,Female,Under Construction
+TXN_1970,2022-11-06,Project_Alpha,Godrej,Whitefield,4BHK,2833,2.45 Cr,2,Booked,Loan,Agent_C,59,Female,Under Construction
+TXN_1971,2022-07-09,Project_Beta,Sobha,whitefield,2BHK,2097,1.98 Cr,10,Booked,Self-Funded,Agent_A,29,Male,Ready
+TXN_1972,2023-01-05,Project_Delta,prestige,Electronic City,2BHK,2338,1.64 Cr,6,Pending,Self-Funded,Agent_D,37,Female,Under Construction
+TXN_1973,2022-06-29,Project_Alpha,DLF,whitefield,3BHK,1735,2.08 Cr,7,Booked,Self-Funded,Agent_D,38,Female,Under Construction
+TXN_1974,2023-08-12,Project_Alpha,Prestige,whitefield,Villa,2802,1.57 Cr,5,Booked,Loan,Agent_A,28,Male,Ready
+TXN_1975,2023-08-06,Project_Alpha,DLF,Sarjapur,Villa,1696,1.94 Cr,8,Booked,Loan,Agent_C,53,Female,Under Construction
+TXN_1976,2023-08-06,Project_Gamma,prestige,whitefield,2BHK,3288,1.76 Cr,8,,Cheque,Agent_A,54,Male,Under Construction
+TXN_1977,2023-08-24,Project_Gamma,Sobha,Sarjapur,3BHK,2746,3.29 Cr,2,Booked,Cheque,Agent_D,54,Female,Under Construction
+TXN_1978,2022-03-03,Project_Delta,Puravankara,Electronic City,2BHK,1245,1.08 Cr,7,Booked,Self-Funded,Agent_D,45,Male,Ready
+TXN_1979,2022-11-06,Project_Delta,Brigade,North Bangalore,3BHK,1880,1.61 Cr,4,Booked,Cheque,Agent_B,32,Female,Ready
+TXN_1980,2022-06-24,Project_Beta,SOBHA,sarjapur,Villa,1822,1.12 Cr,10,Cancelled,Loan,Agent_A,59,Male,Ready
+TXN_1981,2023-01-28,Project_Alpha,Sobha,North Bangalore,4BHK,2628,2.42 Cr,2,Booked,Cheque,Agent_D,42,Female,Ready
+TXN_1982,2023-06-08,Project_Alpha,Puravankara,North Bangalore,Villa,3108,2.1 Cr,8,Booked,Cheque,Agent_D,46,Female,Ready
+TXN_1983,2022-06-29,Project_Gamma,SOBHA,sarjapur,2BHK,3460,2.89 Cr,8,,Self-Funded,Agent_C,27,Female,Under Construction
+TXN_1984,2022-08-08,Project_Beta,Brigade,Whitefield,4BHK,2530,2.67 Cr,2,,Cheque,Agent_C,49,Male,Under Construction
+TXN_1985,2023-07-13,Project_Beta,brigade,North Bangalore,Villa,1506,1.29 Cr,7,Pending,Self-Funded,Agent_D,51,Male,Under Construction
+TXN_1986,2022-01-24,Project_Gamma,prestige,Whitefield,3BHK,3406,3.59 Cr,4,Booked,Loan,Agent_A,33,Female,Under Construction
+TXN_1987,2023-01-12,Project_Gamma,DLF,Sarjapur,Villa,1082,0.71 Cr,5,Cancelled,Loan,Agent_C,33,Female,Ready
+TXN_1988,2023-11-20,Project_Alpha,Godrej,Whitefield,4BHK,1594,0.91 Cr,8,,Cheque,Agent_C,57,Female,Ready
+TXN_1989,2023-07-26,Project_Alpha,Prestige,Sarjapur,Villa,2795,3.24 Cr,1,Cancelled,Cheque,Agent_A,33,Female,Under Construction
+TXN_1990,2022-06-11,Project_Beta,SOBHA,sarjapur,2BHK,2556,1.28 Cr,10,Pending,Loan,Agent_A,60,Male,Under Construction
+TXN_1991,2023-07-12,Project_Beta,Sobha,North Bangalore,4BHK,2320,2.18 Cr,7,Pending,Self-Funded,Agent_D,41,Female,Under Construction
+TXN_1992,2022-03-05,Project_Alpha,Sobha,Whitefield,4BHK,2949,2.07 Cr,9,Pending,Self-Funded,Agent_B,26,Female,Ready
+TXN_1993,2022-10-07,Project_Alpha,Godrej,Sarjapur,2BHK,1025,0.76 Cr,7,Pending,Self-Funded,Agent_D,40,Male,Ready
+TXN_1994,2022-07-08,Project_Gamma,prestige,Whitefield,2BHK,2269,1.39 Cr,6,,Cheque,Agent_A,52,Male,Ready
+TXN_1995,2023-01-28,Project_Beta,Sobha,whitefield,4BHK,3119,2.44 Cr,6,Cancelled,Self-Funded,Agent_B,32,Female,Ready
+TXN_1996,2022-04-27,Project_Delta,Prestige,Whitefield,Villa,2249,1.87 Cr,1,,Self-Funded,Agent_A,31,Female,Ready
+TXN_1997,2022-03-15,Project_Delta,Prestige,Sarjapur,Villa,945,0.94 Cr,9,,Self-Funded,Agent_B,33,Female,Under Construction
+TXN_1998,2023-04-17,Project_Gamma,Godrej,Whitefield,4BHK,1684,1.7 Cr,6,Pending,Loan,Agent_D,57,Male,Ready
+TXN_1999,2022-08-20,Project_Delta,SOBHA,HSR Layout,Villa,1366,1.06 Cr,4,Pending,Self-Funded,Agent_B,38,Female,Under Construction
+TXN_2000,2022-01-28,Project_Gamma,brigade,sarjapur,4BHK,2994,2.16 Cr,9,Pending,Loan,Agent_A,32,Male,Ready
+TXN_2001,2023-01-21,Project_Alpha,SOBHA,North Bangalore,4BHK,2086,2.38 Cr,8,Booked,Loan,Agent_B,35,Female,Under Construction
+TXN_2002,2022-12-13,Project_Beta,DLF,whitefield,4BHK,2085,1.17 Cr,6,Pending,Loan,Agent_C,43,Male,Ready
+TXN_2003,2022-09-09,Project_Alpha,brigade,sarjapur,4BHK,1362,0.71 Cr,7,Pending,Self-Funded,Agent_C,59,Female,Under Construction
+TXN_2004,2023-05-27,Project_Delta,prestige,sarjapur,3BHK,1680,1.3 Cr,4,,Cheque,Agent_C,37,Female,Ready
+TXN_2005,2022-07-19,Project_Beta,SOBHA,Electronic City,2BHK,2921,3.31 Cr,3,Pending,Loan,Agent_D,53,Male,Ready
+TXN_2006,2023-11-07,Project_Alpha,Puravankara,HSR Layout,4BHK,3463,3.9 Cr,8,Cancelled,Loan,Agent_A,29,Male,Under Construction
+TXN_2007,2023-07-29,Project_Delta,SOBHA,Electronic City,Villa,1895,1.8 Cr,3,Cancelled,Self-Funded,Agent_B,44,Male,Ready
+TXN_2008,2022-11-22,Project_Delta,SOBHA,Sarjapur,3BHK,2164,1.19 Cr,2,Pending,Loan,Agent_D,48,Male,Ready
+TXN_2009,2023-08-23,Project_Delta,DLF,Whitefield,2BHK,2694,3.02 Cr,10,Booked,Cheque,Agent_B,42,Male,Ready
+TXN_2010,2022-08-20,Project_Beta,Brigade,North Bangalore,4BHK,2854,2.67 Cr,1,Pending,Loan,Agent_D,26,Male,Under Construction
+TXN_2011,2022-12-06,Project_Delta,DLF,Electronic City,Villa,900,0.53 Cr,3,,Cheque,Agent_C,32,Male,Ready
+TXN_2012,2022-11-20,Project_Alpha,Puravankara,HSR Layout,3BHK,3177,2.93 Cr,10,Booked,Cheque,Agent_B,58,Male,Under Construction
+TXN_2013,2022-09-21,Project_Beta,Godrej,whitefield,3BHK,1326,0.88 Cr,6,Cancelled,Loan,Agent_C,46,Male,Under Construction
+TXN_2014,2022-07-15,Project_Alpha,Puravankara,Electronic City,4BHK,1427,1.16 Cr,,Pending,Cheque,Agent_A,41,Female,Ready
+TXN_2015,2023-09-11,Project_Alpha,SOBHA,North Bangalore,4BHK,3315,3.26 Cr,10,Cancelled,Loan,Agent_D,47,Male,Ready
+TXN_2016,2023-04-03,Project_Alpha,Puravankara,whitefield,2BHK,1539,1.28 Cr,2,Booked,Loan,Agent_B,55,Male,Ready
+TXN_2017,2023-09-17,Project_Gamma,Sobha,Sarjapur,Villa,3048,1.63 Cr,3,,Loan,Agent_C,27,Female,Under Construction
+TXN_2018,2022-06-19,Project_Delta,SOBHA,HSR Layout,Villa,3180,2.04 Cr,9,,Loan,Agent_D,32,Male,Under Construction
+TXN_2019,2023-02-05,Project_Delta,Prestige,Sarjapur,4BHK,3150,3.65 Cr,3,Booked,Loan,Agent_C,39,Female,Ready
+TXN_2020,2023-05-12,Project_Alpha,Prestige,Whitefield,4BHK,2967,3.46 Cr,7,Pending,Loan,Agent_B,29,Female,Ready
+TXN_2021,2023-03-20,Project_Gamma,SOBHA,North Bangalore,3BHK,1867,1.15 Cr,3,Cancelled,Cheque,Agent_B,56,Male,Under Construction
+TXN_2022,2022-12-06,Project_Gamma,Prestige,sarjapur,3BHK,3275,2.23 Cr,10,,Cheque,Agent_C,54,Male,Ready
+TXN_2023,2022-07-27,Project_Alpha,Sobha,Sarjapur,4BHK,3038,1.9 Cr,7,Cancelled,Self-Funded,Agent_C,51,Female,Ready
+TXN_2024,2022-05-05,Project_Beta,DLF,Whitefield,Villa,2349,1.82 Cr,,Booked,Self-Funded,Agent_A,47,Female,Ready
+TXN_2025,2022-09-26,Project_Delta,SOBHA,Electronic City,Villa,2898,3.14 Cr,7,Pending,Cheque,Agent_D,39,Male,Ready
+TXN_2026,2023-01-01,Project_Alpha,Puravankara,whitefield,Villa,3362,2.94 Cr,3,Pending,Cheque,Agent_D,33,Female,Under Construction
+TXN_2027,2022-01-06,Project_Beta,Brigade,sarjapur,2BHK,2344,1.49 Cr,9,Pending,Self-Funded,Agent_D,43,Male,Ready
+TXN_2028,2023-09-03,Project_Beta,Prestige,whitefield,2BHK,1191,1.23 Cr,6,,Loan,Agent_C,25,Male,Ready
+TXN_2029,2022-06-06,Project_Beta,SOBHA,whitefield,2BHK,1446,0.8 Cr,,Booked,Cheque,Agent_D,38,Male,Under Construction
+TXN_2030,2023-01-31,Project_Delta,Prestige,sarjapur,2BHK,2105,1.4 Cr,,Cancelled,Self-Funded,Agent_B,28,Male,Under Construction
+TXN_2031,2023-05-15,Project_Alpha,SOBHA,Whitefield,Villa,1064,0.81 Cr,,Pending,Self-Funded,Agent_C,56,Male,Under Construction
+TXN_2032,2022-06-14,Project_Gamma,brigade,whitefield,4BHK,2805,2.97 Cr,4,,Loan,Agent_A,33,Female,Ready
+TXN_2033,2023-10-19,Project_Gamma,brigade,Electronic City,4BHK,3080,3.28 Cr,3,Pending,Self-Funded,Agent_B,45,Female,Ready
+TXN_2034,2022-08-17,Project_Alpha,brigade,North Bangalore,2BHK,1040,0.65 Cr,6,Booked,Cheque,Agent_B,57,Female,Ready
+TXN_2035,2022-11-24,Project_Beta,prestige,Sarjapur,3BHK,2497,1.54 Cr,5,Booked,Cheque,Agent_C,40,Male,Ready
+TXN_2036,2022-06-13,Project_Delta,DLF,Electronic City,3BHK,2257,2.57 Cr,10,Booked,Self-Funded,Agent_B,34,Male,Under Construction
+TXN_2037,2023-08-05,Project_Alpha,DLF,HSR Layout,3BHK,2650,2.51 Cr,7,Booked,Loan,Agent_C,41,Male,Ready
+TXN_2038,2022-03-19,Project_Gamma,Prestige,Whitefield,4BHK,1514,1.65 Cr,6,Pending,Loan,Agent_B,40,Female,Ready
+TXN_2039,2023-09-15,Project_Gamma,SOBHA,HSR Layout,2BHK,1620,1.79 Cr,5,Booked,Self-Funded,Agent_C,49,Female,Ready
+TXN_2040,2022-09-05,Project_Gamma,prestige,sarjapur,2BHK,2418,1.52 Cr,3,Booked,Loan,Agent_B,25,Female,Ready
+TXN_2041,2022-06-05,Project_Alpha,brigade,Electronic City,3BHK,2073,2.06 Cr,2,,Self-Funded,Agent_B,42,Male,Ready
+TXN_2042,2023-02-20,Project_Alpha,Prestige,Sarjapur,3BHK,1841,2.18 Cr,7,Booked,Self-Funded,Agent_D,48,Male,Under Construction
+TXN_2043,2023-02-16,Project_Beta,Puravankara,whitefield,3BHK,2400,1.28 Cr,,Booked,Self-Funded,Agent_B,57,Male,Under Construction
+TXN_2044,2022-08-28,Project_Gamma,DLF,Whitefield,3BHK,1657,1.87 Cr,3,Booked,Cheque,Agent_B,42,Female,Ready
+TXN_2045,2022-04-24,Project_Alpha,brigade,Electronic City,4BHK,1861,1.25 Cr,4,,Cheque,Agent_B,37,Male,Under Construction
+TXN_2046,2023-10-14,Project_Gamma,Prestige,North Bangalore,4BHK,3183,2.56 Cr,2,Booked,Cheque,Agent_A,25,Male,Ready
+TXN_2047,2023-09-21,Project_Beta,Prestige,Whitefield,2BHK,3392,4.05 Cr,9,Cancelled,Cheque,Agent_D,54,Female,Under Construction
+TXN_2048,2023-11-30,Project_Gamma,DLF,North Bangalore,4BHK,1610,1.17 Cr,5,Pending,Cheque,Agent_A,51,Female,Ready
+TXN_2049,2023-06-07,Project_Beta,brigade,sarjapur,Villa,912,1.07 Cr,2,,Self-Funded,Agent_D,31,Female,Under Construction
+TXN_2050,2023-01-04,Project_Alpha,Puravankara,Whitefield,2BHK,1353,1.24 Cr,,Booked,Cheque,Agent_A,45,Male,Under Construction
+TXN_2051,2023-10-14,Project_Delta,brigade,whitefield,3BHK,2270,2.32 Cr,7,Pending,Self-Funded,Agent_C,34,Female,Ready
+TXN_2052,2022-06-18,Project_Beta,DLF,HSR Layout,3BHK,3490,2.65 Cr,3,,Self-Funded,Agent_D,32,Female,Under Construction
+TXN_2053,2023-05-06,Project_Alpha,DLF,Whitefield,Villa,3393,2.97 Cr,2,,Self-Funded,Agent_B,56,Male,Ready
+TXN_2054,2022-09-20,Project_Alpha,Godrej,Electronic City,2BHK,1380,0.83 Cr,2,Cancelled,Self-Funded,Agent_A,31,Male,Ready
+TXN_2055,2023-11-30,Project_Gamma,Prestige,Whitefield,2BHK,2836,2.63 Cr,8,Booked,Loan,Agent_D,36,Female,Under Construction
+TXN_2056,2022-05-05,Project_Alpha,DLF,sarjapur,Villa,3245,1.65 Cr,9,Pending,Loan,Agent_B,40,Male,Under Construction
+TXN_2057,2022-08-09,Project_Beta,brigade,Whitefield,Villa,1757,1.76 Cr,8,Pending,Loan,Agent_A,36,Female,Ready
+TXN_2058,2022-11-29,Project_Gamma,Prestige,Sarjapur,4BHK,1804,1.58 Cr,3,Booked,Self-Funded,Agent_C,53,Male,Under Construction
+TXN_2059,2023-03-13,Project_Gamma,DLF,North Bangalore,3BHK,1434,0.79 Cr,10,Booked,Self-Funded,Agent_D,33,Female,Under Construction
+TXN_2060,2023-04-20,Project_Beta,SOBHA,Whitefield,3BHK,1339,1.33 Cr,8,Booked,Loan,Agent_D,45,Male,Ready
+TXN_2061,2022-02-19,Project_Delta,prestige,Electronic City,4BHK,3135,2.99 Cr,7,Cancelled,Loan,Agent_D,48,Female,Ready
+TXN_2062,2023-07-15,Project_Delta,DLF,Whitefield,Villa,2962,2.58 Cr,1,Booked,Loan,Agent_B,57,Female,Under Construction
+TXN_2063,2022-12-29,Project_Delta,Brigade,whitefield,4BHK,2231,2.24 Cr,6,Cancelled,Loan,Agent_C,32,Female,Under Construction
+TXN_2064,2023-11-28,Project_Delta,Prestige,whitefield,2BHK,2485,1.71 Cr,9,,Self-Funded,Agent_B,47,Male,Ready
+TXN_2065,2022-05-07,Project_Delta,DLF,whitefield,3BHK,2337,1.81 Cr,3,Booked,Self-Funded,Agent_A,32,Female,Under Construction
+TXN_2066,2023-02-21,Project_Alpha,Brigade,Whitefield,Villa,1675,1.44 Cr,3,Pending,Loan,Agent_D,49,Female,Under Construction
+TXN_2067,2022-01-27,Project_Delta,Prestige,whitefield,Villa,3217,3.33 Cr,8,Cancelled,Loan,Agent_D,35,Female,Ready
+TXN_2068,2023-07-24,Project_Beta,SOBHA,sarjapur,4BHK,2924,2.39 Cr,8,,Loan,Agent_A,56,Female,Ready
+TXN_2069,2023-10-04,Project_Alpha,Sobha,HSR Layout,2BHK,1511,1.55 Cr,3,Pending,Self-Funded,Agent_C,56,Male,Under Construction
+TXN_2070,2022-05-11,Project_Alpha,Prestige,North Bangalore,2BHK,1041,1.08 Cr,5,Booked,Cheque,Agent_B,37,Male,Ready
+TXN_2071,2023-11-10,Project_Delta,Puravankara,Whitefield,Villa,1089,0.62 Cr,5,Booked,Cheque,Agent_A,33,Female,Ready
+TXN_2072,2022-07-31,Project_Beta,DLF,Electronic City,Villa,1050,1.17 Cr,8,,Self-Funded,Agent_B,36,Female,Ready
+TXN_2073,2023-09-28,Project_Alpha,SOBHA,Sarjapur,4BHK,1855,1.37 Cr,2,Booked,Cheque,Agent_C,29,Female,Ready
+TXN_2074,2023-02-16,Project_Gamma,brigade,Whitefield,2BHK,1421,1.52 Cr,7,,Self-Funded,Agent_C,35,Female,Under Construction
+TXN_2075,2022-07-25,Project_Beta,Sobha,sarjapur,2BHK,2187,1.75 Cr,9,,Cheque,Agent_A,29,Male,Ready
+TXN_2076,2023-05-12,Project_Delta,Sobha,whitefield,4BHK,1276,1.52 Cr,,Cancelled,Self-Funded,Agent_D,48,Female,Ready
+TXN_2077,2022-11-11,Project_Delta,Puravankara,HSR Layout,3BHK,1486,0.94 Cr,7,Cancelled,Self-Funded,Agent_B,39,Male,Under Construction
+TXN_2078,2023-01-15,Project_Gamma,brigade,sarjapur,4BHK,3359,3.82 Cr,3,Pending,Self-Funded,Agent_B,29,Female,Ready
+TXN_2079,2023-02-15,Project_Delta,Prestige,Electronic City,2BHK,2819,2.94 Cr,6,Cancelled,Cheque,Agent_C,29,Male,Under Construction
+TXN_2080,2022-05-08,Project_Alpha,Prestige,Sarjapur,Villa,2241,2.61 Cr,6,,Self-Funded,Agent_B,27,Female,Ready
+TXN_2081,2023-07-17,Project_Gamma,Brigade,Sarjapur,Villa,2129,1.79 Cr,7,Cancelled,Self-Funded,Agent_C,33,Male,Under Construction
+TXN_2082,2023-10-22,Project_Delta,Prestige,whitefield,3BHK,1244,1.41 Cr,6,Cancelled,Cheque,Agent_D,34,Male,Under Construction
+TXN_2083,2022-01-30,Project_Gamma,Puravankara,Electronic City,4BHK,3394,4.05 Cr,10,Pending,Cheque,Agent_D,31,Female,Ready
+TXN_2084,2022-06-28,Project_Gamma,prestige,Electronic City,Villa,3416,2.61 Cr,8,Booked,Loan,Agent_C,46,Female,Ready
+TXN_2085,2022-10-05,Project_Beta,Brigade,whitefield,3BHK,3211,3.24 Cr,9,Pending,Cheque,Agent_B,37,Female,Ready
+TXN_2086,2023-03-08,Project_Delta,Prestige,Whitefield,3BHK,1009,1.18 Cr,8,,Self-Funded,Agent_B,48,Female,Under Construction
+TXN_2087,2023-10-22,Project_Delta,Sobha,sarjapur,3BHK,2276,2.09 Cr,,,Cheque,Agent_A,57,Female,Under Construction
+TXN_2088,2023-09-22,Project_Beta,Puravankara,HSR Layout,4BHK,1591,1.27 Cr,5,,Self-Funded,Agent_A,58,Male,Ready
+TXN_2089,2022-12-17,Project_Delta,prestige,whitefield,2BHK,1240,1.16 Cr,5,Cancelled,Cheque,Agent_B,28,Female,Under Construction
+TXN_2090,2023-11-09,Project_Beta,Puravankara,Electronic City,3BHK,3177,2.86 Cr,,,Loan,Agent_C,32,Male,Ready
+TXN_2091,2022-02-03,Project_Delta,brigade,whitefield,Villa,1040,0.94 Cr,8,Booked,Cheque,Agent_B,55,Male,Under Construction
+TXN_2092,2022-10-26,Project_Gamma,Prestige,Electronic City,3BHK,1414,1.31 Cr,2,,Self-Funded,Agent_D,55,Female,Ready
+TXN_2093,2023-02-15,Project_Beta,Puravankara,Sarjapur,4BHK,3153,1.61 Cr,,Pending,Cheque,Agent_C,50,Female,Ready
+TXN_2094,2022-09-11,Project_Beta,Prestige,Electronic City,Villa,2686,3.21 Cr,2,Booked,Cheque,Agent_A,51,Male,Under Construction
+TXN_2095,2023-04-17,Project_Beta,Godrej,whitefield,4BHK,1945,1.56 Cr,7,Cancelled,Self-Funded,Agent_D,38,Male,Ready
+TXN_2096,2023-11-05,Project_Alpha,Godrej,Whitefield,2BHK,1852,1.54 Cr,2,,Self-Funded,Agent_C,57,Female,Under Construction
+TXN_2097,2023-01-30,Project_Beta,prestige,Whitefield,Villa,3048,1.96 Cr,10,Pending,Self-Funded,Agent_D,57,Male,Ready
+TXN_2098,2023-01-12,Project_Delta,brigade,whitefield,4BHK,2480,1.95 Cr,5,Pending,Cheque,Agent_B,49,Male,Ready
+TXN_2099,2022-06-04,Project_Gamma,Puravankara,whitefield,2BHK,1798,1.72 Cr,7,Pending,Loan,Agent_A,58,Male,Ready
+TXN_2100,2023-07-08,Project_Alpha,prestige,North Bangalore,Villa,2824,2.9 Cr,7,Cancelled,Loan,Agent_D,51,Male,Under Construction
+TXN_2101,2023-07-05,Project_Delta,Godrej,sarjapur,4BHK,3184,2.82 Cr,5,Booked,Loan,Agent_D,55,Female,Under Construction
+TXN_2102,2023-06-18,Project_Gamma,Sobha,sarjapur,2BHK,3230,1.82 Cr,,,Loan,Agent_D,34,Female,Under Construction
+TXN_2103,2022-12-09,Project_Alpha,Prestige,Sarjapur,4BHK,2717,1.62 Cr,6,Pending,Self-Funded,Agent_C,50,Female,Under Construction
+TXN_2104,2022-03-25,Project_Alpha,DLF,Sarjapur,2BHK,3077,3.21 Cr,9,Cancelled,Loan,Agent_B,41,Male,Under Construction
+TXN_2105,2022-11-07,Project_Beta,Sobha,Electronic City,Villa,2100,2.0 Cr,9,Cancelled,Self-Funded,Agent_D,44,Male,Under Construction
+TXN_2106,2022-11-26,Project_Alpha,Godrej,Electronic City,Villa,2690,1.95 Cr,6,Pending,Self-Funded,Agent_A,25,Female,Ready
+TXN_2107,2023-02-07,Project_Alpha,Sobha,HSR Layout,2BHK,1063,0.61 Cr,,Cancelled,Cheque,Agent_D,35,Female,Under Construction
+TXN_2108,2022-04-17,Project_Alpha,Prestige,Sarjapur,3BHK,2599,2.65 Cr,2,,Cheque,Agent_A,38,Female,Ready
+TXN_2109,2022-08-09,Project_Beta,SOBHA,Whitefield,3BHK,2373,1.98 Cr,1,Cancelled,Cheque,Agent_A,45,Male,Ready
+TXN_2110,2023-05-17,Project_Gamma,SOBHA,North Bangalore,3BHK,1145,1.37 Cr,1,,Cheque,Agent_B,51,Male,Under Construction
+TXN_2111,2023-04-03,Project_Delta,Prestige,Electronic City,3BHK,1624,1.71 Cr,8,,Loan,Agent_D,53,Male,Under Construction
+TXN_2112,2023-08-08,Project_Gamma,brigade,Electronic City,Villa,1731,1.2 Cr,7,Pending,Loan,Agent_A,35,Male,Under Construction
+TXN_2113,2023-05-03,Project_Beta,prestige,Electronic City,4BHK,3218,2.42 Cr,2,Cancelled,Loan,Agent_D,51,Female,Under Construction
+TXN_2114,2022-11-20,Project_Gamma,Brigade,Sarjapur,2BHK,3293,3.41 Cr,9,Pending,Cheque,Agent_D,26,Male,Ready
+TXN_2115,2022-03-24,Project_Delta,Godrej,Whitefield,4BHK,1824,1.61 Cr,6,Booked,Self-Funded,Agent_C,45,Female,Under Construction
+TXN_2116,2022-05-21,Project_Alpha,Puravankara,whitefield,Villa,1377,1.02 Cr,2,Pending,Loan,Agent_D,42,Female,Under Construction
+TXN_2117,2023-01-11,Project_Alpha,Brigade,Electronic City,3BHK,2040,1.39 Cr,8,Booked,Cheque,Agent_A,25,Female,Under Construction
+TXN_2118,2023-08-19,Project_Gamma,Sobha,North Bangalore,2BHK,3034,2.6 Cr,4,Pending,Loan,Agent_D,26,Male,Ready
+TXN_2119,2022-05-23,Project_Alpha,Sobha,sarjapur,Villa,2883,3.41 Cr,6,Booked,Cheque,Agent_C,53,Female,Under Construction
+TXN_2120,2022-09-04,Project_Delta,Brigade,sarjapur,Villa,2211,1.29 Cr,6,,Loan,Agent_D,41,Female,Ready
+TXN_2121,2022-10-27,Project_Alpha,prestige,North Bangalore,Villa,2084,1.28 Cr,7,Cancelled,Loan,Agent_A,31,Male,Under Construction
+TXN_2122,2023-01-11,Project_Gamma,Godrej,Sarjapur,3BHK,2236,2.21 Cr,5,,Self-Funded,Agent_D,41,Female,Under Construction
+TXN_2123,2022-04-10,Project_Delta,Brigade,Electronic City,4BHK,2122,1.59 Cr,3,,Self-Funded,Agent_A,44,Female,Under Construction
+TXN_2124,2023-05-09,Project_Beta,Sobha,North Bangalore,3BHK,912,0.66 Cr,4,Booked,Cheque,Agent_C,49,Male,Under Construction
+TXN_2125,2022-08-07,Project_Beta,DLF,Whitefield,4BHK,1203,1.01 Cr,4,,Cheque,Agent_C,28,Female,Under Construction
+TXN_2126,2023-08-31,Project_Gamma,prestige,whitefield,4BHK,2646,1.44 Cr,5,Cancelled,Self-Funded,Agent_C,45,Female,Ready
+TXN_2127,2023-08-16,Project_Delta,DLF,HSR Layout,4BHK,1941,1.09 Cr,8,,Cheque,Agent_C,31,Male,Under Construction
+TXN_2128,2023-07-25,Project_Beta,Godrej,North Bangalore,4BHK,1584,0.97 Cr,7,,Cheque,Agent_A,32,Male,Under Construction
+TXN_2129,2022-07-01,Project_Delta,Puravankara,Whitefield,3BHK,1129,0.83 Cr,10,Pending,Loan,Agent_C,41,Male,Under Construction
+TXN_2130,2023-08-20,Project_Beta,brigade,Whitefield,Villa,2428,2.44 Cr,5,Booked,Cheque,Agent_D,49,Female,Ready
+TXN_2131,2023-08-24,Project_Alpha,Prestige,Whitefield,4BHK,1865,1.26 Cr,9,Booked,Loan,Agent_B,32,Male,Under Construction
+TXN_2132,2022-10-30,Project_Beta,Puravankara,Whitefield,2BHK,2237,2.09 Cr,,Booked,Loan,Agent_A,42,Female,Under Construction
+TXN_2133,2023-05-23,Project_Beta,Prestige,North Bangalore,3BHK,2989,2.67 Cr,7,Booked,Self-Funded,Agent_D,31,Female,Ready
+TXN_2134,2022-11-25,Project_Alpha,Brigade,North Bangalore,Villa,2236,1.58 Cr,5,Pending,Self-Funded,Agent_A,44,Male,Ready
+TXN_2135,2023-02-20,Project_Gamma,SOBHA,North Bangalore,3BHK,1001,0.86 Cr,8,Booked,Cheque,Agent_A,48,Female,Under Construction
+TXN_2136,2023-04-14,Project_Beta,Sobha,HSR Layout,Villa,2957,2.55 Cr,8,Cancelled,Self-Funded,Agent_B,46,Male,Ready
+TXN_2137,2022-10-07,Project_Delta,SOBHA,HSR Layout,Villa,1076,1.11 Cr,8,Pending,Self-Funded,Agent_C,54,Female,Ready
+TXN_2138,2023-10-30,Project_Beta,Puravankara,whitefield,2BHK,2583,1.33 Cr,1,Cancelled,Loan,Agent_C,58,Female,Under Construction
+TXN_2139,2023-07-13,Project_Delta,Brigade,North Bangalore,2BHK,3062,3.31 Cr,1,Pending,Loan,Agent_B,31,Female,Under Construction
+TXN_2140,2022-02-07,Project_Alpha,brigade,Sarjapur,3BHK,2287,1.71 Cr,2,Booked,Cheque,Agent_A,32,Female,Under Construction
+TXN_2141,2022-12-24,Project_Alpha,SOBHA,whitefield,2BHK,2493,1.41 Cr,2,,Cheque,Agent_A,55,Male,Under Construction
+TXN_2142,2023-11-29,Project_Alpha,Brigade,Electronic City,3BHK,1795,1.97 Cr,2,,Loan,Agent_C,35,Female,Under Construction
+TXN_2143,2023-02-10,Project_Beta,Puravankara,Sarjapur,3BHK,2548,2.74 Cr,4,Pending,Loan,Agent_B,53,Male,Ready
+TXN_2144,2022-06-13,Project_Gamma,Godrej,Whitefield,Villa,2220,1.13 Cr,6,,Self-Funded,Agent_D,49,Male,Under Construction
+TXN_2145,2023-10-12,Project_Delta,Sobha,sarjapur,4BHK,2271,2.14 Cr,2,Pending,Loan,Agent_D,28,Male,Under Construction
+TXN_2146,2022-08-20,Project_Delta,brigade,Whitefield,2BHK,3386,2.5 Cr,8,Cancelled,Self-Funded,Agent_B,31,Male,Ready
+TXN_2147,2022-10-01,Project_Gamma,Prestige,whitefield,Villa,1084,0.78 Cr,2,,Self-Funded,Agent_D,36,Female,Under Construction
+TXN_2148,2022-01-01,Project_Beta,Godrej,Electronic City,2BHK,2265,2.44 Cr,9,Cancelled,Cheque,Agent_A,28,Female,Under Construction
+TXN_2149,2023-05-05,Project_Gamma,prestige,HSR Layout,4BHK,3235,3.48 Cr,2,Cancelled,Loan,Agent_C,32,Female,Under Construction
+TXN_2150,2022-10-26,Project_Gamma,Brigade,sarjapur,3BHK,2640,1.62 Cr,8,Cancelled,Cheque,Agent_B,27,Male,Ready
+TXN_2151,2022-01-05,Project_Delta,SOBHA,HSR Layout,3BHK,2719,2.91 Cr,,Pending,Self-Funded,Agent_B,41,Male,Ready
+TXN_2152,2023-02-25,Project_Beta,prestige,Electronic City,Villa,1924,1.91 Cr,2,Booked,Loan,Agent_A,47,Female,Under Construction
+TXN_2153,2022-02-21,Project_Beta,Godrej,Sarjapur,Villa,1096,0.78 Cr,5,Booked,Loan,Agent_B,53,Female,Under Construction
+TXN_2154,2023-08-23,Project_Alpha,brigade,HSR Layout,4BHK,2827,3.08 Cr,8,Booked,Self-Funded,Agent_B,26,Female,Under Construction
+TXN_2155,2023-07-05,Project_Delta,prestige,whitefield,Villa,2400,2.27 Cr,10,Cancelled,Loan,Agent_C,51,Female,Under Construction
+TXN_2156,2022-01-12,Project_Beta,SOBHA,sarjapur,Villa,2952,2.09 Cr,8,,Self-Funded,Agent_D,25,Female,Ready
+TXN_2157,2022-07-19,Project_Beta,Godrej,Sarjapur,2BHK,1449,1.7 Cr,5,,Cheque,Agent_C,30,Female,Ready
+TXN_2158,2022-01-29,Project_Beta,Godrej,whitefield,4BHK,2568,1.52 Cr,9,Booked,Loan,Agent_D,26,Female,Under Construction
+TXN_2159,2023-10-21,Project_Beta,DLF,HSR Layout,2BHK,2829,3.24 Cr,5,Booked,Self-Funded,Agent_C,59,Male,Ready
+TXN_2160,2023-01-11,Project_Beta,Brigade,Sarjapur,2BHK,2644,1.61 Cr,2,,Cheque,Agent_D,26,Male,Under Construction
+TXN_2161,2023-01-12,Project_Gamma,DLF,HSR Layout,2BHK,1607,1.22 Cr,2,Pending,Self-Funded,Agent_A,35,Female,Ready
+TXN_2162,2023-03-18,Project_Delta,Godrej,sarjapur,4BHK,2909,1.98 Cr,8,Pending,Self-Funded,Agent_B,60,Male,Ready
+TXN_2163,2022-01-13,Project_Gamma,DLF,Sarjapur,Villa,3180,2.48 Cr,10,Pending,Self-Funded,Agent_A,55,Male,Ready
+TXN_2164,2022-07-06,Project_Alpha,DLF,Sarjapur,4BHK,3386,1.77 Cr,10,,Loan,Agent_A,51,Male,Ready
+TXN_2165,2022-08-10,Project_Beta,brigade,sarjapur,2BHK,992,1.06 Cr,8,Cancelled,Cheque,Agent_D,40,Female,Ready
+TXN_2166,2023-11-25,Project_Delta,Godrej,whitefield,Villa,1903,1.92 Cr,7,Pending,Self-Funded,Agent_D,34,Female,Under Construction
+TXN_2167,2023-08-12,Project_Gamma,Sobha,Sarjapur,3BHK,1363,1.27 Cr,6,Cancelled,Cheque,Agent_C,58,Male,Under Construction
+TXN_2168,2022-12-08,Project_Alpha,Puravankara,Whitefield,2BHK,2721,1.81 Cr,7,Cancelled,Self-Funded,Agent_D,49,Female,Under Construction
+TXN_2169,2023-10-15,Project_Alpha,Prestige,sarjapur,2BHK,2691,2.78 Cr,1,Booked,Self-Funded,Agent_A,57,Male,Ready
+TXN_2170,2023-04-17,Project_Gamma,Puravankara,whitefield,Villa,1299,0.65 Cr,,,Self-Funded,Agent_B,45,Female,Ready
+TXN_2171,2023-09-19,Project_Beta,SOBHA,North Bangalore,2BHK,3428,3.52 Cr,1,Pending,Loan,Agent_D,28,Male,Under Construction
+TXN_2172,2022-10-11,Project_Delta,Puravankara,sarjapur,4BHK,1323,1.02 Cr,,Booked,Loan,Agent_D,32,Male,Ready
+TXN_2173,2023-08-27,Project_Alpha,brigade,Sarjapur,3BHK,2767,1.69 Cr,3,Pending,Self-Funded,Agent_B,38,Male,Under Construction
+TXN_2174,2022-11-18,Project_Gamma,DLF,whitefield,Villa,2863,2.23 Cr,5,Booked,Self-Funded,Agent_C,40,Male,Ready
+TXN_2175,2022-05-12,Project_Gamma,Godrej,sarjapur,4BHK,2344,1.63 Cr,1,Pending,Cheque,Agent_A,41,Female,Ready
+TXN_2176,2022-02-09,Project_Delta,SOBHA,North Bangalore,4BHK,1201,0.67 Cr,1,,Cheque,Agent_B,31,Male,Ready
+TXN_2177,2022-11-21,Project_Alpha,brigade,North Bangalore,Villa,2149,1.13 Cr,3,,Cheque,Agent_C,36,Male,Ready
+TXN_2178,2023-08-09,Project_Alpha,DLF,Whitefield,Villa,3296,3.44 Cr,6,Cancelled,Loan,Agent_C,44,Male,Ready
+TXN_2179,2022-01-28,Project_Beta,Sobha,whitefield,2BHK,1183,0.66 Cr,8,,Loan,Agent_B,29,Female,Ready
+TXN_2180,2023-09-15,Project_Gamma,Puravankara,Whitefield,2BHK,1205,1.04 Cr,2,,Self-Funded,Agent_B,53,Female,Ready
+TXN_2181,2023-03-01,Project_Beta,Brigade,whitefield,4BHK,1974,1.53 Cr,5,Cancelled,Cheque,Agent_C,30,Male,Ready
+TXN_2182,2022-08-04,Project_Beta,Brigade,whitefield,3BHK,2966,3.26 Cr,8,Booked,Self-Funded,Agent_A,29,Female,Ready
+TXN_2183,2023-07-28,Project_Beta,SOBHA,Whitefield,3BHK,2043,1.5 Cr,8,Pending,Cheque,Agent_B,48,Male,Ready
+TXN_2184,2022-01-06,Project_Delta,Sobha,Electronic City,4BHK,1824,1.06 Cr,10,Pending,Loan,Agent_B,44,Female,Under Construction
+TXN_2185,2023-05-23,Project_Beta,DLF,Whitefield,Villa,1624,1.15 Cr,6,Pending,Cheque,Agent_C,56,Male,Under Construction
+TXN_2186,2022-07-31,Project_Beta,Brigade,Electronic City,2BHK,2093,1.9 Cr,6,Pending,Self-Funded,Agent_C,30,Female,Ready
+TXN_2187,2022-08-21,Project_Gamma,SOBHA,Electronic City,4BHK,2034,1.39 Cr,6,Booked,Self-Funded,Agent_B,49,Female,Under Construction
+TXN_2188,2022-06-27,Project_Gamma,prestige,Whitefield,4BHK,2638,2.34 Cr,,Pending,Loan,Agent_D,52,Female,Ready
+TXN_2189,2023-05-24,Project_Gamma,Godrej,HSR Layout,2BHK,1538,1.65 Cr,5,Cancelled,Cheque,Agent_D,35,Female,Ready
+TXN_2190,2023-07-25,Project_Alpha,Puravankara,North Bangalore,3BHK,1729,1.17 Cr,1,,Self-Funded,Agent_D,35,Male,Ready
+TXN_2191,2023-08-08,Project_Gamma,prestige,whitefield,3BHK,2270,2.08 Cr,3,Booked,Cheque,Agent_C,57,Female,Ready
+TXN_2192,2023-11-21,Project_Beta,DLF,North Bangalore,2BHK,1721,1.79 Cr,10,Pending,Loan,Agent_D,35,Male,Under Construction
+TXN_2193,2023-09-22,Project_Alpha,SOBHA,Electronic City,3BHK,2060,1.22 Cr,8,Booked,Loan,Agent_B,44,Female,Under Construction
+TXN_2194,2022-05-14,Project_Beta,Sobha,Electronic City,3BHK,1799,1.26 Cr,10,Pending,Cheque,Agent_C,59,Male,Under Construction
+TXN_2195,2022-03-08,Project_Alpha,Prestige,HSR Layout,2BHK,2769,1.62 Cr,,Cancelled,Loan,Agent_C,46,Male,Under Construction
+TXN_2196,2023-08-05,Project_Gamma,Godrej,Sarjapur,3BHK,1775,1.38 Cr,6,Pending,Cheque,Agent_C,56,Male,Ready
+TXN_2197,2023-07-05,Project_Beta,Brigade,Electronic City,Villa,2038,1.24 Cr,,Pending,Loan,Agent_B,44,Female,Under Construction
+TXN_2198,2022-11-13,Project_Gamma,Prestige,HSR Layout,3BHK,2203,2.16 Cr,10,,Self-Funded,Agent_D,37,Female,Under Construction
+TXN_2199,2022-03-31,Project_Delta,Prestige,Whitefield,3BHK,3006,3.48 Cr,7,Pending,Cheque,Agent_D,55,Female,Ready
+TXN_2200,2023-10-06,Project_Delta,brigade,sarjapur,3BHK,2878,2.26 Cr,4,,Self-Funded,Agent_A,29,Male,Ready
+TXN_2201,2022-01-15,Project_Beta,DLF,HSR Layout,4BHK,2404,2.76 Cr,10,Booked,Cheque,Agent_D,29,Male,Ready
+TXN_2202,2022-09-21,Project_Gamma,SOBHA,Electronic City,2BHK,2074,2.23 Cr,1,Cancelled,Loan,Agent_B,55,Male,Under Construction
+TXN_2203,2023-05-19,Project_Alpha,Prestige,HSR Layout,Villa,1545,0.86 Cr,4,,Loan,Agent_C,44,Male,Under Construction
+TXN_2204,2022-03-14,Project_Beta,Puravankara,Electronic City,Villa,3310,3.42 Cr,,Booked,Self-Funded,Agent_C,40,Female,Under Construction
+TXN_2205,2022-07-09,Project_Alpha,SOBHA,HSR Layout,3BHK,2382,2.15 Cr,9,,Loan,Agent_A,41,Male,Ready
+TXN_2206,2022-10-05,Project_Gamma,Prestige,whitefield,3BHK,3280,2.69 Cr,2,Pending,Loan,Agent_D,29,Female,Under Construction
+TXN_2207,2022-02-02,Project_Alpha,prestige,Sarjapur,4BHK,2106,2.41 Cr,,Booked,Self-Funded,Agent_A,35,Male,Under Construction
+TXN_2208,2023-05-11,Project_Delta,Sobha,sarjapur,Villa,3038,3.25 Cr,,Booked,Loan,Agent_B,42,Female,Ready
+TXN_2209,2023-09-22,Project_Alpha,Godrej,sarjapur,4BHK,945,0.95 Cr,3,Pending,Cheque,Agent_A,26,Male,Under Construction
+TXN_2210,2023-04-02,Project_Beta,SOBHA,North Bangalore,3BHK,3271,2.71 Cr,3,,Self-Funded,Agent_B,42,Female,Ready
+TXN_2211,2022-03-01,Project_Delta,Puravankara,Whitefield,Villa,2070,1.14 Cr,8,Cancelled,Loan,Agent_B,47,Female,Under Construction
+TXN_2212,2022-03-10,Project_Delta,Brigade,whitefield,2BHK,2625,2.81 Cr,5,Pending,Loan,Agent_A,53,Female,Ready
+TXN_2213,2022-08-26,Project_Beta,Sobha,Whitefield,Villa,1230,1.28 Cr,,Pending,Self-Funded,Agent_A,54,Female,Ready
+TXN_2214,2023-08-14,Project_Beta,Brigade,whitefield,Villa,1847,1.31 Cr,,Booked,Cheque,Agent_A,41,Female,Ready
+TXN_2215,2022-12-27,Project_Beta,Prestige,North Bangalore,4BHK,2449,2.64 Cr,4,Booked,Loan,Agent_C,52,Female,Ready
+TXN_2216,2022-08-17,Project_Gamma,prestige,Sarjapur,Villa,2770,2.49 Cr,4,Booked,Self-Funded,Agent_A,52,Female,Ready
+TXN_2217,2023-10-25,Project_Beta,Godrej,whitefield,Villa,2316,2.57 Cr,4,Cancelled,Loan,Agent_C,40,Male,Under Construction
+TXN_2218,2022-04-28,Project_Alpha,brigade,Electronic City,2BHK,3498,3.87 Cr,7,Booked,Cheque,Agent_D,37,Male,Ready
+TXN_2219,2022-12-17,Project_Beta,SOBHA,Electronic City,3BHK,1350,1.57 Cr,,,Self-Funded,Agent_D,25,Female,Under Construction
+TXN_2220,2022-01-19,Project_Beta,Brigade,whitefield,4BHK,3074,3.32 Cr,7,,Self-Funded,Agent_C,47,Male,Under Construction
+TXN_2221,2023-07-01,Project_Gamma,Puravankara,Sarjapur,3BHK,2753,2.99 Cr,1,,Loan,Agent_A,38,Male,Ready
+TXN_2222,2022-09-26,Project_Delta,prestige,HSR Layout,Villa,2711,1.69 Cr,8,Pending,Loan,Agent_B,49,Male,Under Construction
+TXN_2223,2023-12-02,Project_Gamma,Godrej,HSR Layout,Villa,2866,2.61 Cr,8,,Self-Funded,Agent_B,47,Male,Ready
+TXN_2224,2022-09-09,Project_Beta,SOBHA,Sarjapur,Villa,3069,1.97 Cr,3,Pending,Self-Funded,Agent_D,52,Male,Ready
+TXN_2225,2022-07-23,Project_Gamma,prestige,North Bangalore,4BHK,1686,1.93 Cr,5,Booked,Self-Funded,Agent_A,57,Female,Ready
+TXN_2226,2023-11-25,Project_Delta,SOBHA,HSR Layout,2BHK,3217,3.37 Cr,6,Pending,Cheque,Agent_D,45,Female,Under Construction
+TXN_2227,2022-06-25,Project_Beta,Sobha,sarjapur,2BHK,2235,1.97 Cr,9,,Loan,Agent_B,40,Female,Under Construction
+TXN_2228,2022-10-31,Project_Delta,DLF,North Bangalore,3BHK,3029,2.26 Cr,,Booked,Self-Funded,Agent_B,40,Male,Under Construction
+TXN_2229,2023-10-28,Project_Gamma,SOBHA,Whitefield,3BHK,2298,2.13 Cr,6,Booked,Loan,Agent_A,44,Female,Under Construction
+TXN_2230,2023-04-01,Project_Beta,Puravankara,Electronic City,3BHK,1315,1.13 Cr,2,Booked,Loan,Agent_A,45,Male,Ready
+TXN_2231,2023-08-04,Project_Delta,Sobha,Whitefield,2BHK,3376,3.34 Cr,1,Cancelled,Loan,Agent_A,33,Female,Under Construction
+TXN_2232,2023-06-15,Project_Beta,brigade,sarjapur,3BHK,1202,0.68 Cr,10,Booked,Self-Funded,Agent_D,48,Male,Ready
+TXN_2233,2022-05-02,Project_Alpha,brigade,Sarjapur,Villa,1204,0.96 Cr,7,Cancelled,Loan,Agent_C,56,Male,Ready
+TXN_2234,2023-08-24,Project_Beta,prestige,whitefield,Villa,2967,2.51 Cr,10,Cancelled,Self-Funded,Agent_D,49,Female,Under Construction
+TXN_2235,2023-10-05,Project_Beta,Sobha,Sarjapur,Villa,3248,1.67 Cr,10,,Cheque,Agent_C,52,Female,Ready
+TXN_2236,2022-05-02,Project_Delta,Puravankara,Whitefield,Villa,2364,2.67 Cr,3,Booked,Self-Funded,Agent_B,58,Male,Ready
+TXN_2237,2023-09-27,Project_Delta,Sobha,whitefield,Villa,1468,1.08 Cr,8,Pending,Cheque,Agent_D,48,Female,Under Construction
+TXN_2238,2022-11-04,Project_Alpha,brigade,HSR Layout,3BHK,3166,3.22 Cr,5,Booked,Cheque,Agent_A,31,Female,Ready
+TXN_2239,2022-09-10,Project_Alpha,Godrej,Sarjapur,Villa,917,0.71 Cr,,,Self-Funded,Agent_C,46,Female,Ready
+TXN_2240,2023-09-29,Project_Alpha,brigade,Sarjapur,4BHK,2414,2.35 Cr,5,Cancelled,Self-Funded,Agent_B,52,Female,Ready
+TXN_2241,2023-06-08,Project_Delta,Brigade,sarjapur,2BHK,2016,2.22 Cr,6,Pending,Cheque,Agent_D,32,Female,Under Construction
+TXN_2242,2023-10-09,Project_Beta,Prestige,HSR Layout,3BHK,1505,1.8 Cr,8,Pending,Loan,Agent_B,34,Male,Ready
+TXN_2243,2022-04-20,Project_Gamma,Sobha,HSR Layout,2BHK,2312,2.25 Cr,5,Pending,Cheque,Agent_B,36,Male,Ready
+TXN_2244,2023-04-20,Project_Beta,prestige,Whitefield,2BHK,2960,3.01 Cr,10,Pending,Loan,Agent_D,41,Male,Ready
+TXN_2245,2023-04-10,Project_Beta,Puravankara,whitefield,Villa,1198,1.02 Cr,6,Cancelled,Loan,Agent_A,50,Female,Ready
+TXN_2246,2023-04-25,Project_Beta,DLF,Sarjapur,4BHK,3025,3.26 Cr,5,Pending,Loan,Agent_D,27,Male,Under Construction
+TXN_2247,2023-09-22,Project_Alpha,Brigade,HSR Layout,Villa,2944,2.33 Cr,7,Pending,Self-Funded,Agent_A,56,Female,Ready
+TXN_2248,2023-09-03,Project_Beta,prestige,HSR Layout,Villa,944,1.04 Cr,,Booked,Self-Funded,Agent_C,34,Male,Ready
+TXN_2249,2022-11-07,Project_Beta,brigade,Electronic City,2BHK,1027,0.85 Cr,4,Cancelled,Self-Funded,Agent_A,58,Female,Ready
+TXN_2250,2023-01-20,Project_Gamma,Sobha,Sarjapur,4BHK,1534,1.4 Cr,10,Booked,Self-Funded,Agent_D,58,Female,Under Construction
+TXN_2251,2023-04-03,Project_Delta,Puravankara,whitefield,2BHK,1096,0.7 Cr,7,,Loan,Agent_A,48,Female,Ready
+TXN_2252,2022-12-28,Project_Delta,Godrej,HSR Layout,4BHK,1568,1.39 Cr,,Cancelled,Self-Funded,Agent_C,31,Female,Under Construction
+TXN_2253,2022-08-05,Project_Beta,brigade,Electronic City,4BHK,3133,3.7 Cr,6,Booked,Cheque,Agent_A,53,Female,Under Construction
+TXN_2254,2022-10-08,Project_Alpha,brigade,Sarjapur,3BHK,2201,1.27 Cr,9,,Loan,Agent_B,48,Female,Under Construction
+TXN_2255,2022-02-16,Project_Gamma,brigade,Sarjapur,Villa,2202,2.51 Cr,6,Cancelled,Loan,Agent_B,39,Male,Ready
+TXN_2256,2023-09-17,Project_Beta,SOBHA,HSR Layout,2BHK,2100,2.02 Cr,5,Pending,Loan,Agent_C,60,Female,Under Construction
+TXN_2257,2022-03-08,Project_Gamma,Brigade,whitefield,2BHK,2444,1.84 Cr,10,Booked,Cheque,Agent_B,54,Male,Under Construction
+TXN_2258,2023-04-11,Project_Delta,DLF,whitefield,2BHK,1776,0.96 Cr,3,,Cheque,Agent_B,52,Female,Ready
+TXN_2259,2023-11-24,Project_Alpha,prestige,sarjapur,3BHK,1004,0.72 Cr,9,Cancelled,Self-Funded,Agent_A,44,Male,Ready
+TXN_2260,2023-09-21,Project_Alpha,Prestige,North Bangalore,2BHK,3405,3.39 Cr,5,Pending,Cheque,Agent_C,50,Female,Ready
+TXN_2261,2022-06-08,Project_Beta,Brigade,North Bangalore,4BHK,1264,1.32 Cr,8,Cancelled,Cheque,Agent_B,26,Female,Ready
+TXN_2262,2023-05-14,Project_Beta,Puravankara,Whitefield,2BHK,1393,0.77 Cr,5,Booked,Cheque,Agent_B,53,Female,Under Construction
+TXN_2263,2022-05-08,Project_Beta,prestige,North Bangalore,2BHK,1288,1.33 Cr,1,,Cheque,Agent_C,46,Female,Under Construction
+TXN_2264,2023-02-11,Project_Beta,Godrej,sarjapur,4BHK,3412,4.0 Cr,8,,Loan,Agent_D,59,Male,Ready
+TXN_2265,2022-12-23,Project_Beta,brigade,sarjapur,2BHK,1592,1.64 Cr,,Pending,Self-Funded,Agent_C,44,Female,Ready
+TXN_2266,2022-05-12,Project_Beta,Prestige,HSR Layout,4BHK,1082,1.18 Cr,2,Cancelled,Loan,Agent_A,58,Male,Under Construction
+TXN_2267,2023-07-13,Project_Delta,Prestige,Sarjapur,Villa,2737,3.15 Cr,4,Booked,Self-Funded,Agent_B,57,Female,Ready
+TXN_2268,2022-02-12,Project_Delta,Brigade,Electronic City,4BHK,2948,2.33 Cr,4,Booked,Loan,Agent_B,27,Male,Ready
+TXN_2269,2022-08-30,Project_Beta,Puravankara,Electronic City,2BHK,2825,2.47 Cr,2,Cancelled,Self-Funded,Agent_C,52,Male,Ready
+TXN_2270,2022-08-01,Project_Beta,DLF,Electronic City,Villa,1346,1.51 Cr,8,Cancelled,Loan,Agent_A,60,Female,Ready
+TXN_2271,2022-09-12,Project_Delta,DLF,HSR Layout,4BHK,1230,0.75 Cr,8,Cancelled,Cheque,Agent_C,45,Female,Ready
+TXN_2272,2022-11-08,Project_Beta,SOBHA,Electronic City,4BHK,2816,3.19 Cr,10,Cancelled,Self-Funded,Agent_C,52,Female,Ready
+TXN_2273,2023-03-29,Project_Alpha,Godrej,North Bangalore,2BHK,2799,1.77 Cr,3,Booked,Loan,Agent_A,45,Male,Ready
+TXN_2274,2022-07-31,Project_Gamma,SOBHA,whitefield,4BHK,3178,2.67 Cr,8,,Self-Funded,Agent_B,59,Male,Ready
+TXN_2275,2023-07-22,Project_Delta,Brigade,North Bangalore,4BHK,2118,2.21 Cr,,Booked,Loan,Agent_B,60,Female,Ready
+TXN_2276,2023-08-27,Project_Delta,brigade,sarjapur,2BHK,2899,2.62 Cr,2,Cancelled,Loan,Agent_B,45,Male,Ready
+TXN_2277,2022-02-18,Project_Beta,SOBHA,Whitefield,Villa,3014,3.39 Cr,4,Pending,Self-Funded,Agent_D,37,Male,Ready
+TXN_2278,2022-10-13,Project_Gamma,prestige,Sarjapur,Villa,1105,1.1 Cr,5,,Self-Funded,Agent_C,59,Female,Ready
+TXN_2279,2022-07-15,Project_Beta,brigade,sarjapur,3BHK,1356,1.32 Cr,3,,Cheque,Agent_D,55,Male,Under Construction
+TXN_2280,2023-08-12,Project_Gamma,Godrej,North Bangalore,2BHK,2285,1.25 Cr,7,Pending,Cheque,Agent_C,58,Female,Under Construction
+TXN_2281,2023-11-11,Project_Alpha,Prestige,HSR Layout,2BHK,3301,3.83 Cr,4,Booked,Cheque,Agent_C,45,Male,Under Construction
+TXN_2282,2022-12-16,Project_Beta,Puravankara,sarjapur,2BHK,2487,1.25 Cr,,Cancelled,Self-Funded,Agent_B,54,Female,Under Construction
+TXN_2283,2023-09-01,Project_Delta,Godrej,HSR Layout,4BHK,3330,3.24 Cr,3,,Loan,Agent_D,38,Male,Ready
+TXN_2284,2023-11-21,Project_Delta,Brigade,Electronic City,Villa,3293,2.66 Cr,4,,Cheque,Agent_D,51,Female,Ready
+TXN_2285,2023-04-04,Project_Beta,Puravankara,sarjapur,2BHK,2560,1.8 Cr,4,Cancelled,Cheque,Agent_B,31,Male,Under Construction
+TXN_2286,2022-11-09,Project_Delta,DLF,Sarjapur,3BHK,3294,3.5 Cr,9,Pending,Cheque,Agent_D,46,Male,Ready
+TXN_2287,2023-07-04,Project_Beta,prestige,North Bangalore,4BHK,2507,1.46 Cr,1,Pending,Loan,Agent_C,35,Male,Under Construction
+TXN_2288,2022-12-31,Project_Alpha,Puravankara,Sarjapur,2BHK,2345,1.33 Cr,8,Cancelled,Self-Funded,Agent_A,60,Male,Under Construction
+TXN_2289,2023-06-09,Project_Alpha,Sobha,sarjapur,2BHK,3477,2.71 Cr,4,Booked,Cheque,Agent_D,27,Male,Under Construction
+TXN_2290,2023-05-02,Project_Delta,brigade,Electronic City,Villa,1787,1.92 Cr,,Pending,Loan,Agent_A,50,Female,Ready
+TXN_2291,2023-03-18,Project_Delta,prestige,HSR Layout,2BHK,2087,2.03 Cr,6,,Loan,Agent_D,57,Female,Ready
+TXN_2292,2022-01-31,Project_Alpha,brigade,North Bangalore,2BHK,2373,2.06 Cr,5,Pending,Cheque,Agent_B,33,Male,Under Construction
+TXN_2293,2023-02-16,Project_Alpha,prestige,Electronic City,Villa,2982,3.52 Cr,3,Booked,Cheque,Agent_B,37,Female,Ready
+TXN_2294,2023-02-16,Project_Beta,Puravankara,whitefield,2BHK,3405,3.6 Cr,4,Booked,Cheque,Agent_D,59,Male,Under Construction
+TXN_2295,2023-04-09,Project_Delta,Puravankara,Sarjapur,4BHK,1110,0.73 Cr,2,Pending,Self-Funded,Agent_B,26,Female,Ready
+TXN_2296,2023-10-24,Project_Beta,prestige,Whitefield,4BHK,1630,1.65 Cr,1,,Self-Funded,Agent_B,31,Male,Ready
+TXN_2297,2023-07-23,Project_Gamma,prestige,Electronic City,2BHK,1908,1.34 Cr,6,,Self-Funded,Agent_D,29,Female,Under Construction
+TXN_2298,2022-03-02,Project_Beta,Puravankara,Sarjapur,3BHK,997,0.87 Cr,5,,Self-Funded,Agent_D,41,Male,Ready
+TXN_2299,2022-01-18,Project_Alpha,DLF,sarjapur,Villa,2138,2.0 Cr,4,,Self-Funded,Agent_C,26,Female,Ready
+TXN_2300,2023-01-24,Project_Beta,Puravankara,Electronic City,4BHK,3405,3.49 Cr,,,Self-Funded,Agent_B,39,Male,Under Construction
+TXN_2301,2023-04-15,Project_Gamma,Puravankara,HSR Layout,4BHK,2947,1.79 Cr,1,Booked,Loan,Agent_A,26,Male,Ready
+TXN_2302,2023-09-15,Project_Delta,Puravankara,whitefield,2BHK,1770,2.0 Cr,7,Pending,Cheque,Agent_C,33,Male,Under Construction
+TXN_2303,2023-11-25,Project_Alpha,Godrej,HSR Layout,4BHK,1336,1.47 Cr,4,,Loan,Agent_D,52,Female,Ready
+TXN_2304,2023-02-10,Project_Alpha,Brigade,HSR Layout,Villa,1879,1.15 Cr,3,Booked,Loan,Agent_C,34,Male,Under Construction
+TXN_2305,2022-02-04,Project_Beta,DLF,North Bangalore,4BHK,1738,1.85 Cr,6,Pending,Loan,Agent_B,35,Male,Under Construction
+TXN_2306,2023-06-13,Project_Beta,SOBHA,whitefield,3BHK,2597,2.89 Cr,6,,Cheque,Agent_A,50,Female,Ready
+TXN_2307,2022-11-27,Project_Delta,prestige,sarjapur,Villa,3301,3.84 Cr,5,Cancelled,Self-Funded,Agent_B,51,Male,Under Construction
+TXN_2308,2023-03-08,Project_Gamma,prestige,Electronic City,4BHK,2282,1.7 Cr,5,,Self-Funded,Agent_B,41,Female,Ready
+TXN_2309,2022-04-14,Project_Delta,SOBHA,Whitefield,4BHK,3133,3.42 Cr,4,Booked,Cheque,Agent_A,46,Male,Under Construction
+TXN_2310,2022-12-02,Project_Alpha,brigade,HSR Layout,3BHK,2187,1.27 Cr,,Cancelled,Cheque,Agent_C,35,Male,Ready
+TXN_2311,2022-12-29,Project_Gamma,SOBHA,HSR Layout,4BHK,2786,1.51 Cr,7,Cancelled,Cheque,Agent_D,45,Male,Ready
+TXN_2312,2022-10-17,Project_Delta,Puravankara,whitefield,3BHK,2268,2.4 Cr,2,Booked,Cheque,Agent_D,60,Male,Ready
+TXN_2313,2022-09-25,Project_Gamma,Prestige,North Bangalore,Villa,2358,1.59 Cr,,Booked,Self-Funded,Agent_C,32,Male,Ready
+TXN_2314,2023-03-20,Project_Beta,DLF,HSR Layout,Villa,3310,2.39 Cr,1,Pending,Self-Funded,Agent_B,55,Male,Ready
+TXN_2315,2022-11-11,Project_Gamma,brigade,HSR Layout,4BHK,3481,3.17 Cr,6,,Self-Funded,Agent_C,36,Female,Under Construction
+TXN_2316,2022-08-15,Project_Beta,DLF,North Bangalore,Villa,3132,3.58 Cr,3,Booked,Cheque,Agent_A,52,Female,Under Construction
+TXN_2317,2023-04-20,Project_Alpha,Godrej,Whitefield,3BHK,1882,1.77 Cr,10,Cancelled,Cheque,Agent_D,51,Female,Ready
+TXN_2318,2022-10-29,Project_Gamma,prestige,Electronic City,3BHK,1535,1.67 Cr,8,,Self-Funded,Agent_D,51,Male,Ready
+TXN_2319,2022-05-15,Project_Delta,Brigade,Electronic City,2BHK,3327,2.26 Cr,,Pending,Self-Funded,Agent_C,26,Male,Ready
+TXN_2320,2023-05-27,Project_Alpha,Prestige,North Bangalore,3BHK,2560,1.87 Cr,10,,Loan,Agent_B,37,Female,Under Construction
+TXN_2321,2023-05-03,Project_Gamma,Sobha,whitefield,3BHK,2794,2.53 Cr,4,,Cheque,Agent_C,27,Female,Under Construction
+TXN_2322,2022-04-07,Project_Alpha,brigade,North Bangalore,4BHK,1179,1.34 Cr,2,Pending,Cheque,Agent_D,58,Male,Ready
+TXN_2323,2023-05-07,Project_Gamma,prestige,Sarjapur,Villa,3058,2.85 Cr,3,Pending,Self-Funded,Agent_B,45,Male,Ready
+TXN_2324,2023-01-26,Project_Gamma,brigade,sarjapur,4BHK,1203,0.77 Cr,1,Booked,Self-Funded,Agent_C,52,Male,Under Construction
+TXN_2325,2022-11-19,Project_Delta,Brigade,whitefield,2BHK,1443,1.52 Cr,6,Cancelled,Cheque,Agent_B,55,Male,Under Construction
+TXN_2326,2022-03-09,Project_Gamma,SOBHA,whitefield,4BHK,2212,2.21 Cr,6,Pending,Cheque,Agent_C,32,Male,Under Construction
+TXN_2327,2022-04-08,Project_Delta,SOBHA,North Bangalore,Villa,2252,1.19 Cr,7,Cancelled,Self-Funded,Agent_C,25,Male,Under Construction
+TXN_2328,2022-01-02,Project_Gamma,Brigade,whitefield,4BHK,1726,1.18 Cr,5,,Self-Funded,Agent_A,37,Female,Ready
+TXN_2329,2022-02-14,Project_Beta,Prestige,Sarjapur,3BHK,923,0.79 Cr,4,Pending,Self-Funded,Agent_D,49,Female,Ready
+TXN_2330,2023-04-20,Project_Gamma,brigade,Sarjapur,2BHK,3033,1.68 Cr,10,Pending,Self-Funded,Agent_A,31,Female,Under Construction
+TXN_2331,2022-12-24,Project_Gamma,Puravankara,Sarjapur,4BHK,2873,2.38 Cr,7,Pending,Cheque,Agent_A,35,Male,Under Construction
+TXN_2332,2023-02-23,Project_Alpha,brigade,Whitefield,3BHK,1401,1.54 Cr,6,,Loan,Agent_C,34,Male,Under Construction
+TXN_2333,2022-03-31,Project_Delta,Godrej,North Bangalore,Villa,3029,1.92 Cr,9,Pending,Loan,Agent_D,37,Female,Under Construction
+TXN_2334,2022-02-05,Project_Alpha,Godrej,Sarjapur,Villa,3357,2.01 Cr,3,,Self-Funded,Agent_B,53,Male,Ready
+TXN_2335,2023-09-22,Project_Gamma,brigade,Sarjapur,3BHK,1725,0.9 Cr,1,Cancelled,Loan,Agent_C,40,Male,Under Construction
+TXN_2336,2023-10-07,Project_Beta,Godrej,sarjapur,Villa,1242,1.09 Cr,7,,Cheque,Agent_A,26,Male,Under Construction
+TXN_2337,2023-06-10,Project_Delta,SOBHA,Whitefield,2BHK,1689,1.29 Cr,7,Cancelled,Self-Funded,Agent_D,34,Female,Under Construction
+TXN_2338,2022-02-05,Project_Gamma,DLF,HSR Layout,2BHK,1104,0.8 Cr,5,Pending,Loan,Agent_B,56,Male,Under Construction
+TXN_2339,2022-07-22,Project_Alpha,Brigade,Sarjapur,2BHK,2037,2.07 Cr,3,Cancelled,Cheque,Agent_A,38,Male,Under Construction
+TXN_2340,2022-06-25,Project_Delta,prestige,North Bangalore,2BHK,913,0.88 Cr,3,Cancelled,Cheque,Agent_D,43,Female,Ready
+TXN_2341,2022-08-31,Project_Alpha,Godrej,North Bangalore,3BHK,2047,2.38 Cr,8,Cancelled,Self-Funded,Agent_A,43,Male,Under Construction
+TXN_2342,2023-11-14,Project_Delta,SOBHA,whitefield,2BHK,2335,1.26 Cr,6,Cancelled,Loan,Agent_D,44,Female,Under Construction
+TXN_2343,2022-10-04,Project_Beta,Godrej,sarjapur,4BHK,2028,2.39 Cr,8,Booked,Cheque,Agent_C,35,Female,Under Construction
+TXN_2344,2022-05-01,Project_Alpha,Godrej,HSR Layout,3BHK,3363,3.3 Cr,7,Pending,Cheque,Agent_A,26,Male,Under Construction
+TXN_2345,2023-07-07,Project_Alpha,Prestige,whitefield,4BHK,1349,1.52 Cr,6,Cancelled,Loan,Agent_A,33,Female,Ready
+TXN_2346,2022-05-18,Project_Beta,Godrej,North Bangalore,4BHK,1335,1.09 Cr,1,Booked,Loan,Agent_A,30,Male,Under Construction
+TXN_2347,2022-12-11,Project_Gamma,Godrej,whitefield,3BHK,1437,1.6 Cr,9,Booked,Loan,Agent_B,48,Male,Ready
+TXN_2348,2022-08-10,Project_Gamma,prestige,whitefield,Villa,1972,1.99 Cr,9,Booked,Self-Funded,Agent_C,54,Male,Under Construction
+TXN_2349,2023-05-01,Project_Delta,prestige,Whitefield,4BHK,1125,1.04 Cr,8,Booked,Self-Funded,Agent_D,35,Male,Ready
+TXN_2350,2022-01-28,Project_Beta,Sobha,Electronic City,4BHK,1281,0.69 Cr,1,Pending,Loan,Agent_D,44,Female,Ready
+TXN_2351,2022-09-27,Project_Delta,Prestige,North Bangalore,3BHK,2785,2.4 Cr,9,,Cheque,Agent_B,39,Female,Under Construction
+TXN_2352,2023-10-31,Project_Alpha,DLF,whitefield,2BHK,1070,0.93 Cr,9,,Loan,Agent_D,47,Female,Under Construction
+TXN_2353,2022-05-24,Project_Beta,prestige,Whitefield,2BHK,1084,1.24 Cr,6,Cancelled,Cheque,Agent_A,57,Female,Under Construction
+TXN_2354,2022-04-25,Project_Delta,Sobha,Sarjapur,Villa,2989,3.11 Cr,4,,Loan,Agent_B,52,Male,Ready
+TXN_2355,2023-02-20,Project_Gamma,prestige,Sarjapur,4BHK,2258,1.95 Cr,2,Cancelled,Loan,Agent_B,44,Male,Under Construction
+TXN_2356,2023-01-05,Project_Beta,Sobha,Whitefield,4BHK,1651,1.31 Cr,7,,Cheque,Agent_B,59,Female,Under Construction
+TXN_2357,2022-08-23,Project_Beta,Prestige,North Bangalore,3BHK,1954,1.6 Cr,5,Booked,Loan,Agent_D,48,Female,Under Construction
+TXN_2358,2023-02-09,Project_Gamma,Prestige,Electronic City,3BHK,1746,1.15 Cr,1,Cancelled,Self-Funded,Agent_C,41,Male,Ready
+TXN_2359,2023-01-22,Project_Beta,Prestige,HSR Layout,4BHK,3340,3.14 Cr,5,Booked,Self-Funded,Agent_C,35,Female,Ready
+TXN_2360,2022-04-11,Project_Beta,DLF,Sarjapur,Villa,2957,2.57 Cr,2,Pending,Self-Funded,Agent_C,38,Male,Ready
+TXN_2361,2023-07-16,Project_Delta,Sobha,North Bangalore,Villa,1425,1.44 Cr,3,Booked,Loan,Agent_C,53,Female,Ready
+TXN_2362,2023-10-28,Project_Delta,Sobha,Whitefield,4BHK,2866,2.76 Cr,,Booked,Self-Funded,Agent_B,42,Female,Under Construction
+TXN_2363,2023-03-05,Project_Gamma,Sobha,HSR Layout,4BHK,2736,2.9 Cr,3,Booked,Cheque,Agent_D,52,Female,Ready
+TXN_2364,2023-10-10,Project_Beta,brigade,Electronic City,2BHK,1149,0.99 Cr,4,,Loan,Agent_B,34,Male,Ready
+TXN_2365,2023-01-22,Project_Delta,SOBHA,Electronic City,4BHK,1497,0.79 Cr,5,Pending,Loan,Agent_C,33,Female,Ready
+TXN_2366,2023-06-09,Project_Beta,DLF,Whitefield,4BHK,1641,1.88 Cr,4,,Self-Funded,Agent_C,56,Male,Ready
+TXN_2367,2022-04-01,Project_Beta,Brigade,Whitefield,3BHK,2532,2.91 Cr,3,,Loan,Agent_B,29,Female,Ready
+TXN_2368,2023-01-20,Project_Alpha,Sobha,HSR Layout,3BHK,1766,0.98 Cr,3,,Cheque,Agent_D,46,Male,Under Construction
+TXN_2369,2023-01-05,Project_Gamma,Godrej,Electronic City,4BHK,2941,1.87 Cr,5,Pending,Cheque,Agent_A,34,Male,Ready
+TXN_2370,2022-03-08,Project_Alpha,Godrej,Electronic City,3BHK,982,0.76 Cr,9,Pending,Loan,Agent_D,37,Male,Under Construction
+TXN_2371,2022-12-08,Project_Gamma,DLF,Whitefield,2BHK,1321,0.78 Cr,1,Pending,Cheque,Agent_D,40,Female,Under Construction
+TXN_2372,2023-07-28,Project_Beta,Prestige,Whitefield,4BHK,1319,0.93 Cr,8,Pending,Loan,Agent_B,39,Male,Ready
+TXN_2373,2022-10-05,Project_Alpha,DLF,North Bangalore,3BHK,2174,1.63 Cr,1,Booked,Self-Funded,Agent_A,51,Female,Ready
+TXN_2374,2022-07-24,Project_Gamma,Brigade,Whitefield,2BHK,2333,1.47 Cr,7,Booked,Loan,Agent_C,48,Male,Under Construction
+TXN_2375,2022-06-01,Project_Beta,Brigade,Sarjapur,4BHK,3156,2.34 Cr,7,Booked,Self-Funded,Agent_B,56,Male,Ready
+TXN_2376,2023-01-05,Project_Gamma,Sobha,Sarjapur,2BHK,3191,1.68 Cr,5,,Cheque,Agent_C,52,Male,Under Construction
+TXN_2377,2023-06-24,Project_Alpha,prestige,HSR Layout,Villa,2471,1.58 Cr,5,Booked,Cheque,Agent_A,33,Male,Ready
+TXN_2378,2023-05-13,Project_Delta,brigade,Electronic City,2BHK,3306,1.87 Cr,6,,Cheque,Agent_B,42,Male,Under Construction
+TXN_2379,2022-05-10,Project_Delta,DLF,Sarjapur,3BHK,2319,2.22 Cr,7,Cancelled,Loan,Agent_D,46,Male,Under Construction
+TXN_2380,2022-03-01,Project_Alpha,SOBHA,Whitefield,Villa,2779,1.62 Cr,4,Pending,Loan,Agent_C,39,Male,Under Construction
+TXN_2381,2023-07-03,Project_Beta,prestige,whitefield,2BHK,1038,0.86 Cr,8,Booked,Cheque,Agent_D,42,Male,Under Construction
+TXN_2382,2023-08-27,Project_Gamma,Prestige,North Bangalore,2BHK,1851,1.38 Cr,8,Booked,Self-Funded,Agent_D,50,Male,Ready
+TXN_2383,2022-08-01,Project_Gamma,SOBHA,Electronic City,Villa,2494,2.92 Cr,1,,Cheque,Agent_B,51,Female,Ready
+TXN_2384,2022-04-02,Project_Gamma,SOBHA,HSR Layout,4BHK,2550,1.73 Cr,,Booked,Cheque,Agent_B,39,Male,Ready
+TXN_2385,2022-02-20,Project_Alpha,DLF,sarjapur,3BHK,2565,2.01 Cr,7,Booked,Cheque,Agent_C,40,Female,Ready
+TXN_2386,2022-01-05,Project_Alpha,Brigade,whitefield,4BHK,1210,1.18 Cr,,Booked,Cheque,Agent_C,59,Female,Ready
+TXN_2387,2022-05-10,Project_Delta,prestige,Electronic City,Villa,2829,2.74 Cr,,Booked,Self-Funded,Agent_A,54,Female,Ready
+TXN_2388,2022-10-18,Project_Delta,Sobha,HSR Layout,4BHK,2388,1.26 Cr,1,Booked,Self-Funded,Agent_C,41,Female,Under Construction
+TXN_2389,2022-12-28,Project_Beta,Brigade,whitefield,2BHK,3134,2.98 Cr,,,Loan,Agent_C,44,Female,Ready
+TXN_2390,2023-10-24,Project_Beta,Prestige,sarjapur,4BHK,2539,1.39 Cr,5,Booked,Cheque,Agent_A,51,Male,Under Construction
+TXN_2391,2022-06-30,Project_Beta,Godrej,North Bangalore,Villa,2632,1.99 Cr,6,Pending,Self-Funded,Agent_D,31,Male,Ready
+TXN_2392,2023-07-17,Project_Gamma,DLF,Electronic City,4BHK,1808,1.84 Cr,,,Loan,Agent_D,55,Male,Under Construction
+TXN_2393,2023-04-22,Project_Beta,Sobha,Electronic City,2BHK,3340,3.9 Cr,4,Cancelled,Self-Funded,Agent_C,44,Male,Ready
+TXN_2394,2022-04-14,Project_Delta,Prestige,Sarjapur,2BHK,2500,2.46 Cr,4,Pending,Self-Funded,Agent_C,37,Female,Under Construction
+TXN_2395,2023-02-22,Project_Alpha,prestige,sarjapur,Villa,1099,0.82 Cr,4,Booked,Loan,Agent_D,39,Female,Under Construction
+TXN_2396,2023-10-14,Project_Beta,prestige,sarjapur,Villa,966,0.54 Cr,9,Cancelled,Self-Funded,Agent_D,29,Male,Under Construction
+TXN_2397,2022-09-26,Project_Alpha,Brigade,Whitefield,2BHK,2896,2.59 Cr,8,Cancelled,Loan,Agent_C,27,Male,Ready
+TXN_2398,2022-11-13,Project_Alpha,brigade,Electronic City,Villa,1166,0.62 Cr,9,Booked,Loan,Agent_C,59,Female,Ready
+TXN_2399,2023-06-24,Project_Delta,DLF,HSR Layout,4BHK,2449,1.4 Cr,5,Booked,Loan,Agent_B,58,Female,Ready
+TXN_2400,2023-08-12,Project_Alpha,Sobha,sarjapur,Villa,2623,2.61 Cr,2,Booked,Loan,Agent_B,56,Female,Under Construction
+TXN_2401,2023-05-19,Project_Gamma,Puravankara,whitefield,3BHK,1968,1.71 Cr,2,,Loan,Agent_D,52,Male,Under Construction
+TXN_2402,2022-03-22,Project_Beta,prestige,HSR Layout,2BHK,2383,2.07 Cr,1,Booked,Loan,Agent_D,47,Male,Ready
+TXN_2403,2023-09-16,Project_Gamma,Godrej,sarjapur,Villa,3444,3.51 Cr,7,Booked,Cheque,Agent_A,32,Female,Under Construction
+TXN_2404,2022-06-15,Project_Delta,Prestige,sarjapur,2BHK,1980,2.25 Cr,5,Cancelled,Self-Funded,Agent_B,55,Male,Under Construction
+TXN_2405,2022-07-06,Project_Alpha,Brigade,Electronic City,4BHK,2401,1.34 Cr,2,Booked,Loan,Agent_B,50,Male,Under Construction
+TXN_2406,2022-07-26,Project_Beta,Puravankara,HSR Layout,4BHK,1031,0.97 Cr,4,Cancelled,Cheque,Agent_D,44,Male,Under Construction
+TXN_2407,2023-08-03,Project_Delta,Godrej,whitefield,4BHK,3018,2.04 Cr,,Booked,Self-Funded,Agent_A,41,Female,Ready
+TXN_2408,2022-08-10,Project_Beta,Puravankara,Electronic City,3BHK,1806,1.83 Cr,,Pending,Self-Funded,Agent_B,55,Male,Under Construction
+TXN_2409,2022-06-08,Project_Gamma,brigade,Electronic City,4BHK,1820,1.94 Cr,9,Booked,Loan,Agent_A,27,Male,Under Construction
+TXN_2410,2023-06-12,Project_Alpha,SOBHA,whitefield,Villa,2091,1.4 Cr,3,Pending,Self-Funded,Agent_C,54,Female,Ready
+TXN_2411,2022-02-18,Project_Alpha,prestige,sarjapur,3BHK,3373,2.24 Cr,9,Pending,Loan,Agent_A,39,Female,Ready
+TXN_2412,2023-07-21,Project_Beta,Prestige,HSR Layout,2BHK,1409,1.45 Cr,9,Booked,Self-Funded,Agent_C,37,Male,Ready
+TXN_2413,2022-12-27,Project_Beta,brigade,North Bangalore,Villa,1490,1.49 Cr,5,Booked,Cheque,Agent_B,31,Male,Under Construction
+TXN_2414,2022-04-02,Project_Alpha,Prestige,sarjapur,4BHK,2085,2.45 Cr,2,,Loan,Agent_A,30,Female,Under Construction
+TXN_2415,2022-09-25,Project_Beta,prestige,whitefield,3BHK,1427,0.78 Cr,1,,Cheque,Agent_B,51,Female,Under Construction
+TXN_2416,2023-03-06,Project_Delta,Godrej,Whitefield,3BHK,925,0.8 Cr,2,Cancelled,Loan,Agent_D,52,Male,Ready
+TXN_2417,2022-05-03,Project_Alpha,DLF,Electronic City,2BHK,1712,1.33 Cr,9,Pending,Cheque,Agent_D,38,Male,Under Construction
+TXN_2418,2022-01-13,Project_Delta,Brigade,whitefield,4BHK,1968,1.71 Cr,5,Cancelled,Self-Funded,Agent_C,58,Male,Ready
+TXN_2419,2022-05-04,Project_Gamma,SOBHA,Sarjapur,Villa,3080,1.58 Cr,3,Booked,Loan,Agent_D,39,Female,Ready
+TXN_2420,2022-07-10,Project_Delta,Brigade,North Bangalore,Villa,1633,1.09 Cr,3,Booked,Cheque,Agent_A,48,Male,Ready
+TXN_2421,2022-03-25,Project_Alpha,Puravankara,whitefield,3BHK,3453,2.97 Cr,8,Booked,Loan,Agent_B,46,Female,Ready
+TXN_2422,2022-01-09,Project_Delta,Sobha,sarjapur,4BHK,1552,1.57 Cr,6,Pending,Self-Funded,Agent_B,27,Female,Ready
+TXN_2423,2022-09-13,Project_Beta,Brigade,whitefield,3BHK,1959,1.65 Cr,10,,Cheque,Agent_C,33,Female,Ready
+TXN_2424,2023-05-01,Project_Alpha,Sobha,Electronic City,2BHK,1027,1.08 Cr,6,Booked,Loan,Agent_C,35,Male,Under Construction
+TXN_2425,2022-02-19,Project_Gamma,Brigade,Sarjapur,3BHK,1839,1.56 Cr,1,Cancelled,Loan,Agent_B,46,Male,Ready
+TXN_2426,2023-11-04,Project_Gamma,brigade,Whitefield,2BHK,2246,1.42 Cr,7,Booked,Self-Funded,Agent_A,39,Female,Under Construction
+TXN_2427,2022-06-03,Project_Gamma,Puravankara,Electronic City,Villa,1534,0.89 Cr,6,Cancelled,Cheque,Agent_D,42,Male,Under Construction
+TXN_2428,2022-08-27,Project_Delta,Godrej,Electronic City,Villa,1855,1.17 Cr,10,Cancelled,Cheque,Agent_B,57,Female,Ready
+TXN_2429,2023-02-03,Project_Gamma,Sobha,HSR Layout,2BHK,3408,2.23 Cr,10,,Cheque,Agent_A,26,Female,Under Construction
+TXN_2430,2023-03-08,Project_Gamma,Godrej,HSR Layout,2BHK,3120,2.72 Cr,1,Pending,Cheque,Agent_D,41,Male,Ready
+TXN_2431,2023-09-07,Project_Beta,prestige,HSR Layout,3BHK,2943,1.59 Cr,9,Cancelled,Cheque,Agent_D,58,Female,Under Construction
+TXN_2432,2022-03-28,Project_Gamma,Prestige,whitefield,4BHK,2213,1.67 Cr,,Cancelled,Loan,Agent_C,52,Female,Ready
+TXN_2433,2023-09-19,Project_Beta,Sobha,Sarjapur,Villa,3454,2.83 Cr,7,,Self-Funded,Agent_A,45,Male,Ready
+TXN_2434,2022-10-10,Project_Alpha,brigade,Sarjapur,3BHK,996,0.94 Cr,1,,Cheque,Agent_A,32,Female,Under Construction
+TXN_2435,2023-09-01,Project_Alpha,DLF,whitefield,3BHK,2367,2.58 Cr,7,Pending,Loan,Agent_D,32,Male,Ready
+TXN_2436,2022-02-20,Project_Delta,SOBHA,North Bangalore,4BHK,1637,1.92 Cr,6,Booked,Self-Funded,Agent_D,29,Female,Ready
+TXN_2437,2022-11-21,Project_Delta,Sobha,Whitefield,2BHK,2447,2.81 Cr,7,Pending,Cheque,Agent_B,40,Male,Ready
+TXN_2438,2022-01-22,Project_Alpha,SOBHA,sarjapur,2BHK,1361,1.16 Cr,6,Booked,Loan,Agent_B,56,Male,Ready
+TXN_2439,2023-06-07,Project_Alpha,Brigade,sarjapur,Villa,967,1.07 Cr,7,Booked,Cheque,Agent_D,54,Male,Under Construction
+TXN_2440,2023-05-18,Project_Beta,Sobha,North Bangalore,3BHK,1003,1.15 Cr,3,Cancelled,Self-Funded,Agent_C,35,Female,Under Construction
+TXN_2441,2023-08-30,Project_Alpha,Puravankara,Electronic City,Villa,2805,2.33 Cr,1,Booked,Self-Funded,Agent_B,58,Female,Under Construction
+TXN_2442,2023-05-29,Project_Gamma,DLF,Whitefield,2BHK,1258,1.14 Cr,8,Cancelled,Self-Funded,Agent_D,58,Female,Under Construction
+TXN_2443,2022-02-21,Project_Beta,prestige,Whitefield,2BHK,3478,2.55 Cr,3,,Loan,Agent_C,36,Female,Ready
+TXN_2444,2023-10-17,Project_Alpha,Godrej,whitefield,3BHK,2938,2.65 Cr,9,Cancelled,Loan,Agent_D,45,Female,Ready
+TXN_2445,2022-04-07,Project_Gamma,Godrej,HSR Layout,Villa,3187,2.05 Cr,8,Cancelled,Cheque,Agent_D,56,Male,Under Construction
+TXN_2446,2022-07-08,Project_Delta,DLF,HSR Layout,3BHK,1530,0.95 Cr,6,,Self-Funded,Agent_A,52,Female,Ready
+TXN_2447,2023-10-11,Project_Gamma,Sobha,Sarjapur,2BHK,2718,1.61 Cr,3,Pending,Cheque,Agent_B,29,Male,Ready
+TXN_2448,2023-02-01,Project_Alpha,Godrej,Sarjapur,4BHK,3119,2.54 Cr,5,,Cheque,Agent_B,32,Female,Ready
+TXN_2449,2022-09-05,Project_Beta,Sobha,Whitefield,3BHK,2172,2.06 Cr,3,,Self-Funded,Agent_B,33,Male,Under Construction
+TXN_2450,2022-11-11,Project_Alpha,DLF,whitefield,Villa,1776,1.24 Cr,,Cancelled,Self-Funded,Agent_B,60,Male,Ready
+TXN_2451,2022-02-03,Project_Alpha,Prestige,Whitefield,3BHK,3101,3.08 Cr,5,Cancelled,Loan,Agent_A,58,Male,Under Construction
+TXN_2452,2023-07-17,Project_Alpha,brigade,whitefield,2BHK,1401,0.95 Cr,10,Pending,Cheque,Agent_A,58,Female,Ready
+TXN_2453,2023-09-05,Project_Gamma,DLF,Sarjapur,2BHK,2368,1.57 Cr,5,,Loan,Agent_B,47,Female,Under Construction
+TXN_2454,2023-04-29,Project_Delta,Godrej,Sarjapur,4BHK,3071,1.62 Cr,9,,Self-Funded,Agent_A,37,Male,Under Construction
+TXN_2455,2023-01-18,Project_Delta,DLF,whitefield,4BHK,2793,2.51 Cr,3,Pending,Cheque,Agent_B,59,Male,Ready
+TXN_2456,2023-09-19,Project_Beta,DLF,HSR Layout,4BHK,1706,1.19 Cr,5,Pending,Loan,Agent_D,52,Male,Ready
+TXN_2457,2022-12-14,Project_Gamma,brigade,sarjapur,4BHK,3196,2.64 Cr,6,Booked,Loan,Agent_B,36,Male,Under Construction
+TXN_2458,2022-08-25,Project_Delta,Brigade,Electronic City,2BHK,3254,2.13 Cr,3,,Self-Funded,Agent_D,55,Female,Ready
+TXN_2459,2022-12-03,Project_Gamma,Sobha,North Bangalore,Villa,3414,3.67 Cr,1,Pending,Self-Funded,Agent_B,28,Female,Under Construction
+TXN_2460,2022-07-19,Project_Beta,Prestige,whitefield,2BHK,1677,1.11 Cr,,Cancelled,Loan,Agent_C,39,Male,Under Construction
+TXN_2461,2023-11-27,Project_Delta,Prestige,Sarjapur,4BHK,3089,3.64 Cr,4,Pending,Cheque,Agent_D,55,Female,Under Construction
+TXN_2462,2022-06-25,Project_Beta,Sobha,HSR Layout,4BHK,1839,1.52 Cr,,Booked,Self-Funded,Agent_C,45,Male,Under Construction
+TXN_2463,2022-01-13,Project_Alpha,Sobha,sarjapur,3BHK,2419,1.23 Cr,7,Booked,Cheque,Agent_A,35,Female,Ready
+TXN_2464,2023-10-09,Project_Gamma,Puravankara,Electronic City,4BHK,1260,0.75 Cr,7,Cancelled,Cheque,Agent_C,57,Male,Under Construction
+TXN_2465,2023-06-04,Project_Gamma,Brigade,whitefield,4BHK,1706,1.69 Cr,4,Cancelled,Loan,Agent_C,41,Male,Ready
+TXN_2466,2023-11-13,Project_Gamma,Sobha,HSR Layout,4BHK,2544,2.61 Cr,9,Cancelled,Loan,Agent_D,44,Female,Ready
+TXN_2467,2023-09-18,Project_Alpha,Godrej,Whitefield,3BHK,1961,1.25 Cr,2,,Self-Funded,Agent_D,50,Male,Under Construction
+TXN_2468,2022-08-25,Project_Beta,Godrej,North Bangalore,4BHK,987,1.07 Cr,3,Pending,Loan,Agent_A,44,Female,Under Construction
+TXN_2469,2022-04-07,Project_Gamma,Godrej,Sarjapur,2BHK,1554,1.18 Cr,9,Booked,Self-Funded,Agent_B,29,Male,Ready
+TXN_2470,2023-03-13,Project_Beta,Prestige,Electronic City,Villa,1190,0.76 Cr,4,Booked,Self-Funded,Agent_A,47,Male,Ready
+TXN_2471,2022-06-02,Project_Beta,DLF,HSR Layout,Villa,2370,1.9 Cr,5,Booked,Cheque,Agent_C,54,Male,Ready
+TXN_2472,2022-08-01,Project_Beta,Puravankara,North Bangalore,3BHK,1419,0.85 Cr,9,Booked,Self-Funded,Agent_A,54,Male,Under Construction
+TXN_2473,2023-03-16,Project_Alpha,Puravankara,North Bangalore,2BHK,2126,1.19 Cr,1,Pending,Self-Funded,Agent_D,25,Female,Under Construction
+TXN_2474,2022-07-22,Project_Beta,DLF,whitefield,4BHK,2968,3.38 Cr,7,,Loan,Agent_C,53,Male,Under Construction
+TXN_2475,2022-02-15,Project_Alpha,Puravankara,Sarjapur,Villa,2557,1.51 Cr,6,Pending,Loan,Agent_C,56,Male,Under Construction
+TXN_2476,2023-10-05,Project_Beta,brigade,Electronic City,Villa,966,1.08 Cr,3,,Loan,Agent_D,27,Female,Ready
+TXN_2477,2023-06-12,Project_Beta,DLF,sarjapur,4BHK,1864,1.03 Cr,6,Cancelled,Self-Funded,Agent_C,32,Female,Ready
+TXN_2478,2023-04-11,Project_Delta,SOBHA,HSR Layout,3BHK,3208,2.62 Cr,8,Pending,Cheque,Agent_A,31,Female,Ready
+TXN_2479,2023-03-26,Project_Alpha,Brigade,Sarjapur,Villa,2445,2.68 Cr,6,Booked,Cheque,Agent_B,60,Female,Ready
+TXN_2480,2022-01-09,Project_Alpha,Brigade,Whitefield,Villa,1483,0.95 Cr,6,Pending,Self-Funded,Agent_C,35,Male,Ready
+TXN_2481,2023-06-27,Project_Beta,Puravankara,HSR Layout,4BHK,1730,1.11 Cr,7,,Cheque,Agent_D,52,Male,Under Construction
+TXN_2482,2022-11-01,Project_Delta,SOBHA,sarjapur,Villa,1228,0.94 Cr,4,Pending,Cheque,Agent_D,53,Male,Ready
+TXN_2483,2023-07-14,Project_Alpha,Brigade,whitefield,Villa,2050,1.84 Cr,4,Booked,Cheque,Agent_C,42,Female,Ready
+TXN_2484,2023-07-07,Project_Beta,Godrej,sarjapur,2BHK,1319,0.89 Cr,1,Booked,Cheque,Agent_C,34,Male,Ready
+TXN_2485,2022-09-10,Project_Delta,Sobha,North Bangalore,Villa,2355,1.36 Cr,9,Cancelled,Cheque,Agent_D,38,Female,Under Construction
+TXN_2486,2022-02-14,Project_Delta,brigade,Whitefield,Villa,3277,3.39 Cr,2,Booked,Cheque,Agent_A,42,Female,Under Construction
+TXN_2487,2022-06-25,Project_Gamma,Sobha,Whitefield,3BHK,1663,1.86 Cr,3,,Loan,Agent_B,26,Female,Ready
+TXN_2488,2023-04-03,Project_Beta,prestige,Whitefield,4BHK,1681,1.8 Cr,6,,Loan,Agent_C,40,Male,Ready
+TXN_2489,2022-11-05,Project_Alpha,Brigade,whitefield,4BHK,3355,1.96 Cr,5,Pending,Loan,Agent_C,25,Male,Under Construction
+TXN_2490,2022-03-20,Project_Alpha,brigade,Whitefield,3BHK,1577,0.97 Cr,7,,Self-Funded,Agent_C,57,Male,Under Construction
+TXN_2491,2022-03-01,Project_Delta,Godrej,whitefield,4BHK,2367,1.84 Cr,3,Pending,Cheque,Agent_B,26,Female,Under Construction
+TXN_2492,2023-04-27,Project_Beta,Sobha,sarjapur,Villa,3251,3.52 Cr,6,Booked,Loan,Agent_B,56,Female,Under Construction
+TXN_2493,2023-07-22,Project_Gamma,Prestige,North Bangalore,3BHK,2904,1.7 Cr,2,Pending,Loan,Agent_A,26,Female,Ready
+TXN_2494,2023-07-22,Project_Beta,SOBHA,whitefield,3BHK,1529,1.59 Cr,9,Cancelled,Cheque,Agent_D,54,Male,Under Construction
+TXN_2495,2023-04-25,Project_Gamma,brigade,Whitefield,3BHK,1566,1.28 Cr,4,Pending,Loan,Agent_D,54,Female,Under Construction
+TXN_2496,2023-01-12,Project_Gamma,Prestige,Electronic City,4BHK,3038,2.87 Cr,9,Pending,Cheque,Agent_B,45,Female,Under Construction
+TXN_2497,2022-12-19,Project_Alpha,SOBHA,sarjapur,Villa,2596,2.66 Cr,,Cancelled,Loan,Agent_B,60,Female,Under Construction
+TXN_2498,2023-02-18,Project_Delta,Puravankara,North Bangalore,Villa,3395,3.76 Cr,7,Booked,Self-Funded,Agent_D,33,Female,Under Construction
+TXN_2499,2022-07-02,Project_Delta,brigade,North Bangalore,Villa,954,1.03 Cr,7,Cancelled,Loan,Agent_A,37,Female,Ready
+TXN_2500,2023-08-29,Project_Gamma,DLF,Whitefield,3BHK,1086,0.64 Cr,4,,Loan,Agent_D,55,Female,Ready
